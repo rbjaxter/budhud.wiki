@@ -1,1 +1,1 @@
-Welcome to the budhud wiki!
+Welcome to the skin and bones budhud wiki. I'm unsure how much I'll be using this, but I'll be transferring customization things over here for an easier interpretation experience. Check out the pages to the right for various information.
