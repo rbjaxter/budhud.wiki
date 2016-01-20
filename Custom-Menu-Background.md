@@ -1,9 +1,3 @@
-Here you'll find various tutorials on how to do some more complex customization.
-
-
-***
-
-
 ## Custom Main Menu Background
 Prerequisites:
 - VTFEdit - [Website](url=http://nemesis.thewavelength.net/index.php?c=178)
