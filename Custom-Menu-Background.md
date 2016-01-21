@@ -1,6 +1,6 @@
 ## Custom Main Menu Background
 Prerequisites:
-- VTFEdit - [Website](url=http://nemesis.thewavelength.net/index.php)
+- VTFEdit - [Website](http://nemesis.thewavelength.net/index.php)
 - Find a wallpaper that matches your native TF2 resolution (otherwise, it will stretch)
 
 Steps:
