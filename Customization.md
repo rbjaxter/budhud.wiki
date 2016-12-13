@@ -13,7 +13,7 @@ Damage flash can be modified or disabled in `\budhud\resource\clientscheme.res`.
 TBA
 
 ## Medic Rainbow Ubercharge
-TBA
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s) 
 
 ## Uber Tracking
 Notes: 
@@ -21,7 +21,7 @@ Notes:
 * Respawning will cause the counter to stop
 * It will be shown on any class when enabled
 
-1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 12 (remove the two //s)
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 13 (remove the two //s)
 
 2. Set up this script in your autoexec to start the tracker:
 
