@@ -10,7 +10,8 @@ To enable a custom crosshair, navigate to the same area and open `bh_Crosshairs.
 Damage flash can be modified or disabled in `\budhud\resource\clientscheme.res`.
 
 ## Medic Rainbow Ubercharge
-1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s) 
+1. In `budhud\scripts\hudanimations_manifest.txt`, comment line 10 (add two //s to the front of the entry)
+2. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s)
 
 ## Uber Tracking
 Notes: 
