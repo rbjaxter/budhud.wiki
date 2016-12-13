@@ -9,9 +9,6 @@ To enable a custom crosshair, navigate to the same area and open `bh_Crosshairs.
 ### Damage Flash
 Damage flash can be modified or disabled in `\budhud\resource\clientscheme.res`.
 
-## Medic Uber Percentage Near Crosshair
-TBA
-
 ## Medic Rainbow Ubercharge
 1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s) 
 
