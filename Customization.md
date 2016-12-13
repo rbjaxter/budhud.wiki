@@ -9,6 +9,9 @@ To enable a custom crosshair, navigate to the same area and open `bh_Crosshairs.
 ### Damage Flash
 Damage flash can be modified or disabled in `\budhud\resource\clientscheme.res`.
 
+## Adding Custom Server Favorites
+To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
+
 ## Medic Rainbow Ubercharge
 1. In `budhud\scripts\hudanimations_manifest.txt`, comment line 10 (add two //s to the front of the entry)
 2. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s)
