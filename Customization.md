@@ -14,3 +14,21 @@ TBA
 
 ## Medic Rainbow Ubercharge
 TBA
+
+## Uber Tracking
+Notes: 
+* Using any voicemenu will restart the counter
+* Respawning will cause the counter to stop
+* It will be shown on any class when enabled
+
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 12 (remove the two //s)
+
+2. Set up this script in your autoexec to start the tracker:
+
+> alias +uber_counter "voice_menu_1"
+
+> alias -uber_counter "voice_menu_1"
+
+> bind KEY +uber_counter
+
+Credit: BenNZL and others in [this thread](http://teamfortress.tv/thread/17883/uber-tracking-hud-mod/?page=2#52)
