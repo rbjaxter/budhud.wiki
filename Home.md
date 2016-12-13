@@ -1,1 +1,7 @@
-Welcome to the skin and bones budhud wiki. I'm unsure how much I'll be using this, but I'll be transferring customization things over here for an easier interpretation experience. Check out the pages to the right for various information.
+#budhud
+
+Welcome to the budhud wiki! I'll be keeping HUD information here for easy reference.
+
+## Table of Contents
+1. [HUD Installation](https://github.com/rbjaxter/budhud/wiki/HUD-Installation)
+2. [Adding a custom menu background](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
