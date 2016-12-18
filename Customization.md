@@ -1,3 +1,5 @@
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
+
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme.res`.
 
@@ -36,3 +38,5 @@ Notes:
 > bind KEY +uber_counter
 
 Credit: BenNZL and others in [this thread](http://teamfortress.tv/thread/17883/uber-tracking-hud-mod/?page=2#52)
+
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
