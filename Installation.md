@@ -1,3 +1,5 @@
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
+
 ## Download
 1. Navigate to [Code](https://github.com/rbjaxter/budhud).
 
@@ -19,3 +21,5 @@ Your file directory should now look similar to this picture:
 
 ## Additional Information
 I use a bat file to extract the default hud from my TF2 directory. These files are located in `#UpdateFiles`, which should be excluded by default. If you see this folder or files called `_Updater.bat` or `ExtractLog.log`, you can just delete them. They are not required for the hud to work properly.
+
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
