@@ -10,12 +10,12 @@
 
 2. Extract the hud with your preferred extraction method (I personally use [7zip](http://www.7-zip.org/download.html)).
 
-3. Once extracted, you should have a folder called `budhud` that contains the folders `@Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`.
+3. Once extracted, you should have a folder called `budhud` that contains the folders `#Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`.
 
-4. Move `budhud` into your `custom` folder.
+4. Move this `budhud` folder into your `custom` folder.
 
 Your file directory should now look similar to this picture (`budhud_dev` will simply be `budhud`): 
 ![Directory Appearance](http://i.imgur.com/LGc855h.png)
 
 ## Additional Information
-You'll note in the screenshot that I have a few additional files; these are `_Modifier.exe`, `_Updater.bat`, `HLExtract.exe`, and `HLLib.dll`. All of these files are solely used to extract TF2's base hud whenever there's an update, and are therefore unnecessary for anyone else to have unless they would like to run the extractor when there's a TF2 update.
+I use a bat file to extract the default hud from my TF2 directory. These files are located in `#UpdateFiles`, which should be excluded by default. If you see this folder or files called `_Updater.bat` or `ExtractLog.log`, you can just delete them.
