@@ -39,4 +39,8 @@ Notes:
 
 Credit: BenNZL and others in [this thread](http://teamfortress.tv/thread/17883/uber-tracking-hud-mod/?page=2#52)
 
+## Streamer HUD
+To disable all appearances of names, navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
+
+
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
