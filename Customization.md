@@ -8,7 +8,7 @@
 5. [Medic Rainbow Charge](https://github.com/rbjaxter/budhud/wiki/Customization#medic-rainbow-ubercharge)
 6. [Uber Tracking](https://github.com/rbjaxter/budhud/wiki/Customization#uber-tracking)
 7. [Streamer HUD](https://github.com/rbjaxter/budhud/wiki/Customization#streamer-hud)
-8. [User HUDs](
+8. [Custom User HUDs](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds)
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme.res`.
