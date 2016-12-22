@@ -1,7 +1,7 @@
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
 
 ## Preface
-Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc).
+Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead.
 
 ## Download
 1. Navigate to [Code](https://github.com/rbjaxter/budhud).
