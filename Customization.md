@@ -53,6 +53,18 @@ Credit: BenNZL and others in [this thread](http://teamfortress.tv/thread/17883/u
 To disable all appearances of names, navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
 
 ## Custom User HUDs
-Some users prefer their HUD to look slightly different from the core HUD, and their versions of the HUD can be found in `\budhud\#Users\`. To enable one of these versions of the HUD, find the name of the person whose HUD you'd like to use and remove the underscore from the name of the folder. For instance, `Dane_` would become `Dane`. The core HUD must be installed the same either way (see [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation) for more information).
+Some users prefer their HUD to look slightly different from the core HUD, and their versions of the HUD can be found in `\budhud\#Users\`. 
+
+To enable one of these versions of the HUD:
+
+1. Navigate to `\budhud\#Users\`
+2. Find the name of the person whose HUD you'd like to use and remove the underscore from the end of the name of the folder. For instance, `Dane_` would become `Dane`. 
+
+They may also have custom colors enabled as well. To enable these:
+
+1. Navigate to `\budhud\resource\`
+2. Remove the underscore from the end of the name of their clientscheme file. For instance, `Dane_clientscheme_.res` would become `Dane_clientscheme.res`.
+
+The core HUD must be installed the same either way (see [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation) for more information).
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
