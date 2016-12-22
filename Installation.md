@@ -23,6 +23,6 @@ Your file directory should now look similar to this picture:
 ![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
 
 ## Additional Information
-I use a bat file to extract the default hud from my TF2 directory. These files are located in `#UpdateFiles`, which should be excluded by default. If you see this folder or files called `_Updater.bat` or `ExtractLog.log`, you can just delete them. They are not required for the hud to work properly.
+If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds).
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
