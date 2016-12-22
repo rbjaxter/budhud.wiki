@@ -1,6 +1,6 @@
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
 
-## Table of Contents: Customization
+# Table of Contents: Customization
 1. [HUD Colors](https://github.com/rbjaxter/budhud/wiki/Customization#modifying-colors)
 2. [Custom Crosshairs](https://github.com/rbjaxter/budhud/wiki/Customization#crosshairs)
 3. [Custom Server Favorites](https://github.com/rbjaxter/budhud/wiki/Customization#adding-custom-server-favorites)
