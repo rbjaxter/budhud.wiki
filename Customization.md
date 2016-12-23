@@ -9,7 +9,7 @@
 6. [Uber Tracking](https://github.com/rbjaxter/budhud/wiki/Customization#uber-tracking)
 7. [Streamer HUD](https://github.com/rbjaxter/budhud/wiki/Customization#streamer-hud)
 8. [Custom User HUDs](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds)
-9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/_edit#transparent-viewmodels)
+9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme_budhud.res`.
