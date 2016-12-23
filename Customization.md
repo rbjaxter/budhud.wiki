@@ -39,7 +39,7 @@ Custom crosshairs available can be viewed in `\budhud\@Customization\Crosshair S
 5. Once you find it, you'll have to set `visible` and `enabled` to `1`.
 6. Move `bh_Crosshairs.res` into `_Customizations`.
 
-### Credits (crosshairs):
+Credits (crosshairs):
 whayay, fog, garm3n, konr, Knuckles
 
 ### Damage Flash
