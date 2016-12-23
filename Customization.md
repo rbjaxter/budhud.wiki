@@ -52,8 +52,7 @@ To add custom server favorites to the menu, navigate to `\budhud\resource\gameme
 This HUD supports the display of closed captions ("or close captions") to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
 
 ## Medic Rainbow Ubercharge
-1. In `budhud\scripts\hudanimations_manifest.txt`, comment line 10 (add two //s to the front of the entry)
-2. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s)
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 10 (remove the two //s)
 
 ## Uber Tracking
 Notes: 
@@ -61,7 +60,7 @@ Notes:
 * Respawning will cause the counter to stop
 * It will be shown on any class when enabled
 
-1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 13 (remove the two //s)
+1. In `\budhud\#Customization`, move `bh_UberTracking.res` into `_Customizations`.
 
 2. Set up this script in your autoexec to start the tracker:
 
