@@ -54,7 +54,7 @@ This HUD supports the display of closed captions ("or close captions") to show w
 ## Medic Rainbow Ubercharge
 1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 10 (remove the two //s)
 
-## Uber Tracking
+## Uber Tracking - DISABLED (causes stuttering)
 Notes: 
 * Using any voicemenu will restart the counter
 * Respawning will cause the counter to stop
