@@ -98,7 +98,7 @@ NOTE: Does NOT work with dx8 users, only dx9.
 * If on Windows, drag `bh_TransparentViewmodels_Windows.res` into `_Enabled`
 * If on Mac, drag `bh_TransparentViewmodels_Mac.res` into `_Enabled`
 
-If you experience issues with the viewmodels not working, enter this into your console: `exec bh_TransparentViewmodels.cfg`. This will set various commands necessary for transparent viewmodels to work. You can view this config in \budhud\cfg.
+If you experience issues with the viewmodels not working, enter this into your console: `exec bh_TransparentViewmodels.cfg`. This will set various commands necessary for transparent viewmodels to work. You can view this config in `\budhud\cfg`.
 
 Some people have luck with this working without these commands being entered, so I would try it without them added first.
 
