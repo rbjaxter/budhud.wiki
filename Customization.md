@@ -10,6 +10,7 @@
 7. [Streamer HUD](https://github.com/rbjaxter/budhud/wiki/Customization#streamer-hud)
 8. [Custom User HUDs](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds)
 9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
+10. [Health Cross]()
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme_budhud.res`.
@@ -104,5 +105,7 @@ Some people have luck with this working without these commands being entered, so
 ### Credit:
 komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-viewmodels-in-any-hud
 
+## Player Health Cross
+The player health cross can be enabled by navigating to `\budhud\#Customization` and dragging `bh_HealthCross.res` into `_Customizations`.
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
