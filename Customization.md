@@ -21,7 +21,7 @@ Custom crosshairs available can be viewed in `\budhud\@Customization\Crosshair S
 ### whayay's Crosshair
 1. Navigate to `\budhud\#Customization\Crosshair Screenshots\whayay's crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
-3. Navigate to `\budhud\#Customization\_Customizations` and open `bh_Crosshairs.res`.
+3. Navigate to `\budhud\#Customization\_Enabled` and open `bh_Crosshairs.res`.
 4. Find the section titled "whayay_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
@@ -38,7 +38,7 @@ Custom crosshairs available can be viewed in `\budhud\@Customization\Crosshair S
 3. Navigate to `\budhud\#Customization` and open `bh_Crosshairs.res`.
 4. You'll have to look below the section titled "Fog's Crosshairs" and find the section that has the same labelText as the number or letter of the crosshair you chose
 5. Once you find it, you'll have to set `visible` and `enabled` to 1.
-6. Move `bh_Crosshairs.res` into `_Customizations`.
+6. Move `bh_Crosshairs.res` into `_Enabled`.
 
 Credits (crosshairs):
 whayay, fog, garm3n, konr, Knuckles
@@ -61,7 +61,7 @@ Notes:
 * Respawning will cause the counter to stop
 * It will be shown on any class when enabled
 
-1. In `\budhud\#Customization`, move `bh_UberTracking.res` into `_Customizations`.
+1. In `\budhud\#Customization`, move `bh_UberTracking.res` into `_Enabled`.
 
 2. Set up this script in your autoexec to start the tracker:
 
@@ -95,8 +95,8 @@ The core HUD must be installed the same either way (see [HUD Installation](https
 NOTE: Does NOT work with dx8 users, only dx9.
 
 1. Navigate to `\budhud\#Customization`
-* If on Windows, drag `bh_TransparentViewmodels_Windows.res` into `_Customizations`
-* If on Mac, drag `bh_TransparentViewmodels_Mac.res` into `_Customizations`
+* If on Windows, drag `bh_TransparentViewmodels_Windows.res` into `_Enabled`
+* If on Mac, drag `bh_TransparentViewmodels_Mac.res` into `_Enabled`
 
 If you experience issues with the viewmodels not working, enter this into your console: `exec bh_TransparentViewmodels.cfg`. This will set various commands necessary for transparent viewmodels to work. You can view this config in \budhud\cfg.
 
@@ -106,6 +106,6 @@ Some people have luck with this working without these commands being entered, so
 komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-viewmodels-in-any-hud
 
 ## Player Health Cross
-The player health cross can be enabled by navigating to `\budhud\#Customization` and dragging `bh_HealthCross.res` into `_Customizations`.
+The player health cross can be enabled by navigating to `\budhud\#Customization` and dragging `bh_HealthCross.res` into `_Enabled`.
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
