@@ -11,6 +11,7 @@
 8. [Custom User HUDs](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds)
 9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
 10. [Health Cross]()
+11. [Uber Near Crosshair]()
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme_colors.res`.
@@ -107,5 +108,9 @@ komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-vie
 
 ## Player Health Cross
 The player health cross can be enabled by navigating to `\budhud\#Customization` and dragging `bh_HealthCross.res` into `_Enabled`.
+
+## Uber Percentage Near Crosshair
+Uber percentage near crosshair can be enabled by navigating to `\budhud\#Customization` and dragging `bh_UberNearCrosshair.res` into `_Enabled`. Note that this doesn't work properly with the Vaccinator.
+
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
