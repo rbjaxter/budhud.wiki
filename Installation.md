@@ -1,4 +1,8 @@
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
+
+
+***
+
 
 ## Preface
 Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead.
@@ -25,4 +29,8 @@ Your file directory should now look similar to this picture:
 ## Additional Information
 If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds).
 
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
+
+***
+
+
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
