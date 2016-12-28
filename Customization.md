@@ -1,4 +1,4 @@
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
 
 
 ***
@@ -124,4 +124,4 @@ Uber percentage near crosshair can be enabled by navigating to `\budhud\#Customi
 ***
 
 
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
