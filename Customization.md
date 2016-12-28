@@ -1,5 +1,9 @@
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
 
+
+***
+
+
 # Table of Contents: Customization
 1. [HUD Colors](https://github.com/rbjaxter/budhud/wiki/Customization#modifying-colors)
 2. [Custom Crosshairs](https://github.com/rbjaxter/budhud/wiki/Customization#crosshairs)
@@ -10,8 +14,12 @@
 7. [Streamer HUD](https://github.com/rbjaxter/budhud/wiki/Customization#streamer-hud)
 8. [Custom User HUDs](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds)
 9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
-10. [Health Cross]()
-11. [Uber Near Crosshair]()
+10. [Health Cross](https://github.com/rbjaxter/budhud/wiki/Customization#player-health-cross)
+11. [Uber Near Crosshair](https://github.com/rbjaxter/budhud/wiki/Customization#uber-percentage-near-crosshair)
+
+
+***
+
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\resource\clientscheme_colors.res`.
@@ -111,6 +119,9 @@ The player health cross can be enabled by navigating to `\budhud\#Customization`
 
 ## Uber Percentage Near Crosshair
 Uber percentage near crosshair can be enabled by navigating to `\budhud\#Customization` and dragging `bh_UberNearCrosshair.res` into `_Enabled`. Note that this doesn't work properly with the Vaccinator.
+
+
+***
 
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
