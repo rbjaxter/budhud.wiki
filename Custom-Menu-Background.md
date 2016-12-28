@@ -1,5 +1,9 @@
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
 
+
+***
+
+
 ## Custom Main Menu Background
 Prerequisites:
 - VTFEdit - [Website](http://nemesis.thewavelength.net/index.php)
@@ -22,6 +26,12 @@ This will ensure that your graphics settings do not affect the quality of the ba
 
 6. Next, duplicate this file and rename the copy to **background_upward_widescreen**. You should now have two VTF files called **background_upward** and **background_upward_widescreen**. 
 
-7. Navigate to `..\budhud\materials\console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
+7. Navigate to `\budhud\materials\console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
+
+8. Finally, navigate to `\budhud\#Customization\_Enabled` and move or delete `bh_MenuGIF.res`.
+
+
+***
+
 
 [<< Table of Contents](https://github.com/rbjaxter/budhud/wiki#table-of-contents)
