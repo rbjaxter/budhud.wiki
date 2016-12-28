@@ -13,7 +13,7 @@
 10. [Health Cross]()
 
 ## Modifying Colors
-All of budhud's colors are controlled in `\budhud\resource\clientscheme_budhud.res`.
+All of budhud's colors are controlled in `\budhud\resource\clientscheme_colors.res`.
 
 ## Crosshairs
 Custom crosshairs available can be viewed in `\budhud\@Customization\Crosshair Screenshots`.
@@ -44,13 +44,13 @@ Credits (crosshairs):
 whayay, fog, garm3n, konr, Knuckles
 
 ### Damage Flash
-Damage flash can be modified or disabled in `\budhud\resource\clientscheme_budhud.res`.
+Damage flash can be modified or disabled in `\budhud\resource\clientscheme_colors.res`.
 
 ## Adding Custom Server Favorites
 To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
 
 ## Closed Captions
-This HUD supports the display of closed captions ("or close captions") to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
+This HUD supports the display of closed captions to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
 
 ## Medic Rainbow Ubercharge
 1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 10 (remove the two //s)
