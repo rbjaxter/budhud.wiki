@@ -1,4 +1,4 @@
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
 
 
 ***
@@ -34,4 +34,4 @@ This will ensure that your graphics settings do not affect the quality of the ba
 ***
 
 
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
