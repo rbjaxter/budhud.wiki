@@ -1,4 +1,4 @@
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
 
 
 ***
@@ -33,4 +33,4 @@ If you're looking to install a customized version of this HUD (such as Dane's), 
 ***
 
 
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki/budhud)
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
