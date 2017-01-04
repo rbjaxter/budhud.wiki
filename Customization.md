@@ -62,7 +62,7 @@ To add custom server favorites to the menu, navigate to `\budhud\resource\gameme
 This HUD supports the display of closed captions to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
 
 ## Medic Rainbow Ubercharge
-1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 10 (remove the two //s)
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s)
 
 ## Uber Tracking - DISABLED (causes stuttering)
 Notes: 
@@ -120,6 +120,8 @@ The player health cross can be enabled by navigating to `\budhud\#Customization`
 ## Uber Percentage Near Crosshair
 Uber percentage near crosshair can be enabled by navigating to `\budhud\#Customization` and dragging `bh_UberNearCrosshair.res` into `_Enabled`. Note that this doesn't work properly with the Vaccinator.
 
+## Health Buff/Low HP Animation
+If you prefer the health on top of the shadow being animated, navigate to `\budhud\scripts\hudanimations_manifest.txt` and uncomment line 9 (remove the two //s).
 
 ***
 
