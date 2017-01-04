@@ -16,6 +16,7 @@
 9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
 10. [Health Cross](https://github.com/rbjaxter/budhud/wiki/Customization#player-health-cross)
 11. [Uber Near Crosshair](https://github.com/rbjaxter/budhud/wiki/Customization#uber-percentage-near-crosshair)
+12. [Health Buff/Low HP Animation](https://github.com/rbjaxter/budhud/wiki/Customization#health-bufflow-hp-animation)
 
 
 ***
