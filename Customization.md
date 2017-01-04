@@ -26,24 +26,24 @@
 All of budhud's colors are controlled in `\budhud\resource\clientscheme_colors.res`.
 
 ## Crosshairs
-Custom crosshairs available can be viewed in `\budhud\@Customization\Crosshair Screenshots`.
+Custom crosshairs available can be viewed in `\budhud\#customization\Crosshair Images`.
 
 ### whayay's Crosshair
-1. Navigate to `\budhud\#customization\Crosshair Screenshots\whayay's crosshairs.png`. 
+1. Navigate to `\budhud\#customization\Crosshair Images\whayay's crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
 3. Navigate to `\budhud\#customization\_enabled` and open `bh_Crosshairs.res`.
 4. Find the section titled "whayay_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
 ### Knuckles' Crosshair
-1. Navigate to `\budhud\#customization\Crosshair Screenshots\Knuckles' Crosshairs.png`. 
+1. Navigate to `\budhud\#customization\Crosshair Images\Knuckles' Crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
 3. Navigate to `\budhud\#customization` and open `bh_Crosshairs.res`.
 4. Find the section titled "knuckles_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
 ### Fog's Crosshair
-1. Navigate to `\budhud\#customization\Crosshair Screenshots\Fog's crosshairs.png`. 
+1. Navigate to `\budhud\#customization\Crosshair Images\Fog's crosshairs.png`. 
 2. Note the letter below the crosshair you would like to use.
 3. Navigate to `\budhud\#customization` and open `bh_Crosshairs.res`.
 4. You'll have to look below the section titled "Fog's Crosshairs" and find the section that has the same labelText as the number or letter of the crosshair you chose
