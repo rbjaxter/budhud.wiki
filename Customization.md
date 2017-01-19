@@ -105,7 +105,7 @@ The core HUD must be installed the same either way (see [HUD Installation](https
 NOTE: Does NOT work with dx8 users, only dx9.
 
 1. Navigate to `\budhud\#customization`
-* If on Windows, drag `bh_transparentviewmodels_windwos.res` into `_enabled`
+* If on Windows, drag `bh_transparentviewmodels_windows.res` into `_enabled`
 * If on Mac, drag `bh_transparentviewmodels_mac.res` into `_enabled`
 
 If you experience issues with the viewmodels not working, enter this into your console: `exec bh_TransparentViewmodels.cfg`. This will set various commands necessary for transparent viewmodels to work. You can view this config in `\budhud\cfg`.
