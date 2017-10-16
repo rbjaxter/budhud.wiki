@@ -16,7 +16,6 @@
 9. [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Customization/#transparent-viewmodels)
 10. [Health Cross](https://github.com/rbjaxter/budhud/wiki/Customization#player-health-cross)
 11. [Uber Near Crosshair](https://github.com/rbjaxter/budhud/wiki/Customization#uber-percentage-near-crosshair)
-12. [Health Buff/Low HP Animation](https://github.com/rbjaxter/budhud/wiki/Customization#health-bufflow-hp-animation)
 
 
 ***
@@ -92,12 +91,12 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 To enable one of these versions of the HUD:
 
 1. Navigate to `\budhud\#users\`
-2. Find the name of the person whose HUD you'd like to use and remove the underscore from the end of the name of the folder. For instance, `Dane_` would become `Dane`. 
+2. Find the name of the person whose HUD you'd like to use and remove the underscore from the end of the name of the folder. For instance, `dane_` would be renamed to `dane`. 
 
 They may also have custom colors enabled as well. To enable these:
 
-1. Navigate to `\budhud\resource\`
-2. Remove the underscore from the end of the name of their clientscheme file. For instance, `Dane_clientscheme_.res` would become `Dane_clientscheme.res`.
+1. Navigate to `\budhud\resource\clientscheme\#users`
+2. Remove the underscore from the end of the name of their clientscheme file. For instance, `dane_.res` would become `Dane_clientscheme.res`.
 
 The core HUD must be installed the same either way (see [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation) for more information).
 
@@ -120,9 +119,6 @@ The player health cross can be enabled by navigating to `\budhud\#customization`
 
 ## Uber Percentage Near Crosshair
 Uber percentage near crosshair can be enabled by navigating to `\budhud\#customization` and dragging `bh_UberNearCrosshair.res` into `_enabled`. Note that this doesn't work properly with the Vaccinator.
-
-## Health Buff/Low HP Animation
-If you prefer the health on top of the shadow being animated, navigate to `\budhud\scripts\hudanimations_manifest.txt` and uncomment line 9 (remove the two //s).
 
 ***
 
