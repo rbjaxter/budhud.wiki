@@ -30,30 +30,29 @@ Custom crosshairs available can be viewed in `\budhud\#customization\Crosshair I
 ### whayay's Crosshair
 1. Navigate to `\budhud\#customization\Crosshair Images\whayay's crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
-3. Navigate to `\budhud\#customization\_enabled` and open `bh_Crosshairs.res`.
+3. Navigate to `\budhud\#customization\_enabled` and open `bh_crosshairs.res`.
 4. Find the section titled "whayay_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
 ### Knuckles' Crosshair
 1. Navigate to `\budhud\#customization\Crosshair Images\Knuckles' Crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
-3. Navigate to `\budhud\#customization` and open `bh_Crosshairs.res`.
+3. Navigate to `\budhud\#customization\_enabled` and open `bh_crosshairs.res`.
 4. Find the section titled "knuckles_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
 ### Fog's Crosshair
 1. Navigate to `\budhud\#customization\Crosshair Images\Fog's crosshairs.png`. 
 2. Note the letter below the crosshair you would like to use.
-3. Navigate to `\budhud\#customization` and open `bh_Crosshairs.res`.
+3. Navigate to `\budhud\#customization\_enabled` and open `bh_crosshairs.res`.
 4. You'll have to look below the section titled "Fog's Crosshairs" and find the section that has the same labelText as the number or letter of the crosshair you chose
 5. Once you find it, you'll have to set `visible` and `enabled` to 1.
-6. Move `bh_Crosshairs.res` into `_enabled`.
 
 Credits (crosshairs):
 whayay, fog, garm3n, konr, Knuckles
 
 ### Damage Flash
-Damage flash can be modified or disabled in `\budhud\resource\clientscheme_colors.res`.
+Damage flash can be modified or disabled in `\budhud\resource\clientscheme\bh_colors.res`.
 
 ## Adding Custom Server Favorites
 To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
@@ -62,7 +61,7 @@ To add custom server favorites to the menu, navigate to `\budhud\resource\gameme
 This HUD supports the display of closed captions to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
 
 ## Medic Rainbow Ubercharge
-1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment line 11 (remove the two //s)
+1. In `budhud\scripts\hudanimations_manifest.txt`, uncomment the following line: `"file" "scripts/bh_hudanimations/bh_ubertracking.txt"`
 
 ## Uber Tracking - DISABLED (causes stuttering)
 Notes: 
@@ -115,10 +114,10 @@ Some people have luck with this working without these commands being entered, so
 komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-viewmodels-in-any-hud
 
 ## Player Health Cross
-The player health cross can be enabled by navigating to `\budhud\#customization` and dragging `bh_HealthCross.res` into `_enabled`.
+The player health cross can be enabled by navigating to `\budhud\#customization` and dragging `bh_healthcross.res` into `_enabled`.
 
 ## Uber Percentage Near Crosshair
-Uber percentage near crosshair can be enabled by navigating to `\budhud\#customization` and dragging `bh_UberNearCrosshair.res` into `_enabled`. Note that this doesn't work properly with the Vaccinator.
+Uber percentage near crosshair can be enabled by navigating to `\budhud\#customization` and dragging `bh_ubernearcrosshair.res` into `_enabled`. Note that this doesn't work properly with the Vaccinator.
 
 ***
 
