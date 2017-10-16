@@ -22,7 +22,7 @@
 
 
 ## Modifying Colors
-All of budhud's colors are controlled in `\budhud\resource\clientscheme_colors.res`.
+All of budhud's colors are controlled in `\budhud\resource\clientscheme\bh_colors.res`.
 
 ## Crosshairs
 Custom crosshairs available can be viewed in `\budhud\#customization\Crosshair Images`.
