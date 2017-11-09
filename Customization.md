@@ -95,7 +95,7 @@ To enable one of these versions of the HUD:
 They may also have custom colors enabled as well. To enable these:
 
 1. Navigate to `\budhud\resource\clientscheme\#users`
-2. Remove the underscore from the end of the name of their clientscheme file. For instance, `dane_.res` would become `Dane_clientscheme.res`.
+2. Remove the underscore from the end of the name of their clientscheme file. For instance, `dane_.res` would become `dane.res`.
 
 The core HUD must be installed the same either way (see [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation) for more information).
 
