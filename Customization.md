@@ -47,7 +47,7 @@ Custom crosshairs available can be viewed in `\budhud\#customization\Crosshair I
 4. You'll have to look below the section titled "Fog's Crosshairs" and find the section that has the same labelText as the number or letter of the crosshair you chose
 5. Once you find it, you'll have to set `visible` and `enabled` to 1.
 
-Credits (crosshairs):
+Credits:
 whayay, fog, garm3n, konr, Knuckles
 
 ### Damage Flash
@@ -59,7 +59,7 @@ To add custom server favorites to the menu, navigate to `\budhud\resource\gameme
 ## Closed Captions
 This HUD supports the display of closed captions to show who you damage above your ammo. Enable this by putting `closecaption 1` in console.
 
-Credits (captions):
+Credits:
 clovervidia
 
 ## Medic Rainbow Ubercharge
@@ -92,7 +92,7 @@ If you experience issues with the viewmodels not working, enter this into your c
 
 Some people have luck with this working without these commands being entered, so I would try it without them added first.
 
-### Credit:
+Credits:
 komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-viewmodels-in-any-hud
 
 ## Player Health Cross
