@@ -8,11 +8,11 @@ wip
 ## Preface
 A video tutorial can be found [here](https://www.youtube.com/watch?v=1k9XE8ncO_U).
 
+🚧 Everything below this is a WIP. The video is a better reference for this type of tutorial. 🚧
+
 ## Prerequisites
 - A font of your choice (as an example, I'll be using a font called Strawberry Blossom)
 - A text editor with good "Replace All" functionality (e.g., Notepad++)
-
-Everything below this is a WIP. The video is a better reference for something like this.
 
 ## Installation
 1. Extract the font you downloaded
