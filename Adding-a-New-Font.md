@@ -14,7 +14,7 @@ A video tutorial can be found [here](https://www.youtube.com/watch?v=1k9XE8ncO_U
 
 Everything below this is a WIP. The video is a better reference for something like this.
 
-~## Installation
+## Installation
 1. Extract the font you downloaded
 
 2. Move the TrueType font file (`.ttf` extension) into `\budhud\resource\fonts`.
@@ -27,4 +27,4 @@ Everything below this is a WIP. The video is a better reference for something li
 
 4. Navigate to `\budhud\resource\clientscheme.res`
 
-5. Under "HUD Font", comment out `#base "fonts/bh_lato.res"` and add a new line for your new font.~
+5. Under "HUD Font", comment out `#base "fonts/bh_lato.res"` and add a new line for your new font.
