@@ -14,7 +14,7 @@ Installation of the hud remains the same regardless of what you intend on using 
 
 3. Click `Download ZIP`. Alternatively, you can use [this link](https://github.com/rbjaxter/budhud/archive/master.zip).
 
-## Installation Steps
+## Installation
 1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
 
 2. Extract the hud with your preferred extraction method (I personally use [7zip](http://www.7-zip.org/download.html)).
