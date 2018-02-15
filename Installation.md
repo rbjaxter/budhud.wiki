@@ -19,9 +19,9 @@ Installation of the hud remains the same regardless of what you intend on using 
 
 2. Extract the hud with your preferred extraction method (I personally use [7zip](http://www.7-zip.org/download.html)).
 
-3. Once extracted, you should have a folder called `budhud` that contains the folders `#Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`.
+3. Once extracted, you should have a folder called `budhud-master` that contains the folders `#Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`. This will also contain `.gitignore` and `README.md`. These two files can be ignored/deleted.
 
-4. Move this `budhud` folder into your `custom` folder.
+4. Move this folder into your `custom` folder.
 
 Your file directory should now look similar to this picture: 
 ![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
