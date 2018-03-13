@@ -19,15 +19,24 @@
 
 ***
 
+## General Editing Note
+To "comment out" a line is to add two forward slashes (//) in front of the line. This makes the game skip over that line when loading the file.
+
+Example:
+
+![](https://i.imgur.com/wWQvXnb.png)
+
+In this image, the lines `"file" "scripts/bh_hudanimations/bh_ammo_box.txt"` and `"file" "scripts/bh_hudanimations/bh_ammo_foreground.txt"` are commented out and will be ignored by the game.
+
 
 ## Modifying Colors
 All of budhud's colors are controlled in `\budhud\#customization\_enabled\bh_colors.res`.
 
 ## Crosshairs
-Custom crosshairs available can be viewed in `\budhud\#customization\Crosshair Images`.
+Custom crosshairs available can be viewed in `\budhud\#customization\crosshair images`.
 
 ### whayay's Crosshair
-1. Navigate to `\budhud\#customization\Crosshair Images\whayay's crosshairs.png`. 
+1. Navigate to `\budhud\#customization\crosshair images\whayay's crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
 3. Navigate to `\budhud\#customization\_enabled` and open `bh_crosshairs.res`.
 4. Find the section titled "whayay_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
@@ -51,7 +60,7 @@ Credits:
 whayay, fog, garm3n, konr, Knuckles
 
 ### Damage Flash
-Damage flash can be modified or disabled in `\budhud\#customization\_enabled\bh_colors.res`.
+Damage flash can be modified or disabled in `\budhud\#customization\_enabled\bh_colors.res`. This is located under the section titled "Crosshair Colors"
 
 ## Adding Custom Server Favorites
 To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
