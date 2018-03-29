@@ -59,8 +59,8 @@ Custom crosshairs available can be viewed in `\budhud\#customization\crosshair i
 Credits:
 whayay, fog, garm3n, konr, Knuckles
 
-### Damage Flash
-Damage flash can be modified or disabled in `\budhud\#customization\_enabled\bh_colors.res`. This is located under the section titled "Crosshair Colors"
+### Damage Flash (crosshairs)
+Damage flash for custom crosshairs can be modified or disabled in `\budhud\#customization\_enabled\bh_colors.res`. This is located under the section titled "Crosshair Colors"
 
 ## Adding Custom Server Favorites
 To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
