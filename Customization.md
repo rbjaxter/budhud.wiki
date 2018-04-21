@@ -107,6 +107,8 @@ komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-vie
 ## Player Health Cross
 The player health cross can be enabled by navigating to `\budhud\#customization` and dragging `bh_health_cross.res` into `_enabled`.
 
+If you want your health to appear inside of the healthcross, move `bh_health_cross_inset.res` into `_enabled` instead.
+
 ## Uber Percentage Near Crosshair
 Uber percentage near crosshair can be enabled by navigating to `\budhud\#customization` and dragging `bh_uber_nearcrosshair.res` into `_enabled`. Note that this doesn't work properly with the Vaccinator.
 
