@@ -8,11 +8,9 @@
 Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead. 3/13/2018 note: this is now slightly out of date with the small file structure change, but it may still help.
 
 ## Download
-1. Navigate to [Code](https://github.com/rbjaxter/budhud).
+1. Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to download the latest version of the hud.
 
-2. Click the `Clone or Download` button in the top right. 
-
-3. Click `Download ZIP`. Alternatively, you can use [this link](https://github.com/rbjaxter/budhud/archive/master.zip).
+2. Alternatively, navigate to `Code` and then click on the green `Clone or download` button. Then, click `Download ZIP`.
 
 ## Installation
 1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
