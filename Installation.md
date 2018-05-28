@@ -24,9 +24,6 @@ Installation of the hud remains the same regardless of what you intend on using 
 Your file directory should now look similar to this picture: 
 ![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
 
-## Additional Information
-If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds).
-
 ## Troubleshooting
 
 > **Problem**: My game crashes after launch.
@@ -36,6 +33,9 @@ If you're looking to install a customized version of this HUD (such as Dane's), 
 > **Problem**: I've installed the hud correctly, but only the menu background works.
 
 **Solution**: This is likely due to a TF2 update. When there are major TF2 updates, the `ui_version` in `\budhud\info.vdf` is incremented by 1. This will cause the hud to not load.
+
+## Additional Information
+If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds).
 
 ***
 
