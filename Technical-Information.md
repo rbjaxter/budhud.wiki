@@ -15,10 +15,21 @@ Here's an example from my hud:
 
 ![Example 1](https://i.imgur.com/UJ4LiX1.png)
 
-When you load into a game, TF2 calls for the `basechat.res` file, located in `\<custom>\resource\ui`. The `#base` lines above tell TF2 to look at those three file paths and load them in ascending order. TF2 will first load `_tf2hud\resource\ui\globalchat.res`, then it will **overwrite** that file with changes made in `_budhud\resource\ui\globalchat.res"`, and so on. This means that I can tell TF2 to load the default hud files, _then_ my hud's changes, _then_ any streamer hud changes. This results in me being able to cleanly separate out the different changes I've made to my hud.
+When you load into a game, TF2 calls for the `basechat.res` file, located in `\<custom>\resource\ui`. The `#base` lines above tell TF2 to look at those three file paths and load them in ascending order. TF2 will first load `_tf2hud\resource\ui\globalchat.res`, then it will **overwrite** that file with changes made in `_budhud\resource\ui\globalchat.res`, and so on. This means that I can tell TF2 to load the default hud files, _then_ my hud's changes, _then_ any streamer hud changes. This results in me being able to cleanly separate out the different changes I've made to my hud, as well as prioritize the load orders for these files.
 
-The beauty of this is that I learned you could use this to "hide" files until they're needed. For instance, when you first download the hud, the folder called `_stream` is actually called `_stream_`. When the same file check is done in the above example, TF2 can't find the file in `_stream` because it doesn't exist. This prevents the streamer hud from loading, as the path doesn't technically exist. Knowing this, I also used this method with my hud's customization options to make it possible to simply drag and drop files into a folder called `_enabled`. The same concept is applied.
+The beauty of this is that I learned you could use this to "hide" files until they're needed. For instance, when you first download the hud, the folder called `_stream` is actually called `_stream_`. When the same file check is done in the above example, TF2 can't find the file in `_stream`. This prevents the streamer hud from loading, as the path doesn't technically exist. Knowing this, I also used this method with my hud's customization options to make it possible to simply drag and drop files into a folder called `_enabled`.
 
 ![Example 2](https://i.imgur.com/FAgSTLx.png)
 
-Here's a busier example. In general, I want the most important file changes at the top. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be called first (as TF2 won't be able to find the files). Then, the core hud files are loaded as well.
+Here's a busier example. I want customizations that are made to budhud at the top. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be called first; if you're enabling customizations, they should overwrite the default settings my hud sets.
+
+# Summary
+There are two ways to edit my hud.
+
+## The Easy Way
+For when you don't update your hud often. Make changes to files you want to change in the `\_budhud\` directory.
+
+## The Hard Way
+If you're a long-time supporter of budhud or YouTuber/Twitch streamer, feel free to reach out to me and I'll add in a `#users` folder for you. This would allow you to keep your customizations even through hud updates.
+
+I would love to do this for everyone, but it's a lot of work. The reason I do this for YouTubers and Twitch streamers is so their audience can quickly get their customizations, but I'm also okay with the idea of doing this for long-time hud users as I know they're going to continue using the hud. If I did it for everyone, there's always the chance I add in changes for someone only to have them stop using my hud.
