@@ -1,0 +1,1 @@
+This page is where I'll drop any technical information in regards to budhud, so others interested in how the hud works can understand it better.
