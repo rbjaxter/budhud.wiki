@@ -24,7 +24,7 @@ As an example of this, the font file `Lato-Semibold` in the same directory is `L
 
 Step 3. Navigate to `\custom\budhud\clientscheme.res` and open the file. 
 
-Step 4. At the top, uncomment `#base "bh_Lato.res"` and add a new line below it with `#base "bh_Carlito.res"` (in the case of our example).
+Step 4. At the top, comment out `#base "bh_Lato.res"` and add a new line below it with `#base "bh_Carlito.res"` (in the case of our example).
 
 ![Figure ???](http://i.imgur.com/kOXVdTa.png)
 
