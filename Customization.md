@@ -42,6 +42,8 @@ Custom crosshairs available can be viewed in `\budhud\#customization\crosshair i
 4. Find the section titled "whayay_crosshair" and change the letter next to `labelText` to whatever letter you chose from the screenshot.
 5. Set `visible` and `enabled` to 1.
 
+Note: for the "font" entry: You can use "CrosshairOL" for a crosshair with an outline or "CrosshairAA" for a smooth crosshair w/o an outline. You can also add "Small" or "Big" at the end to change the size. e.g. "CrosshairOLSmall"
+
 ### Knuckles' Crosshair
 1. Navigate to `\budhud\#customization\Crosshair Images\Knuckles' Crosshairs.png`. 
 2. Note the letter or number below the crosshair you would like to use.
