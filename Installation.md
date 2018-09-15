@@ -5,21 +5,22 @@
 
 
 ## Preface
-Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead. 3/13/2018 note: this is now slightly out of date with the small file structure change, but it may still help.
+Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead.
 
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to download the latest version of the hud.
 
-Alternatively, navigate to ![<> Code](https://i.imgur.com/GNHOZz8.png) and then click ![Clone or Download](https://i.imgur.com/urEysfY.png). Then, click ![Download ZIP](https://i.imgur.com/RjOm8ov.png).
+Alternatively, you can navigate to `<> Code` in the navbar above and then click `Clone or Download`. Then, hit `Download ZIP`.
 
 ## Installation
+
 1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
 
-2. Extract the hud with your preferred extraction method (I personally use [7zip](http://www.7-zip.org/download.html)).
+2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 
 3. Once extracted, you should have a folder called `budhud-master` that contains the folders `#Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`. This will also contain `.gitignore` and `README.md`. These two files can be ignored/deleted.
 
-4. Move this folder into your `custom` folder.
+4. Move `budhud-master` into your `custom` folder.
 
 Your file directory should now look similar to this picture: 
 ![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
