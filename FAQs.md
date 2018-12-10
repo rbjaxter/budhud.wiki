@@ -2,4 +2,15 @@
 
 **Q: When was this hud made?**
 
-**A:** The first version of the hud was started on June 28, 2014 and the revamped (and current) version was made on Aug 2, 2016. Here's what the old budhud looked like: https://imgur.com/a/fei6l
+**A:** The first version of the hud was started on June 28, 2014 and the revamped (and current) version was made on Aug 2, 2016. Here's what the old budhud looked like: https://imgur.com/a/fei6l.
+
+If you're interested in learning more, check this out: https://github.com/rbjaxter/budhud/wiki/Technical-Information
+
+**Q: I installed the hud but nothing is working :(**
+
+**A:** Verify that you've installed the hud correctly: https://github.com/rbjaxter/budhud/wiki/Installation
+If you've done this, post in the [Discord group](https://discord.gg/PTWkt3h) with specifics on what's happening and someone will help you out.
+
+**Q: **
+
+**A:** 
