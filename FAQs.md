@@ -1,5 +1,11 @@
 # Frequently Asked Questions (wip)
 
+>**Where can I change x thing about the hud?**
+
+Coming soon(tm)
+
+***
+
 >**When was this hud made?**
 
 The first version of the hud was started on June 28, 2014 and the revamped (and current) version was made on Aug 2, 2016. Here's what the old budhud looked like: https://imgur.com/a/fei6l.
