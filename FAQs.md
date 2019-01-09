@@ -1,3 +1,8 @@
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
+
+
+***
+
 # Frequently Asked Questions (wip)
 
 >**Why do I only see 6 players on my scoreboard?**
@@ -37,3 +42,9 @@ See the "Custom User HUDs" section in the [wiki](https://github.com/rbjaxter/bud
 >**What is the best way to get in touch with you?**
 
 Discord tends to be the best way. You can find me in the [budhud Discord](https://discord.gg/PTWkt3h)
+
+
+***
+
+
+[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
