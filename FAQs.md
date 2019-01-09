@@ -3,7 +3,7 @@
 
 ***
 
-# Frequently Asked Questions (wip)
+# Frequently Asked Questions
 
 >**Why do I only see 6 players on my scoreboard?**
 
