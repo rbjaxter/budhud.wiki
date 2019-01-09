@@ -1,8 +1,14 @@
 # Frequently Asked Questions (wip)
 
+>**Why do I only see 6 players on my scoreboard?**
+
+Minmode is enabled. To get the full scoreboard, enter `cl_hud_minmode 0` into your console.
+
+***
+
 >**Where can I change x thing about the hud?**
 
-Coming soon(tm)
+Spreadsheet coming soon(tm). Asking in Discord #help is your best bet until then.
 
 ***
 
