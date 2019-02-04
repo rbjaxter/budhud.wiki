@@ -15,7 +15,7 @@
 * [**Screenshots**](http://imgur.com/a/aJ1K5)
 * [**Discord**](https://discord.gg/PTWkt3h)
 * [**Steam**](http://steamcommunity.com/groups/budhud)
-* [**huds.tf**]()
+* [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
 ### HUD Customizations
 * [**Customization Options**](https://github.com/rbjaxter/budhud/wiki/Customization)
