@@ -5,6 +5,7 @@
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 
 ### HUD Links
+* [**Screenshots**](http://imgur.com/a/aJ1K5)
 * [**Discord**](https://discord.gg/PTWkt3h)
 * [**Steam**](http://steamcommunity.com/groups/budhud)
 * [**huds.tf**]()
