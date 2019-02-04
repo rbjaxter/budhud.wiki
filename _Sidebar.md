@@ -6,7 +6,7 @@
 
 
 ### HUD Information
-* [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
+* [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation){:target="_blank"}
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Technical Information**](https://github.com/rbjaxter/budhud/wiki/Technical-Information)
 * [**Credits**]()
