@@ -9,7 +9,7 @@
 * [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Technical Information**](https://github.com/rbjaxter/budhud/wiki/Technical-Information)
-* [**Credits**]()
+* [**Credits**](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
 
 ### HUD Links
 * [**Screenshots**](http://imgur.com/a/aJ1K5)
