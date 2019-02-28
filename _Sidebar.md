@@ -1,9 +1,7 @@
 ![]()
 # budhud wiki
-:warning: Under Construction :warning:
 
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
-
 
 ### HUD Information
 * [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
@@ -21,5 +19,3 @@
 * [**Customization Options**](https://github.com/rbjaxter/budhud/wiki/Customization)
 * [**Custom Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
 * [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
-
-* [****]()
