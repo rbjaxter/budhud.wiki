@@ -1,0 +1,2 @@
+## Adding Custom Server Favorites
+To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
