@@ -1,0 +1,1 @@
+All of budhud's colors are controlled in `\budhud\#customization\_enabled\bh_colors.res`.
