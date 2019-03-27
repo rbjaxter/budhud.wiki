@@ -26,3 +26,6 @@ Note: for the "font" entry: You can use "CrosshairOL" for a crosshair with an ou
 
 Credits:
 whayay, fog, garm3n, konr, Knuckles
+
+### Damage Flash (crosshairs)
+Damage flash for custom crosshairs can be modified or disabled in `\budhud\#customization\_enabled\bh_colors.res`. This is located under the section titled "Crosshair Colors"
