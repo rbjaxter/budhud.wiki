@@ -1,0 +1,1 @@
+Some users prefer their HUD to look slightly different from the core HUD, and their versions of the HUD can be found in `\budhud\#users\`. 
