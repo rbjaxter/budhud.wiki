@@ -4,3 +4,5 @@ If you plan to make changes to the hud, it is best to use a code editor such as 
 ##### Windows: Notepad++, http://notepad-plus-plus.org/ 
 
 ##### Mac: Sublime, http://www.sublimetext.com/2
+
+I've tried to make it as easy as possible to customize the hud, but I apologize if it's still complicated for ~IronHawk~ anyone!
