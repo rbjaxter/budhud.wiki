@@ -1,0 +1,1 @@
+Uber percentage near crosshair can be enabled by navigating to `\budhud\#customization` and dragging `bh_uber_nearcrosshair.res` into `_enabled`. Note that this doesn't work properly with the Vaccinator.
