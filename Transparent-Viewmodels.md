@@ -7,3 +7,6 @@
 If you experience issues with the viewmodels not working, enter this into your console: `exec bh_TransparentViewmodels.cfg`. This will set various commands necessary for transparent viewmodels to work. You can view this config in `\budhud\cfg`.
 
 Some people have luck with this working without these commands being entered, so I would try it without them added first.
+
+Credits:
+komorebi and JarateKing from http://teamfortress.tv/thread/21928/transparent-viewmodels-in-any-hud
