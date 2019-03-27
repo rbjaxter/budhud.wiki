@@ -1,5 +1,6 @@
 ![]()
 # budhud wiki
+🚨 Work in progress 🚨 
 
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 
@@ -15,7 +16,14 @@
 * [**Steam**](http://steamcommunity.com/groups/budhud)
 * [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
-### HUD Customizations
-* [**Customization Options**](https://github.com/rbjaxter/budhud/wiki/Customization)
-* [**Custom Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
-* [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
+### Customization Options
+* [****]()
+* [****]()
+* [****]()
+* [****]()
+* [****]()
+* [****]()
+* [****]()
+* [****]()
+* [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
+* [**Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
