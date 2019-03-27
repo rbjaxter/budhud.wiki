@@ -1,0 +1,1 @@
+To disable all appearances of names in-game, navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
