@@ -4,7 +4,7 @@ This HUD supports the display of closed captions to show who you damage above yo
 
 ## Appearance
 
-Coming eventually(tm)
+_Coming eventually(tm)_
 
 ## Enabling
 
