@@ -1,2 +1,11 @@
-## Adding Custom Server Favorites
-To add custom server favorites to the menu, navigate to `\budhud\resource\gamemenu.res` and change the IP under `command` as well as the description under `tooltip`. Additional information can be found in this file.
+## Description
+The two hearts that appear on the main menu are used to quickly connect oa server.
+
+## Enabling
+
+1. Navigate to `\budhud\resource\gamemenu.res` 
+2. Change the IP under `command` as well as the description under `tooltip`
+
+Additional information can be found in this file.
+
+***
