@@ -2,10 +2,6 @@
 
 This HUD supports the display of closed captions to show who you damage above your ammo.
 
-## Appearance
-
-_Coming eventually(tm)_
-
 ## Enabling
 
 Type `closecaption 1` in console
