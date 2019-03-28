@@ -16,10 +16,10 @@
 * [**Steam**](http://steamcommunity.com/groups/budhud)
 * [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
-### Customization Options
+### HUD Customizations
 * [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
 * [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
-* [**Custom User HUDs**](https://github.com/rbjaxter/budhud/wiki/Custom-User-HUDs)
+* [**YouTube/Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/Custom-User-HUDs)
 * [**Medic Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Medic-Rainbow-Ubercharge)
 * [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
 * [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
@@ -27,5 +27,7 @@
 * [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
 * [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
 * [**Uber Percentage near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
-* [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
+
+### Advanced Customizations
 * [**Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
+* [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
