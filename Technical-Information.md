@@ -22,14 +22,3 @@ The beauty of this is that I learned you could use this to "hide" files until th
 ![Example 2](https://i.imgur.com/FAgSTLx.png)
 
 Here's a busier example. I want customizations that are made to budhud at the top. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be called first; if you're enabling customizations, they should overwrite the default settings my hud sets.
-
-# Summary
-There are two ways to edit my hud.
-
-## The Easy Way
-For when you don't update your hud often. Make changes to files you want to change in the `\_budhud\` directory.
-
-## The Hard Way
-If you're a long-time supporter of budhud or YouTuber/Twitch streamer, feel free to reach out to me and I'll add in a `#users` folder for you. This would allow you to keep your customizations even through hud updates.
-
-I would love to do this for everyone, but it's a lot of work. The reason I do this for YouTubers and Twitch streamers is so their audience can quickly get their customizations, but I'm also okay with the idea of doing this for long-time hud users as I know they're going to continue using the hud. If I did it for everyone, there's always the chance I add in changes for someone only to have them stop using my hud.
