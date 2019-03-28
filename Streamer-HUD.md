@@ -1,1 +1,11 @@
-To disable all appearances of names in-game, navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
+## Description
+The streamer hud hides most information that could be used to find the server you're in. This includes player names, server name, avatars, and other miscellaneous things.
+
+## Enabling
+
+1. Navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
+
+Please note that this does not hide your chat, as it's better to use `hud_saytext_time 0`.
+You can run recommended stream hud commands by using `exec bh_streamcommands.txt`
+
+***
