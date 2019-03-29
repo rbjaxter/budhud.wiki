@@ -19,7 +19,7 @@
 ### Quick Customizations
 * [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
 * [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
-* [**Larger Health & Ammo](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
+* [**Larger Health & Ammo**](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
 * [**Main Menu: Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-Friends)
 * [**Main Menu: Hide News Pop-up**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-News-Pop-up)
 * [**Player Class 3D Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
