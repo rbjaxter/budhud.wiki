@@ -1,4 +1,4 @@
-![]()
+  ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
 🚨 Work in progress 🚨 
 
