@@ -1,6 +1,10 @@
 ## Description
 The transparent viewmodel customization turns your viewmodels transparent! Wow.
 
+## Appearance
+![](https://i.imgur.com/cHaBOAg.png)
+_Credit: Spacecoreflake
+
 ## Enabling
 
 1. Navigate to `\budhud\#customization`
