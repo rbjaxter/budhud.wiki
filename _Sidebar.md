@@ -29,8 +29,8 @@
 * [**TargetIDs: Health Cross**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Cross)
 * [**TargetIDs: Health Size**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Size)
 * [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
-* [**Uber Percentage near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
-* [**YouTube/Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
+* [**Uber Percentage Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
+* [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 
 ### General Customizations
 * [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
