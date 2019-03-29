@@ -17,12 +17,19 @@
 * [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
 ### Quick Customizations
+* [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
 * [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
+* [**Larger Health & Ammo](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
+* [**Main Menu: Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-Friends)
+* [**Main Menu: Hide News Pop-up**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-News-Pop-up)
+* [**Player Class 3D Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
 * [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 * [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
+* [**TargetIDs: Health Cross**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Cross)
+* [**TargetIDs: Health Size**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Size)
 * [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
 * [**Uber Percentage near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
-* [**YouTube/Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-Twitch-User-HUDs)
+* [**YouTube/Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 
 ### General Customizations
 * [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
