@@ -4,7 +4,7 @@ A health cross behind your HP can be displayed
 ## Appearance
 
 ![](https://i.imgur.com/frShLm6.png)
-_Picture Credit: Spacecoreflake_
+_Credit: Spacecoreflake_
 
 ## Enabling
 
