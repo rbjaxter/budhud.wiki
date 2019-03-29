@@ -2,6 +2,10 @@
 
 The chat starts in the top left by default, but there's an easy customization to move it into the lower left corner of your screen.
 
+## Appearance
+![](https://i.imgur.com/BgyslgI.png)
+_Credit: Spacecoreflake_
+
 ## Enabling
 
 1. Navigate to `\budhud\#customization`
