@@ -1,6 +1,9 @@
 ## Description
 A health cross behind your HP can be displayed
 
+## Appearance
+
+![](https://i.imgur.com/frShLm6.png)
 
 ## Enabling
 
