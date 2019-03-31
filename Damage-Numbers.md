@@ -1,5 +1,5 @@
 ## Description
-Damage numbers by default are shown at size 20 for the target damage number and 24 for static damage number.
+Damage numbers by default are shown at size 20 for the target damage number and 24 for the static damage number.
 
 ## Customizing
 
