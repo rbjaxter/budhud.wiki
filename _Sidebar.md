@@ -34,6 +34,7 @@
 
 ### General Customizations
 * [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
+* [**Damage Numbers**](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
 * [**Medic Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Medic-Rainbow-Ubercharge)
 * [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
