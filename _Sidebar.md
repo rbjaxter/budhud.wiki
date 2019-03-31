@@ -1,7 +1,5 @@
     ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
-🚨 Work in progress 🚨 
-
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 
 ### HUD Information
