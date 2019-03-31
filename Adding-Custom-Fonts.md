@@ -27,6 +27,6 @@ As an example of this, the font file `Lato-Semibold` in the same directory is `L
 
 ![Figure 3](http://i.imgur.com/MCxDf77.png)
 
-8. The HUD should now work properly with the new font.
+The HUD should now work properly with the new font.
 
 ***
