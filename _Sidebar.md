@@ -43,7 +43,7 @@
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
 
 ### Engineer Customizations
-* [**Engineer: Metal Location**](https://github.com/rbjaxter/budhud/wiki/Engineer:-Metal-Location)
+* [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Engineer:-Metal-Location)
 
 ### Medic Customizations
 * [**Medic Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Medic-Rainbow-Ubercharge)
