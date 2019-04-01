@@ -22,7 +22,6 @@
 * [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 * [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
 * [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
-* [**Uber Percentage Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
 * [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 
 ### TargetIDs
@@ -47,3 +46,4 @@
 
 ### Medic Customizations
 * [**Medic Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Medic-Rainbow-Ubercharge)
+* [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
