@@ -6,7 +6,7 @@ The streamer hud hides most information that could be used to find the server yo
 1. Navigate to `\custom\budhud\` and change the folder named `_stream_` to `_stream`.
 
 Please note that this does not hide your chat, as it's better to use `hud_saytext_time 0`.
-You can run recommended stream hud commands by using `exec bh_streamcommands.txt`
+You can run recommended stream hud commands by using `exec bh_streamcommands.txt`.
 
 If you find something that isn't hidden by this hud, let me know in the discord or the issue tracker!
 
