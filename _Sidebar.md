@@ -45,5 +45,6 @@
 * [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Engineer:-Metal-Location)
 
 ### Medic Customizations
-* [**Medic Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Medic-Rainbow-Ubercharge)
+* [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
+* [**Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Rainbow-Ubercharge)
 * [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
