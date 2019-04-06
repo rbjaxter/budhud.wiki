@@ -1,5 +1,5 @@
 ## Description
-The two hearts that appear on the main menu are used to quickly connect oa server.
+The two hearts that appear on the main menu are used to quickly connect to a server.
 
 ## Enabling
 
