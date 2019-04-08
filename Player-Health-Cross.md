@@ -1,5 +1,5 @@
 ## Description
-A health cross behind your HP can be displayed
+The health cross behind a player's health is disabled by default, but can be enabled.
 
 ## Appearance
 
