@@ -31,3 +31,5 @@ Your file directory should now look similar to this picture:
 
 ## Additional Information
 If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
+
+***
