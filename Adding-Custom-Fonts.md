@@ -29,4 +29,12 @@ As an example of this, the font file `Lato-Semibold` in the same directory is `L
 
 The HUD should now work properly with the new font.
 
+## Troubleshooting
+
+> **Problem**: My screen is white!
+
+**Solution**: In your modified clientscheme, verify that there isn't a space between the `#` and `base` in `#base`.
+* Correct: `#base "fonts/bh_lato.res"`
+* Incorrect: `# base "fonts/bh_lato.res"`
+
 ***
