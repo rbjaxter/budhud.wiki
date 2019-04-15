@@ -12,7 +12,7 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 ![Figure 1](https://i.imgur.com/pGlC5sv.png)
 
-3. Navigate to `\custom\budhud\clientscheme.res` and open the file. 
+3. Navigate to `\custom\budhud\resource\clientscheme.res` and open the file. 
 4. At the top, comment out `#base "fonts/bh_Lato.res"`. Then, add a new line below it containing `#base "bh_product_sans.res"`. This can be named whatever you want; it'll just need to match the name used for the file in Step 6.
 
 ![Figure 2](https://i.imgur.com/pjlycyh.png)
