@@ -1,6 +1,6 @@
 ## Description
 
-This HUD supports the display of closed captions to show who you damage above your ammo.
+This HUD supports the display of closed captions to show various important information above your ammo.
 
 ## Enabling
 
