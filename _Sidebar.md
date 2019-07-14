@@ -42,7 +42,8 @@
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
 
 ### Engineer Customizations
-* [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Engineer:-Metal-Location)
+* [**Building Display**](https://github.com/rbjaxter/budhud/wiki/Building-Display)
+* [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Metal-Location)
 
 ### Medic Customizations
 * [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
