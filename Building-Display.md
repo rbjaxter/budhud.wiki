@@ -1,5 +1,5 @@
 ## Description
-
+By default, the engineer building display appears in the center of the left side of your screen. This can be changed below.
 
 
 ## Customizing
