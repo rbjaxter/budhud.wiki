@@ -29,6 +29,9 @@ Your file directory should now look similar to this picture:
 
 **Solution**: This is likely due to a TF2 update. When there are major TF2 updates, the `ui_version` in `\budhud\info.vdf` is incremented by 1. This will cause the hud to not load.
 
+> **Problem**: Your hud, along with every other hud I try, does not work.
+**Solution:** Check to see if you have multiple TF2 installations. You may have TF2 on another hard drive, which may be causing issues.
+
 ## Additional Information
 If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
 
