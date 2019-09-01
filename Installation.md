@@ -22,6 +22,6 @@ Your file directory should now look similar to this picture:
 ## Additional Information
 If you're having issues installing the hud, check out the [**Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/Troubleshooting) page.
 
-If you're looking to install a customized version of this HUD (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
+If you want a customized version of budhud (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
 
 ***
