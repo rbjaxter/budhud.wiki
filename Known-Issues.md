@@ -12,6 +12,8 @@ These items are suspected to be present with the default hud.
 >
 > This can be bypassed by pressing `ENTER`.
 
+>**In MvM, opening the scoreboard while in the upgrade station causes boxes to form around text.**
+
 ## ✔️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
