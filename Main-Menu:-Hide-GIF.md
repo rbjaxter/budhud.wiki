@@ -4,7 +4,7 @@ The animated gif on the main menu is enabled by default, but can be disabled.
 ## Appearance
 
 ![](https://i.imgur.com/nuHEMox.png)
-_Credit: Spacecoreflake
+_Credit: Spacecoreflake_
 
 ## Enabling
 
