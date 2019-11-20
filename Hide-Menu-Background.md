@@ -1,5 +1,5 @@
 ## Description
-The background on the main menu is enabled by default, but can be disabled.
+The blue gradient background on the main menu is enabled by default and appears below the animated gif, but can be disabled by following the steps below.
 
 ## Enabling
 
