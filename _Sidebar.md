@@ -30,9 +30,10 @@
 * [**Health Size**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Size)
 
 ### Main Menu
-* [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-Friends)
-* [**Hide GIF**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-GIF)
-* [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Main-Menu:-Hide-MOTD)
+* [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
+* [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
+* [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
+* [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
 
 ### General Customizations
 * [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
