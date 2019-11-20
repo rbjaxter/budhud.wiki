@@ -1,8 +1,11 @@
-### Main Testers / Feedback
+### Testers & Feedback
 * Auzzie
+* Gamecube762
 * HunnyBunny
 * ly_dee
 * powah
+* sheybey
+* Virtual Panda
 * ... et al (from the Steam group, Discord, etc)!
 
 ### HUD Help
@@ -13,24 +16,20 @@
 * raysfire
 * Wiethoofd
 
-### External HUD Credits
-#### HUD Font
+### HUD Font
 * Lato, by Łukasz Dziedzic | http://www.lukaszdziedzic.eu/
 
-#### Custom Icons
+### Custom Icons
 * Freepik | http://www.freepik.com/
 
-#### Crosshairs
+### Crosshairs
 * Knuckles
 * Fog
 * whayay
 
-#### Closed Captions
+### Closed Captions
 clovervidia | https://steamcommunity.com/sharedfiles/filedetails/?id=167785751
 
-#### GFX Configs
-Comanglia | http://www.teamfortress.tv/25328/comanglia-s-config-fps-guide
-
-### Previous Fonts
+## Previous Fonts
 * Roboto Condensed | https://www.fontsquirrel.com/fonts/roboto
 * Designosaur | https://fontlibrary.org/en/font/designosaur
