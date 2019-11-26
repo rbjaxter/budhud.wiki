@@ -1,9 +1,10 @@
     ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
+_Popular topics marked with a star :star:_
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 
 ### HUD Information
-* [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
+* :star: [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/Troubleshooting)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
@@ -17,14 +18,14 @@
 * [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
 ### Quick Customizations
-* [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
+* :star: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
 * [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
-* [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
+* :star: [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
 * [**Larger Health & Ammo**](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
 * [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 * [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
 * [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
-* [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
+* :star: [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 
 ### TargetIDs
 * [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Cross)
@@ -37,11 +38,11 @@
 * [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
 
 ### General Customizations
-* [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
+* :star: [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
 * [**Damage Numbers**](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
 * [**Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
-* [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
-* [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
+* :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
+* :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
 
 ### Engineer Customizations
