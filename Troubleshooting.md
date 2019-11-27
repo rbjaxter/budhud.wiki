@@ -2,7 +2,9 @@
 
 > **Problem**: My game crashes after launch.
 
-**Solution**: Ensure that you moved the `budhud-master` folder, _not_ `_budhud`. The `budhud-master` folder should contain the files and folders shown below.
+**Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ `_budhud`. 
+
+The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`. It will look similar to the image below.
 
 ![](https://i.imgur.com/BImF33s.png)
 
