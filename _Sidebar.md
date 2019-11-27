@@ -1,6 +1,6 @@
     ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
-_Popular topics marked with a star :star:_
+_Popular topics marked with a :star:_
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 
 ### HUD Information
