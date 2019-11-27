@@ -28,8 +28,8 @@ _Popular topics marked with a :star:_
 * :star: [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 
 ### TargetIDs
-* [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Cross)
-* [**Health Size**](https://github.com/rbjaxter/budhud/wiki/TargetIDs:-Health-Size)
+* [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
+* [**Health Size**](https://github.com/rbjaxter/budhud/wiki/Health-Size)
 
 ### Main Menu
 * [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
