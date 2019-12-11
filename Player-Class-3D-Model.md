@@ -15,4 +15,7 @@ If you'd like to customize these yourself, follow these steps:
 2. Under `bh_classmodelpanel`, modify the `xpos` and `ypos` values to move the entire element around.
 3. To adjust the orientation of the player model further, check the comments under `model`.
 
+## Related Console Commands
+* `cl_hud_playerclass_use_playermodel <0/1>` - Disable/enable the 3d player model
+
 ***
