@@ -1,6 +1,6 @@
 ## Description
 
-The chat starts in the top left by default, but there's an easy customization to move it into the lower left corner of your screen.
+The chat starts in the top left by default, but can be easily moved into the lower left corner of your screen.
 
 ## Appearance
 ![](https://i.imgur.com/BgyslgI.png)
@@ -11,6 +11,10 @@ _Credit: Spacecoreflake_
 1. Navigate to `\budhud\#customization`
 2. Move either `bh_chat_lowerleft.res` into the `_enabled` folder
 
+## Manually Moving the Chat
 If you'd like to make your own changes to the chat's location, follow the same steps as above and then open the `bh_chat_lowerleft.res` file and modify the x and y positions to your liking.
+
+## Related Console Commands
+`hud_saytext_time` - Controls how long a message will stay on screen (`0` disables chat from appearing unless you open your chat window).
 
 ***
