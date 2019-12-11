@@ -15,6 +15,8 @@ _Credit: Spacecoreflake_
 If you'd like to make your own changes to the chat's location, follow the same steps as above and then open the `bh_chat_lowerleft.res` file and modify the x and y positions to your liking.
 
 ## Related Console Commands
-`hud_saytext_time` - Controls how long a message will stay on screen (`0` disables chat from appearing unless you open your chat window).
+`hud_saytext_time` `#` - Controls how long a message will stay on screen in seconds.
+
+`hud_saytext_time 0` disables chat from appearing unless you open your chat window.
 
 ***
