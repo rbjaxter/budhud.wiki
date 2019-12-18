@@ -14,8 +14,6 @@ These items are suspected to be present within the default hud.
 
 >**In MvM, opening the scoreboard while in the upgrade station causes boxes to form around text.**
 
->**When loading into a map, the "On Your Way"/map name sometimes overlaps with the class stats.**
-
 ## ✔️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
