@@ -1,3 +1,6 @@
+# NOTE: This page is no longer updated. Check the navigation on the right for the latest information.
+
+
 # Table of Contents: Customization
 1. [HUD Colors](https://github.com/rbjaxter/budhud/wiki/Customization#modifying-colors)
 2. [Custom Crosshairs](https://github.com/rbjaxter/budhud/wiki/Customization#crosshairs)
