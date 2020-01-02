@@ -1,4 +1,3 @@
-## Crosshairs
 Custom crosshairs available can be viewed in `\budhud\#customization\crosshair images`.
 
 ### whayay's Crosshair
