@@ -13,7 +13,7 @@ Wiethoofd used `#base` by having his hud's files reference the default tf2 hud f
 
 # Demonstration of #base
 
-`#base` is a lot like merging layers in photo editing software. The higher a layer is, the more "precedence" it has-- it will be displayed above any layers below it. Furthermore, anything you drew in a lower layer doesn't need to also be drawn in the upper layers. These two principles are what makes #base flexible, especially when it comes to updating TF2 when there are updates.
+`#base` is a lot like merging layers in photo editing software. The higher a layer is, the more "precedence" it has-- it will be displayed above any layers below it. Furthermore, anything you drew in a lower layer doesn't need to also be drawn in the upper layers. These two principles are what makes #base flexible, especially when it comes to updating the default TF2 hud files when there are updates.
 
 Here's an example from my hud:
 
