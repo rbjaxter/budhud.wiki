@@ -12,10 +12,10 @@ _Popular topics marked with a :star:_
 * [**Technical Information**](https://github.com/rbjaxter/budhud/wiki/Technical-Information)
 
 ### HUD Links
-* [**Screenshots**](http://imgur.com/a/aJ1K5)
-* [**Discord**](https://discord.gg/PTWkt3h)
-* [**Steam**](http://steamcommunity.com/groups/budhud)
-* [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
+* :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
+* :link: [**Discord**](https://discord.gg/PTWkt3h)
+* :link: [**Steam**](http://steamcommunity.com/groups/budhud)
+* :link: [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 
 ### Quick Customizations
 * :star: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
