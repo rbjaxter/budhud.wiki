@@ -4,17 +4,18 @@ Installation of the hud remains the same regardless of what you intend on using 
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to download the latest version of the hud.
 
-Alternatively, you can navigate to `<> Code` in the navbar above and then click `Clone or Download`. Then, hit `Download ZIP`.
+Alternatively, you can navigate to `<> Code` in the navbar above and then click `Clone or download`. Then, press `Download ZIP`.
 
 ## Installation
 
-1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
+1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `..\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
+Once extracted, you should have a folder called `budhud-master`.
 
-3. Once extracted, you should have a folder called `budhud-master` that contains the folders `#Customization`, `_budhud`, `_stream`, `_tf2hud`, `cfg`, `materials`, `resource`, and `scripts`. This will also contain `.gitignore` and `README.md`. These two files can be ignored/deleted.
+The only files that you **do not** need in the `budhud-master` folder are `.gitignore`, `README.md`, and `ref.txt`. These two files can either be left in the folder or deleted. **Every other file and folder is needed for the hud to work.**
 
-4. Move `budhud-master` into your `custom` folder.
+3. Move `budhud-master` into your `custom` folder.
 
 Your file directory should now look similar to this picture: 
 ![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
