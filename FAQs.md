@@ -30,4 +30,4 @@ See the "Custom User HUDs" section in the [wiki](https://github.com/rbjaxter/bud
 
 >**What is the best way to get in touch with you?**
 
-Discord tends to be the best way. You can find me in the [budhud Discord](https://discord.gg/PTWkt3h)
+Discord tends to be the best way. You can find me in the [budhud Discord](https://discord.gg/PTWkt3h).
