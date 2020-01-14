@@ -7,9 +7,7 @@ _Credit: Spacecoreflake_
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization`
-* If on Windows, drag `bh_transparentviewmodels_windows.res` into `_enabled`
-* If on Mac, drag `bh_transparentviewmodels_mac.res` into `_enabled`
+1. Navigate to [`\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and drag [`bh_transparentviewmodels.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_transparentviewmodels.res) into `_enabled`
 
 ### Troubleshooting
 If you experience issues with the viewmodels not working, try thesee steps:
