@@ -8,8 +8,8 @@ _Credit: Spacecoreflake_
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization`
-2. Move either `bh_chat_lowerleft.res` into the `_enabled` folder
+1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+2. Move either [`bh_chat_lowerleft.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_chat_lowerleft.res) into the `_enabled` folder
 
 ## Manually Moving the Chat
 If you'd like to make your own changes to the chat's location, follow the same steps as above and then open the `bh_chat_lowerleft.res` file and modify the x and y positions to your liking.
