@@ -8,9 +8,9 @@ _Credit: Spacecoreflake_
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization` 
-2. Move `bh_health_cross.res` into `_enabled`.
+1. Navigate to [`\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) 
+2. Move [`bh_health_cross.res`](https://github.com/rbjaxter/budhud/tree/master/%23customization) into `_enabled`.
 
-If you want your health to appear inside of the healthcross, move `bh_health_cross_inset.res` into `_enabled` instead.
+If you want your health to appear inside of the healthcross, move [`bh_health_cross_inset.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_health_cross_inset.res) into `_enabled` instead.
 
 ***
