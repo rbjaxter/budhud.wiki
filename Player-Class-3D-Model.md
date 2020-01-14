@@ -4,14 +4,14 @@ You can disable both the 3D model and static image of the class you're currently
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization`
-2. Move `bh_hudplayerclass_hideclass` into the `_enabled` folder
+1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+2. Move [`bh_hudplayerclass_hideclass.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_hudplayerclass_hideclass.res) into the `_enabled` folder
 
 ## Customizing
 
 If you'd like to customize these yourself, follow these steps:
 
-1. Navigate to `\budhud\_budhud\resource\ui\hudplayerclass.res`
+1. Navigate to [`..\budhud\_budhud\resource\ui\hudplayerclass.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/ui/hudplayerclass.res)
 2. Under `bh_classmodelpanel`, modify the `xpos` and `ypos` values to move the entire element around.
 3. To adjust the orientation of the player model further, check the comments under `model`.
 
