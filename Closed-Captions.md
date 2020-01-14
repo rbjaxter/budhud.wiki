@@ -8,7 +8,7 @@ Type `closecaption 1` in console
 
 If this doesn't work, try running `exec bh_captions.cfg` or `bh_captions_competitive.cfg`. 
 * `bh_captions_competitive.cfg` displays all of the captions available
-* `bh_captions` displays only important captions
+* `bh_captions.cfg` displays only important captions
 
 ***
 
