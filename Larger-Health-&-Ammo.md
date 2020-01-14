@@ -4,7 +4,7 @@ The default ammo and health text sizes are 40. These can be bumped up to 60 by f
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization`
-2. Move `bh_size_ammo` and `bh_size_health` into the `_enabled` folder
+1. Navigate to [`\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+2. Move [`bh_size_ammo.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_size_ammo.res) and [`bh_size_health.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_size_health.res) into the `_enabled` folder
 
 ***
