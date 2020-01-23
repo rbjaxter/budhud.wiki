@@ -14,7 +14,7 @@ The `budhud-master` folder should contain the files and folder shown on the [Git
 
 **Solution:** Check to see if you have multiple TF2 installations. You may have TF2 on another hard drive, which may be causing issues.
 
-> **Problem**: Your hud, along with every other hud I try, does not work (and my Windows files have two blue arrows on the icon).
+> **Problem**: Your hud, along with every other hud I try, does not work (and my Windows files have two blue arrows pointed at each other on the file/folder icons).
 
 **Solution:** The two blue arrows pointing at each other represent Window's file compression function, which is used to save space on Windows. This must be disabled for huds. To do so, do the following:
 1. Right-click on `budhud-master` in your custom folder
