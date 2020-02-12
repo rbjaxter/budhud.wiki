@@ -14,6 +14,7 @@ _Popular topics marked with a :star:_
 ### HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
 * :link: [**Discord**](https://discord.gg/PTWkt3h)
+* :link: [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 * :link: [**Steam**](http://steamcommunity.com/groups/budhud)
 
 ### Quick Customizations
