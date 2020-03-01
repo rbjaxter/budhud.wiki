@@ -44,7 +44,7 @@ _Popular topics marked with a :star:_
 * :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
 * :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
-* 🚧 [**Health Low Buff & Ammo Low Colors**](https://github.com/rbjaxter/budhud/wiki/Health-Low-Buff-&-Ammo-Low-Colors)
+* [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
 
 ### Engineer Customizations
 * [**Building Display**](https://github.com/rbjaxter/budhud/wiki/Building-Display)
