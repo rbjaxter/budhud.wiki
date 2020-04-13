@@ -13,7 +13,7 @@ Alternatively, you can navigate to `<> Code` in the navbar above and then click 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 Once extracted, you should have a folder called `budhud-master`.
 
-The only files that you **do not** need in the `budhud-master` folder are `.gitignore`, `README.md`, and `ref.txt`. These two files can either be left in the folder or deleted. **Every other file and folder is needed for the hud to work.**
+The only files that you **do not** need in the `budhud-master` folder are `.gitignore`, `README.md`, and `ref.txt`. These files can either be left in the folder or deleted. **Every other file and folder is needed for the hud to work.**
 
 3. Move `budhud-master` into your `custom` folder.
 
