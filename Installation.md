@@ -17,8 +17,8 @@ The only files that you **do not** need in the `budhud-master` folder are `.giti
 
 3. Move `budhud-master` into your `custom` folder.
 
-Your file directory should now look similar to this picture: 
-![Directory Appearance](http://i.imgur.com/2dDKbSl.png)
+IMPORTANT: Your file directory should now look similar to this picture: 
+![File Directory](https://i.imgur.com/reKRzh9.png)
 
 ## Additional Information
 If you're having issues installing the hud, check out the [**Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/Troubleshooting) page.
