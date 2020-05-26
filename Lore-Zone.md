@@ -1,3 +1,5 @@
+WELCOME TO THE 😎 LORE ZONE 😎
+
 This page is where I'll drop any random tidbits of information in regards to budhud, so others interested in any of the silly minutiae of how the hud works can potentially understand it better. For what it's worth, though, I'm pretty poor at explaining things, so I apologize in advance!
 
 # Origin
