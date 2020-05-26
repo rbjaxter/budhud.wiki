@@ -5,7 +5,6 @@ _Popular topics marked with a :star:_
 
 ### HUD Information
 * :star: [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
-* [**Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/Troubleshooting)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
 * [**Credits**](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
