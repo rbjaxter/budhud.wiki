@@ -20,9 +20,26 @@ The only files that you **do not** need in the `budhud-master` folder are `.giti
 IMPORTANT: Your file directory should now look similar to this picture: 
 ![File Directory](https://i.imgur.com/reKRzh9.png)
 
-## Additional Information
-If you're having issues installing the hud, check out the [**Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/Troubleshooting) page.
+## Troubleshooting
 
-If you want a customized version of budhud (such as Dane's), see the instructions [here](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
+> **Problem**: My game crashes after launch.
+
+**Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ `_budhud`. 
+
+The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`. It will look similar to the image below.
+
+![](https://i.imgur.com/BImF33s.png)
+
+> **Problem**: I've installed the hud correctly, but only the menu background is working.
+
+**Solution**: This is likely due to a TF2 update. When there are major TF2 updates, the `ui_version` in `info.vdf` needs to be incremented by 1. If this number does not match the default game's version, the hud will not load.
+
+> **Problem**: Your hud, along with every other hud I try, does not work.
+
+**Solution:** Check to see if you have multiple TF2 installations. You may have TF2 on another drive, which may be causing issues.
+
+> **Problem**: My problem is not listed here.
+
+**Solution:** Please feel free to post in the budhud Discord and someone will try to help you out!
 
 ***
