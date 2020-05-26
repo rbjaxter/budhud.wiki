@@ -1,13 +1,13 @@
-This page is where I'll drop any technical information in regards to budhud, so others interested in how the hud works can understand it better. I'll be honest, though: I suck at explaining things. Like a lot. sorry
+This page is where I'll drop any random tidbits of information in regards to budhud, so others interested in any of the silly minutiae of how the hud works can potentially understand it better. For what it's worth, though, I'm pretty poor at explaining things, so I apologize in advance!
 
 # Origin
 budhud was first started in June of 2014. Like most (if not all) huds at the time, budhud took the default tf2 hud files and made changes to them directly. While this made the process easy and quick, it came with the caveat of updates being a _huge_ pain in the ass. Any time there was an update that added/changed/removed code, hud developers would need to find what files changed and make the changes to their hud (a process I absolutely hated). 
 
 At the time, I was also making multiple versions of my hud for my friends to use while streaming (STAR_ hud, truktruk hud, etc). These colloquially became to be known as streamer huds, as they usually hid all names from the hud to prevent stream sniping. What this meant, though, was that any change I made to the main hud had to _also_ be made in the stream huds.
 
-In August 2016, I started to mess with the idea of remaking my hud from scratch, and I had learned of a hud technique from [Wiethoofd](https://github.com/Wiethoofd) commonly referred to as `#base`. The Valve developer wiki states that `#base` "reads the file and creates the controls as children of the panel that called the include statement." 
+In August 2016, I started to mess with the idea of remaking my hud from scratch, and I had learned of a hud technique from [Wiethoofd](https://github.com/Wiethoofd) referred to as `#base`. The Valve developer wiki says that `#base` "reads the file and creates the controls as children of the panel that called the include statement." 
 
-One way of using `#base` is to have the default tf2 file act as a "directing" file that contains all of the information needed for the file to work. A way to look at this is that you're telling TF2 "instead of having all of the code needed for this file to work in one place, I'm going to split it out into multiple files and then tell the _main_ file to look for those individual files".
+One way of using `#base` is to have the default TF2 file act as a "directing" file that contains all of the information needed for the file to work. A way to look at this is that you're telling TF2 "instead of having all of the code needed for this file to work in one place, I'm going to split it out into multiple files and then tell the _main_ file to look for those individual files".
 
 Wiethoofd used `#base` by having his hud's files reference the default tf2 hud files. This meant that, whenever there was an update, all he'd have to do is download the default hud files and overwrite his older copy of the default hud folder, and then #base would take care of the rest. This would save him the headache of having to go through and manually make those changes. I liked this idea a ton, and wanted to implement it on a bigger scale by building the entire hud off of the `#base` method.
 
@@ -27,8 +27,18 @@ One of the cool things I discovered was that you could also use this to "hide" f
 
 ![Example 2](https://i.imgur.com/FAgSTLx.png)
 
-Here's a more involved example. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be the files at the top first; if you're enabling customizations, they should overwrite anything the default hud would set. Since `#base` files are loaded in ascending order, a higher `#base` line results in higher priority. 
+Here's a more involved example. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be the files at the top first; if you're enabling customizations, they should overwrite anything the default hud would set. Since `#base` files are loaded in ascending order, a higher `#base` line results in higher priority.
 
 For more information on #base, I'd encourage you to check out JarateKing's explanation over [here.](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/1-APPENDIX/%23Base.md).
+
+# So, what do all the folders do?
+
+My hud uses a ton of folders primarily to keep everything organized. The way my hud is organized can be summarized as follows:
+* `_tf2hud` contains all of the core TF2 hud files necessary for the hud to work. They are slightly modified by a bat file I run, but otherwise untouched
+* `_budhud` contains all of my changes to the `_tf2hud` files
+* `_stream` contains changes that modify the `_budhud` and `_tf2hud` files to hide any server-revealing information
+* `#customization` contains any of budhud's various customization options. These changes will supersede every other file in the hud
+* `materials` contains any of the custom images and icons used in budhud
+* `resource` and `scripts` contain the files that TF2 actually look for when it first loads, and these files reference all of the above folders (`_tf2hud`, `_budhud`, `_stream`, and so on)
 
 also if you read all of this you should totally tell me in the [Discord](https://discord.gg/PTWkt3h) how much sense it made (if any). <3
