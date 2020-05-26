@@ -7,8 +7,7 @@ _Popular topics marked with a :star:_
 * :star: [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
-* [**Credits**](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
-* [**Technical Information**](https://github.com/rbjaxter/budhud/wiki/Technical-Information)
+* [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
 
 ### HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
