@@ -30,7 +30,7 @@ If you've done this, post in the [Discord group](https://discord.gg/PTWkt3h) wit
 
 >**How do I get <person's> hud?**
 
-See the "Custom User HUDs" section in the [wiki](https://github.com/rbjaxter/budhud/wiki/Customization#custom-user-huds).
+See the "Custom User HUDs" section in the [wiki](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs).
 
 ***
 
