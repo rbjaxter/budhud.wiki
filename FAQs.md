@@ -1,5 +1,11 @@
 # Frequently Asked Questions
 
+>**Do you plan to make budhud work in OpenFortress?**
+
+I have messed around with the idea. In theory, it shouldn't be that hard but I'm not sure of the best way to go about it (incorporating OpenFortress support into the core of budhud or creating a separate OpenFortress only hud). Along with this, OpenFortress is still in development, so I'm a bit hesitant to do anything major at the moment.
+
+***
+
 >**Why do I only see 6 players on my scoreboard?**
 
 Minmode is enabled. To get the full scoreboard, enter `cl_hud_minmode 0` into your console.
