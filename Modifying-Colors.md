@@ -4,7 +4,7 @@ There are many color customizatons that can be made to the hud. All of the instr
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization\_enabled\bh_colors.res`
+1. Navigate to [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res)
 2. Read through the notes included within the file
 
 ***
