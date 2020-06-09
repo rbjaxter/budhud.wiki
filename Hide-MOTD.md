@@ -8,6 +8,6 @@ _Picture Credit: Spacecoreflake_
 ## Enabling
 
 1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
-2. Move [`bh_mainmenu_hidemotd.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_mainmenu_hidemotd.res) into the `_enabled` folder
+2. Move [`bh_menu_hidemotd.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_menu_hidemotd.res) into the `_enabled` folder
 
 ***
