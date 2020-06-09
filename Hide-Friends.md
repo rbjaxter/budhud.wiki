@@ -3,7 +3,7 @@
 The friend's list that appears on the main menu underneath "Advanced Options" can be disabled.
 
 ![](https://i.imgur.com/QVRGMXF.png)
-_Picture Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
