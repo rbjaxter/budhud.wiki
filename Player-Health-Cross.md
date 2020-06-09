@@ -6,7 +6,7 @@ The health cross behind a player's health is disabled by default, but can be ena
 ## Appearance
 
 ![](https://i.imgur.com/frShLm6.png)
-_Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
