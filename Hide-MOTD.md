@@ -3,7 +3,7 @@
 The message of the day / news pop-up that appears on the menu can be disabled.
 
 ![](https://i.imgur.com/QIBAYXU.png)
-_Picture Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
