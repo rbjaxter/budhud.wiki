@@ -8,7 +8,7 @@ _Credit: Spacecoreflake_
 
 ## Enabling
 
-1. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled)
-2. Move or delete [`bh_mainmenu_gif.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_mainmenu_gif.res) from the _enabled folder
+1. Navigate to [`..\budhud\#customization\`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+2. Move [`bh_menu_hidegif.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_menu_hidegif.res) into the `_enabled` folder
 
 ***
