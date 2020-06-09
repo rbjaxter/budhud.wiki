@@ -3,7 +3,7 @@ This places an extra charge meter percentage just below your crosshair for visib
 
 ## Appearance
 ![](https://i.imgur.com/M11GXWh.png)
-_Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
