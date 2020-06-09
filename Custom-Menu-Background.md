@@ -21,6 +21,6 @@ This will ensure that your graphics settings do not affect the quality of the ba
 
 7. Navigate to `\budhud\materials\console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
 
-8. Finally, navigate to `\budhud\#customization\_enabled` and move or delete `bh_mainmenu_gif.res`.
+8. Finally, navigate to `\budhud\#customization\` and move `bh_menu_hidegif.res` into the `_enabled` folder.
 
 ***
