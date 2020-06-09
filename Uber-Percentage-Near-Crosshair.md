@@ -1,5 +1,5 @@
 ## Description
-This places an extra charge meter just below your crosshair for visibility.
+This places an extra charge meter percentage just below your crosshair for visibility.
 
 ## Appearance
 ![](https://i.imgur.com/M11GXWh.png)
@@ -7,6 +7,7 @@ _Credit: Spacecoreflake_
 
 ## Enabling
 
-1. Navigate to `\budhud\#customization` and dragging `bh_uber_nearcrosshair.res` into `_enabled`.
+1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+2. Move [`bh_uber_percentagenearcrosshair.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_uber_percentagenearcrosshair.res) into the `_enabled` folder
 
 ***
