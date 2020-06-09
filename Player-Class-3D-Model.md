@@ -5,7 +5,7 @@ You can disable both the 3D model and static image of the class you're currently
 ## Enabling
 
 1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
-2. Move [`bh_hudplayerclass_hideclass.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_hudplayerclass_hideclass.res) into the `_enabled` folder
+2. Move [`bh_player_hideclassmodel.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_player_hideclassmodel.res) into the `_enabled` folder
 
 ## Customizing
 
