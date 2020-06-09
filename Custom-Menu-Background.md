@@ -1,15 +1,8 @@
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
-
-
-***
-
-
-## Custom Main Menu Background
-Prerequisites:
+## Prerequisites:
 - VTFEdit - [Website](http://nemesis.thewavelength.net/index.php)
 - Find a wallpaper that matches your native TF2 resolution (otherwise, it will stretch)
 
-Steps:
+## Steps:
 
 1. Open VTFEdit
 
@@ -30,8 +23,4 @@ This will ensure that your graphics settings do not affect the quality of the ba
 
 8. Finally, navigate to `\budhud\#customization\_enabled` and move or delete `bh_mainmenu_gif.res`.
 
-
 ***
-
-
-[<< Table of Contents](https://github.com/rbjaxter/budhud/wiki)
