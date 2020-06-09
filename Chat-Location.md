@@ -4,7 +4,7 @@ The chat starts in the top left by default, but can be easily moved into the low
 
 ## Appearance
 ![](https://i.imgur.com/BgyslgI.png)
-_Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
