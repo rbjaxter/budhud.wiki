@@ -3,7 +3,7 @@ The transparent viewmodel customization turns your viewmodels transparent! Wow.
 
 ## Appearance
 ![](https://i.imgur.com/cHaBOAg.png)
-_Credit: Spacecoreflake_
+_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
 
 ## Enabling
 
