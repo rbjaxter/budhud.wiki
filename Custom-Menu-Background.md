@@ -1,5 +1,5 @@
 ## Prerequisites:
-- VTFEdit - [Website](http://nemesis.thewavelength.net/index.php)
+- VTFEdit - ~[Website](http://nemesis.thewavelength.net/index.php)~ [Website (Web Archive)](https://web.archive.org/web/20191114220525/http://nemesis.thewavelength.net/index.php?p=26) _Original website currently down_
 - Find a wallpaper that matches your native TF2 resolution (otherwise, it will stretch)
 
 ## Steps:
