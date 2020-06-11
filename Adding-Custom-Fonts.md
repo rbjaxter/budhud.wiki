@@ -1,6 +1,7 @@
 ## Prerequisites
 - A font of your choice
-- Some HUD experience
+- A decent amount of HUD experience
+- Notepad or Notepad++ (Notepad++ preferred)
 
 This will replace the default HUD's font everywhere it is used. Though this process is actually really easy once you've done it once or twice, it does still need a bit of a lengthy explanation.
 
@@ -17,7 +18,7 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 ![Figure 2](https://i.imgur.com/pjlycyh.png)
 
-5. Navigate to `\custom\budhud\resource\clientscheme\bh_fontdefs.res` and open the file.
+5. Navigate to `\custom\budhud\resource\clientscheme\bh_fontentries.res` and open the file.
 6. Scroll to the bottom of the file and add a new entry as shown in the image below. For the "name" field, use the name you found in the `Details` tab of the font in step 2.
 
 ![Figure 3](https://i.imgur.com/zg91ps0.png)
