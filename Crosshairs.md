@@ -1,3 +1,10 @@
+⚠️ The way crosshairs work will be changing in the next version of the hud! Specifically, there will be new crosshairs added, `labeltext` values will change, and the format in general will be slightly different.
+You can follow the changes here: https://github.com/rbjaxter/budhud/pull/343
+
+
+***
+
+
 Custom crosshairs available can be viewed below. These images are also located in [`..\budhud\#customization\Crosshair Images`](https://github.com/rbjaxter/budhud/tree/master/%23customization/Crosshair%20Images).
 
 Crosshair and damage flash colors for all crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
