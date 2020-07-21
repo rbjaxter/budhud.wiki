@@ -31,3 +31,28 @@ Crosshair size and outline can be changed by modifying the `font` value under th
 
 ## Crosshair Credits:
 whayay, fog, garm3n, konr, Knuckles
+
+***
+
+## Information
+Custom crosshairs available can be viewed below. These images are also located in [`..\budhud\#customization\Crosshair Images`](https://github.com/rbjaxter/budhud/tree/master/%23customization/Crosshair%20Images).
+
+# Enabling
+1. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`.
+2. Find the section titled `hud_crosshair_1` and change the letter next to `labelText` to whatever letter is associated with the crosshair above.
+3. Set `visible` and `enabled` to 1.
+
+## Crosshair Color and Damage Flash
+Colors for all crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+# Crosshair Size
+Crosshair size and outline can be changed by modifying the `font` value.
+
+## Credits:
+Fog - Fog's Crosshairs
+Pete - KnucklesCrosses
+Broesel - BroeselHUD Crosshairs
+Whayay - yahud Crosshairs
+Griever - ToonHud Crosshairs
+Seeker - Seekers Crosshair
+[Hypnotize](https://github.com/Hypnootize/TF2-Hud-Crosshairs) for creating a unified crosshair font
