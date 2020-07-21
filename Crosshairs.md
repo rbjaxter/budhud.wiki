@@ -1,5 +1,5 @@
 ⚠️ The way crosshairs work will be changing in the next version of the hud! Specifically, there will be new crosshairs added, `labeltext` values will change, and the format in general will be slightly different.
-You can follow the changes here: https://github.com/rbjaxter/budhud/pull/343
+You can follow the changes here: https://github.com/rbjaxter/budhud/pull/343 ⚠️
 
 
 ***
@@ -60,3 +60,5 @@ Whayay - yahud Crosshairs
 Griever - ToonHud Crosshairs
 Seeker - Seekers Crosshair
 [Hypnotize](https://github.com/Hypnootize/TF2-Hud-Crosshairs) for creating a unified crosshair font
+
+***
