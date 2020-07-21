@@ -33,20 +33,24 @@ Crosshair size and outline can be changed by modifying the `font` value under th
 whayay, fog, garm3n, konr, Knuckles
 
 ***
+_The information below pertains to the `development` branch, an upcoming set of changes to the hud._
 
 ## Information
-Custom crosshairs available can be viewed below. These images are also located in [`..\budhud\#customization\Crosshair Images`](https://github.com/rbjaxter/budhud/tree/master/%23customization/Crosshair%20Images).
+![Crosshair Image](https://user-images.githubusercontent.com/509599/88011804-1fde7300-cacd-11ea-8560-3a9f2ca73d41.png)
 
-# Enabling
+## Enabling
 1. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`.
-2. Find the section titled `hud_crosshair_1` and change the letter next to `labelText` to whatever letter is associated with the crosshair above.
+2. Find the section titled `hud_crosshair_1` and change the letter next to `labeltext` to whatever letter is associated with the crosshair above.
 3. Set `visible` and `enabled` to 1.
+
+## Crosshair Size
+Crosshair size and outline can be changed by modifying the `font` value. Acceptable values are any number between 10 and 30.
 
 ## Crosshair Color and Damage Flash
 Colors for all crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
 
-# Crosshair Size
-Crosshair size and outline can be changed by modifying the `font` value.
+## Enabling Multiple Crosshairs
+Up to three crosshairs can be added by default. To enable more crosshairs, simply enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set following the same steps as above.
 
 ## Credits:
 Fog - Fog's Crosshairs
