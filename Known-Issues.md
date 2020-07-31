@@ -3,8 +3,6 @@ These items are confirmed to be present within the default hud.
 >* When first opening "Matchmaking Settings" (ping control), the menu does not load but the screen will dim.
 
 >* When connecting to a server while already in a server, the loading bar appears in the center of the screen.
->
-> 🌟 This issue may now be fixed in the default hud.
 
 ## ❔ Unconfirmed TF2 Issues
 These items are suspected to be present within the default hud.
