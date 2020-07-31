@@ -5,20 +5,21 @@
 ![Crosshair Image](https://user-images.githubusercontent.com/509599/88011804-1fde7300-cacd-11ea-8560-3a9f2ca73d41.png)
 
 ## Enabling
-1. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`.
-2. Find the section titled `hud_crosshair_1` and change the letter next to `labeltext` to whatever letter is associated with the crosshair above.
-3. Set `visible` and `enabled` to 1.
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
+3. Find the section titled `hud_crosshair_1` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
+4. Set `visible` and `enabled` to 1
 
 ## Crosshair Size
 Crosshair size and outline can be changed by modifying the `font` value. Acceptable values are any number between 10 and 30.
 
 ## Crosshair Color and Damage Flash
-Colors for all crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
 
 ## Enabling Multiple Crosshairs
-Up to three crosshairs can be added by default. To enable more crosshairs, simply enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set following the same steps as above.
+Up to three crosshairs can be added by default. To enable more crosshairs, simply enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set separately by following the same steps above.
 
-## Credits:
+## Crosshair Credits:
 Fog - Fog's Crosshairs
 
 Pete - KnucklesCrosses
