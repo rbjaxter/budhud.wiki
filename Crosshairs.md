@@ -54,11 +54,17 @@ Up to three crosshairs can be added by default. To enable more crosshairs, simpl
 
 ## Credits:
 Fog - Fog's Crosshairs
+
 Pete - KnucklesCrosses
+
 Broesel - BroeselHUD Crosshairs
+
 Whayay - yahud Crosshairs
+
 Griever - ToonHud Crosshairs
+
 Seeker - Seekers Crosshair
-[Hypnotize](https://github.com/Hypnootize/TF2-Hud-Crosshairs) for creating a unified crosshair font
+
+Huge props to [Hypnotize](https://github.com/Hypnootize/TF2-Hud-Crosshairs) for creating a unified crosshair font!
 
 ***
