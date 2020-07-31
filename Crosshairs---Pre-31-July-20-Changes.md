@@ -1,4 +1,4 @@
-_The following information applies to those using a version of budhud that came out before July 31st, 2020._
+⚠️ _The following information applies to those using a version of budhud that came out before July 31st, 2020._ ⚠️
 
 Custom crosshairs available can be viewed below. These images are also located in [`..\budhud\#customization\Crosshair Images`](https://github.com/rbjaxter/budhud/tree/master/%23customization/Crosshair%20Images).
 
