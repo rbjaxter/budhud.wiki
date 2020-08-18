@@ -15,6 +15,15 @@ Other optional commands (taken from [the TF2 wiki](https://wiki.teamfortress.com
 
 ## Customizing
 
+Damage color shown above players is controlled by console commands:
+
+`hud_combattext_red 255`
+
+`hud_combattext_green 255`
+
+`hud_combattext_blue 255`
+
+To adjust other values (such as position):
 1. Navigate to [`..\custom\budhud\_budhud\huddamageaccount.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/ui/huddamageaccount.res)
 
 For damage display shown above the person you're damaging, change `delta_item_font` under `CDamageAccountPanel`
