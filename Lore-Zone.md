@@ -43,6 +43,16 @@ I use a variety of folders to keep my hud easy for me to work on:
 * `materials` contains any of the custom images and icons used in budhud
 * `resource` and `scripts` contain the files that TF2 actually look for when it first loads, and these files reference all of the above folders (`_tf2hud`, `_budhud`, `_stream`, and so on)
 
+# File Sizes
+budhud itself is actually fairly lightweight, but sees a majority of its overall file size attributed to backgrounds.
+
+As of 8/23/20:
+* TF2 Hud files: ~3.86 MB
+* budhud Files: ~4.46 MB
+* Materials: ~28.6 MB (~23 MB of backgrounds)
+
+**Overall Size**: ~37 MB (62% of which is backgrounds)
+
 
 ***
 
