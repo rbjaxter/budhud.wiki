@@ -35,7 +35,7 @@ Unfortunately due to the nature of font crosshairs, there will be cases where th
 ![Legacy whayay Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/whayay's%20crosshairs.png)
 
 ## Enabling
-1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **below** it
 2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
 3. Find the section titled `hud_crosshair_whayay` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
 4. Set `visible` and `enabled` to 1
@@ -65,7 +65,7 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 ![Legacy Fog Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Fog's%20crosshairs.png)
 
 ## Enabling
-1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **below** it
 2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
 3. Find the section titled `hud_crosshair_fog` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
 4. Set `visible` and `enabled` to 1
