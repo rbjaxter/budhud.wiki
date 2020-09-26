@@ -1,8 +1,14 @@
+## Description
+There are currently **four** different crosshair fonts included in this hud:
+* Unified crosshairs
+* whayay's crosshairs _(Legacy)_
+* Knuckles' crosshairs _(Legacy)_
+* Fog's crosshairs _(Legacy)_
 
-⚠️ _The information below pertains to the latest version of the hud. For the older crosshair instructions, see [here](https://github.com/rbjaxter/budhud/wiki/Crosshairs---Pre-31-July-20-Changes)_. ⚠️
+Please note that legacy crosshairs have an extra step in the instructions below. Having this extra step prevents the game load time from being too exorbitant. 
 
-## HUD Crosshairs
-![Crosshair Image](https://user-images.githubusercontent.com/509599/88011804-1fde7300-cacd-11ea-8560-3a9f2ca73d41.png)
+# Unified Crosshairs
+![Unified Crosshair Image](https://user-images.githubusercontent.com/509599/88011804-1fde7300-cacd-11ea-8560-3a9f2ca73d41.png)
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
@@ -11,9 +17,6 @@
 4. Set `visible` and `enabled` to 1
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
-
-## Crosshair Size & Outline
-Crosshair size and outline can be changed by modifying the `font` value. Acceptable size values are any number between 10 and 30.
 
 ## Crosshair Color and Damage Flash
 Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
@@ -27,6 +30,51 @@ If your crosshairs are not centered correctly, you can either:
 * Increase or decrease the font size
 
 Unfortunately due to the nature of font crosshairs, there will be cases where they cannot be truly centered.
+
+# Legacy Crosshair: whayay
+![Legacy whayay Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/whayay's%20crosshairs.png)
+
+## Enabling
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
+3. Find the section titled `hud_crosshair_whayay` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
+4. Set `visible` and `enabled` to 1
+5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_whayay.res` into the `_enabled` folder
+
+If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
+
+## Crosshair Color and Damage Flash
+Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+# Legacy Crosshair: Knuckles
+![Legacy Knuckles Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Knuckles'%20Crosshairs.png)
+
+## Enabling
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
+3. Find the section titled `hud_crosshair_knuckles` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
+4. Set `visible` and `enabled` to 1
+5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_knuckles.res` into the `_enabled` folder
+
+If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
+
+## Crosshair Color and Damage Flash
+Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+# Legacy Crosshair: Fog
+![Legacy Fog Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Fog's%20crosshairs.png)
+
+## Enabling
+1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
+2. Navigate to [`..\budhud\#customization\_enabled`](https://github.com/rbjaxter/budhud/tree/master/%23customization/_enabled) and open `bh_crosshairs.res`
+3. Find the section titled `hud_crosshair_fog` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
+4. Set `visible` and `enabled` to 1
+5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_fog.res` into the `_enabled` folder
+
+If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
+
+## Crosshair Color and Damage Flash
+Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
 
 ## Crosshair Alternatives
 You can use a website such as [cfg.tf](https://cfg.tf/tools/crosshairs/) to generate VTF crosshairs, which will allow you to assign specific crosshairs to specific weapons. I don't provide support for this, but you shouldn't run into any issues using this with the hud.
