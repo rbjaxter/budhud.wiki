@@ -1,7 +1,7 @@
     ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
-* _Popular topics marked with a :star:_
-* _Quick customizations marked with a :zap:_
+* _Popular topics = :star:_
+* _Quick customizations = :zap:_
 
 ## General Information
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
