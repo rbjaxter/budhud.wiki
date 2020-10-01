@@ -1,48 +1,52 @@
     ![](https://i.imgur.com/rrHLPKM.jpg)
 # budhud wiki
-_Popular topics marked with a :star:_
-* [**Home**](https://github.com/rbjaxter/budhud/wiki)
+* _Popular topics marked with a :star:_
+* _Quick customizations marked with a :zap:_
 
-### HUD Information
-* :star: [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
+## General Information
+* [**Home**](https://github.com/rbjaxter/budhud/wiki)
+* [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
 * [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
 
-### HUD Links
+## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
 * :link: [**Discord**](https://discord.gg/PTWkt3h)
 * :link: [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
 * :link: [**Steam**](http://steamcommunity.com/groups/budhud)
 
-### Quick Customizations
-* :star: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
-* [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
-* :star: [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
-* [**Larger Health & Ammo**](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
-* [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
-* [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
-* [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
-* :star: [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
+## Customizations
+
+### General UI
+* :star::zap: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
+* :star::zap: [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
+* :star::zap: [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
+* :star: [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
+* :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
+* :zap: [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
+* :zap: [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
+* :zap: [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
+* [**Damage Numbers**](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
+
+### Health and Ammo
+* :zap: [**Larger Health & Ammo**](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
+* :zap: [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 
 ### TargetIDs
 * [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
 * [**Health Size**](https://github.com/rbjaxter/budhud/wiki/Health-Size)
 
 ### Main Menu
+* :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
+* [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
 * [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
 * [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
 * [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
 * [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
 
-### General Customizations
-* :star: [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
-* [**Damage Numbers**](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
-* [**Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
-* :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
-* :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
-* [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
-* [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
+### Payload
+* [**Custom Payload Icons**](https://github.com/rbjaxter/budhud/wiki/Custom-Payload-Icons)
 
 ### Engineer Customizations
 * [**Building Display**](https://github.com/rbjaxter/budhud/wiki/Building-Display)
@@ -52,3 +56,7 @@ _Popular topics marked with a :star:_
 * [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
 * [**Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Rainbow-Ubercharge)
 * [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
+
+### Advanced
+* [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
+* [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
