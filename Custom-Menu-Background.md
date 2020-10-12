@@ -29,14 +29,13 @@ This will ensure that your graphics settings do not affect the quality of the ba
 
 ## Animated Gif Background Steps:
 
-1. Extract the individual frames of the gif you'd like to use
-This can be done with a website such as this [this](https://ezgif.com/split)
+1. Extract the individual frames of the gif you'd like to use. This can be done with a website such as this [this](https://ezgif.com/split)
 
 2. Open VTFEdit
 
 3. Navigate to `File > Import` and select all of the individual frames of the gif
 
-4. On the next screen, leave the options to their defaults and hit okay.
+4. On the next screen, leave the options to their defaults and hit okay
 
 ![Fig 1](https://i.imgur.com/xDmb8Fe.png)
 
