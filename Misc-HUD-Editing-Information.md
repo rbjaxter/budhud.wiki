@@ -96,7 +96,9 @@
 
 ## xpos: cs-0.5, ypos: cs-0.5
 * Centers the element, and then moves the element by the offset of its parent
+* In this example, the element is placed in the middle of the screen and then uses a negative offset to properly center it
 ![cs-0.5 cs-0.5](https://user-images.githubusercontent.com/509599/96358576-9afbf900-10bd-11eb-81f0-1aeb56faa765.png)
 
 ## References
-https://developer.valvesoftware.com/wiki/VGUI_Position_and_Size_Flags
+* Valve Developer Wiki: https://developer.valvesoftware.com/wiki/VGUI_Position_and_Size_Flags
+* HUDS.TF Discord: https://discord.com/invite/C2EeDee
