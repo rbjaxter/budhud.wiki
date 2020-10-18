@@ -52,7 +52,8 @@ Given the above test element, these are how changes solely to the `xpos` and `yp
 ![0 0](https://user-images.githubusercontent.com/509599/96358467-5b80dd00-10bc-11eb-9ddb-94cb39370518.png)
 
 ## xpos: 0, ypos: 479
-* This shows how y-based screen space is fixed to 480 units (479 = only showing one unit's worth of pixels in the bottom left)
+* This shows how y-based screen space is fixed to 480 units
+* ypos: 479 equates to only showing one unit's worth of pixels in the bottom left
 ![0 479](https://user-images.githubusercontent.com/509599/96358506-c29e9180-10bc-11eb-98f1-39bb36598236.png)
 
 ## xpos: r0, ypos: r0
