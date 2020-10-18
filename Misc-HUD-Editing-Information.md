@@ -1,7 +1,8 @@
 # Element Positioning
-* xpos/ypos/wide/tall are controlled by units, not actual pixels
+* xpos/ypos/wide/tall are controlled by units, not actual screen pixels
 * xpos is dependent on user resolution
-* ypos is always 480
+* ypos is always 480 units
+* Elements are moved from the top left corner of their box
 
 ## Test Element
 ```
@@ -33,17 +34,19 @@ Given the above test element, these are how values affect it
 ![0 0](https://user-images.githubusercontent.com/509599/96358467-5b80dd00-10bc-11eb-9ddb-94cb39370518.png)
 
 ## xpos: 0, ypos: 479
-* This shows how y-based screen space is fixed to 480 units
+* This shows how y-based screen space is fixed to 480 units (one layer of pixels showing in the bottom left)
 ![0 479](https://user-images.githubusercontent.com/509599/96358506-c29e9180-10bc-11eb-98f1-39bb36598236.png)
 
 ## xpos: r0, ypos: r0
 * r-value: the "r" refers to (in my head) "reverse"
 * xpos: Value moves from right to left
 * ypos: Value moves from bottom to top
+* Element not visible and appearing just off-screen
 ![r0 r0](https://user-images.githubusercontent.com/509599/96358609-f928dc00-10bd-11eb-90c9-e13a1ba3d1a4.png)
 
 ## xpos: r100, ypos: r100
 * x/ypos r100
+* Element is now visible because we've told it to move the size of its wide/tall value
 ![r100 r100](https://user-images.githubusercontent.com/509599/96358591-c7177a00-10bd-11eb-8086-5dd63b6277b3.png)
 
 ## xpos: c0, ypos: 240
