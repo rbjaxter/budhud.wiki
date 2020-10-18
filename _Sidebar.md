@@ -9,6 +9,7 @@
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
 * [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
+* [**Misc HUD Stuff**](https://github.com/rbjaxter/budhud/wiki/Misc-HUD-Editing-Information)
 
 ## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
