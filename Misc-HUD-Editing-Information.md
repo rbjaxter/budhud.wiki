@@ -25,7 +25,7 @@
 		"paintbackgroundtype"	"0"
     }
 ```
-Given the above test element, these are how values affect it
+Given the above test element, these are how changes solely to the `xpos` and `ypos` values affect it
 
 ## xpos: 0, ypos: 0
 * Normal value
