@@ -1,26 +1,31 @@
 # Element Positioning
-* xpos/ypos/wide/tall are controlled by units, not actual screen pixels
-* xpos is dependent on user resolution
-* ypos is always 480 units
-* Elements are moved from the top left corner of their box (depending on pin type, pinned elements may move differently than this)
+* xpos/ypos/wide/tall are controlled by units, not screen pixels
+* Minimum screen size is 640x480
+* Maximum xpos is dependent on user resolution
+* Maximum ypos value is 480
+* In general, elements are moved from the top left corner of their box (depending on pin type, pinned elements may move differently than this)
 
 ## Quick Reference
 
 ### Normal Value
-* xpos: Value moves from **left** to **right**
-* ypos: Value moves from **top** to **bottom**
+* xpos: Element moves from **left** to **right**
+* ypos: Element moves from **top** to **bottom**
 
 ### r (reverse) Value
-* xpos: Value moves from **right** to **left**
-* ypos: Value moves from **bottom** to **top**
+* xpos: Element moves from **right** to **left**
+* ypos: Element moves from **bottom** to **top**
 
 ### c (center) Value
-* xpos: Value moves from the center of the screen from **left** to **right**
-* ypos: Value moves from the center of the screen from **top** to **bottom**
+* xpos: Element moves from the center of the screen from **left** to **right**
+* ypos: Element moves from the center of the screen from **top** to **bottom**
 
 ### s (scale) Value
-* xpos: Value moves based on a **percentage** of the **total size of its parent** (e.g., its wide value)
-* ypos: Value moves based on a **percentage** of the **total size of its parent** (e.g., its tall value)
+* xpos/ypos: Element's position is based on a **percentage** of the **total size of its parent** (e.g., its wide or tall value)
+* Example: s0.5 will move the element 50% of the distance of the parent's wide or tall value
+
+### f (fill) Value
+* wide/tall: Element extends the length of the parent and then subtracts the specified offset
+* If no offset given (e.g., `f0`), it will fill the entire distance
 
 ## Test Element
 ```
@@ -70,6 +75,7 @@
 
 ## xpos: c0, ypos: 240
 * c-value: the "c" refers to "center"
+* Offset: whole number representing a unit
 * ypos 240 (480 total y-based screen space divided by 2) places the element in the center of the screen
 ![c0 240](https://user-images.githubusercontent.com/509599/96358539-1dd08400-10bd-11eb-8bbb-aeaadfed299c.png)
 
@@ -81,7 +87,16 @@
 * Centers the element, and then moves the element by 50 units (half of its wide and tall value, thus centering it
 ![c-50 c-50](https://user-images.githubusercontent.com/509599/96358568-80298480-10bd-11eb-8a61-0764c64d22b0.png)
 
-## xpos: cs-0.5, ypos: cs-0.5
+## xpos: s1, ypos: s1
 * s-value: the "s" refers to "scale"
-* Centers the element, and then moves the element by 50% of its parent (in this case, wide and tall)
+* Offset: Percentage in decimal form
+* Element will be offset by a percentage of its wide/tall or parent value
+* In this example, the element is being offset by 100% of its wide and tall values (`100`)
+![s1 s1](https://user-images.githubusercontent.com/509599/96360922-2bdece80-10d6-11eb-90a6-f03a6bbe174c.png)
+
+## xpos: cs-0.5, ypos: cs-0.5
+* Centers the element, and then moves the element by the offset of its parent
 ![cs-0.5 cs-0.5](https://user-images.githubusercontent.com/509599/96358576-9afbf900-10bd-11eb-81f0-1aeb56faa765.png)
+
+## References
+https://developer.valvesoftware.com/wiki/VGUI_Position_and_Size_Flags
