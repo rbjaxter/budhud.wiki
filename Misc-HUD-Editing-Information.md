@@ -4,6 +4,24 @@
 * ypos is always 480 units
 * Elements are moved from the top left corner of their box
 
+## Quick Reference
+
+### Normal Value
+* xpos: Value moves from **left** to **right**
+* ypos: Value moves from **top** to **bottom**
+
+### r (reverse) Value
+* xpos: Value moves from **right** to **left**
+* ypos: Value moves from **bottom** to **top**
+
+### c (center) Value
+* xpos: Value moves from the center of the screen from **left** to **right**
+* ypos: Value moves from the center of the screen from **top** to **bottom**
+
+### s (scale) Value
+* xpos: Value moves based on a percentage of the total size of its parent (e.g., its wide value)
+* ypos: Value moves based on a percentage of the total size of its parent (e.g., its tall value)
+
 ## Test Element
 ```
 	"Test Element"	
@@ -29,8 +47,8 @@ Given the above test element, these are how changes solely to the `xpos` and `yp
 
 ## xpos: 0, ypos: 0
 * Normal value
-* xpos: Value moves from left to right
-* ypos: Value moves from top to bottom
+* xpos: Value moves from **left** to **right**
+* ypos: Value moves from **top** to **bottom**
 ![0 0](https://user-images.githubusercontent.com/509599/96358467-5b80dd00-10bc-11eb-9ddb-94cb39370518.png)
 
 ## xpos: 0, ypos: 479
@@ -39,13 +57,12 @@ Given the above test element, these are how changes solely to the `xpos` and `yp
 
 ## xpos: r0, ypos: r0
 * r-value: the "r" refers to (in my head) "reverse"
-* xpos: Value moves from right to left
-* ypos: Value moves from bottom to top
-* Element not visible and appearing just off-screen
+* xpos: Value moves from **right** to **left**
+* ypos: Value moves from **bottom** to **top**
+* Element not visible and appearing just off-screen in the bottom right
 ![r0 r0](https://user-images.githubusercontent.com/509599/96358609-f928dc00-10bd-11eb-90c9-e13a1ba3d1a4.png)
 
 ## xpos: r100, ypos: r100
-* x/ypos r100
 * Element is now visible because we've told it to move the size of its wide/tall value
 ![r100 r100](https://user-images.githubusercontent.com/509599/96358591-c7177a00-10bd-11eb-8086-5dd63b6277b3.png)
 
