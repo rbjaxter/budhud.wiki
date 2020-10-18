@@ -2,7 +2,7 @@
 * xpos/ypos/wide/tall are controlled by units, not actual screen pixels
 * xpos is dependent on user resolution
 * ypos is always 480 units
-* Elements are moved from the top left corner of their box
+* Elements are moved from the top left corner of their box (depending on pin type, pinned elements may move differently than this)
 
 ## Quick Reference
 
@@ -43,7 +43,8 @@
 		"paintbackgroundtype"	"0"
     }
 ```
-Given the above test element, these are how changes solely to the `xpos` and `ypos` values affect it
+* Given the above test element, the images below show how changes solely to the `xpos` and `ypos` values affect it. 
+* This element is not nested within another element (which would make that element this one's "parent"). Because of this, the "parent" of this `"Test Element"` is the actual screen space.
 
 ## xpos: 0, ypos: 0
 * Normal value
