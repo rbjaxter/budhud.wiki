@@ -20,7 +20,7 @@
 * ypos: Element moves from the center of the screen from **top** to **bottom**
 
 ### s (scale) Value
-* xpos/ypos: Element's position is based on a **percentage** of the **total size of its parent** (e.g., its wide or tall value)
+* xpos/ypos: Element's position is based on a **percentage** of the **total size of the element** (e.g., its wide or tall value)
 * Example: s0.5 will move the element 50% of the distance of the parent's wide or tall value
 
 ### f (fill) Value
@@ -95,7 +95,7 @@
 ![s1 s1](https://user-images.githubusercontent.com/509599/96360922-2bdece80-10d6-11eb-90a6-f03a6bbe174c.png)
 
 ## xpos: cs-0.5, ypos: cs-0.5
-* Centers the element, and then moves the element by the offset of its parent
+* Centers the element, and then moves the element by the offset of its own size
 * In this example, the element is placed in the middle of the screen and then uses a negative offset to properly center it
 * Same result is achieved with `xpos: c-50, ypos: c-50`, but with this method you'd only need to make changes to your wide/tall values to keep the element properly centered
 ![cs-0.5 cs-0.5](https://user-images.githubusercontent.com/509599/96358576-9afbf900-10bd-11eb-81f0-1aeb56faa765.png)
