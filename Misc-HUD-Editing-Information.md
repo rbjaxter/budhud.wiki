@@ -11,7 +11,7 @@
 * xpos: Element moves from **left** to **right**
 * ypos: Element moves from **top** to **bottom**
 
-### r (reverse) Value
+### r (reverse/right) Value
 * xpos: Element moves from **right** to **left**
 * ypos: Element moves from **bottom** to **top**
 
@@ -63,7 +63,7 @@
 ![0 479](https://user-images.githubusercontent.com/509599/96358506-c29e9180-10bc-11eb-98f1-39bb36598236.png)
 
 ## xpos: r0, ypos: r0
-* r-value: the "r" refers to (in my head) "reverse"
+* r-value: the "r" refers to (in my head) "reverse" but more likely means "right"
 * xpos: Value moves from **right** to **left**
 * ypos: Value moves from **bottom** to **top**
 * Element not visible and appearing just off-screen in the bottom right
