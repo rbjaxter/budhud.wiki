@@ -4,11 +4,11 @@ Installation of the hud remains the same regardless of what you intend on using 
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to download the latest version of the hud.
 
-Alternatively, you can navigate to `<> Code` in the navbar above and then click `Clone or download`. Then, press `Download ZIP`.
+Alternatively, you can navigate to `<> Code` in the navbar above, click `Code`, and then press `Download ZIP`.
 
 ## Installation
 
-1. Ensure that you have a `custom` folder in your TF2 directory. The default install directory is `..\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
+1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 Once extracted, you should have a folder called `budhud-master`.
@@ -17,10 +17,18 @@ The only files that you **do not** need in the `budhud-master` folder are `.giti
 
 3. Move `budhud-master` into your `custom` folder.
 
-IMPORTANT: Your file directory should now look similar to this picture: 
+Your file directory should now look similar to this picture: 
 ![File Directory](https://i.imgur.com/reKRzh9.png)
 
+**IMPORTANT**: The installation path for any TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`.
+
+* Incorrect Install: `..\tf\custom\budhud-master\budhud-master`
+* Incorrect Install: `..\tf\custom\_budhud`
+* Correct Install: `..\tf\custom\budhud-master`
+
 ## Troubleshooting
+
+`Default HUD Updater.bat` (located in the root hud directory) can be run to check for the most common installation issues.
 
 > **Problem**: My game crashes after launch.
 
