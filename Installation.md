@@ -27,12 +27,12 @@ Your file directory should now look similar to this picture:
 * Correct Install: `..\tf\custom\budhud-master`
 
 ## Troubleshooting
+_Note: `Default HUD Updater.bat` (located in the root hud directory) can be run to check for the most common installation issues._
 
-`Default HUD Updater.bat` (located in the root hud directory) can be run to check for the most common installation issues.
 
 > **Problem**: My game crashes after launch.
 
-**Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ `_budhud`. 
+**Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ just `_budhud`. 
 
 The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`. It will look similar to the image below.
 
