@@ -1,9 +1,9 @@
 ## Description
 There are currently **four** different crosshair fonts included in this hud:
-* Unified crosshairs
-* whayay's crosshairs _(Legacy)_
-* Knuckles' crosshairs _(Legacy)_
-* Fog's crosshairs _(Legacy)_
+* [Unified crosshairs](https://github.com/rbjaxter/budhud/wiki/Crosshairs#unified-crosshairs)
+* [whayay's crosshairs _(Legacy)_](https://github.com/rbjaxter/budhud/wiki/Crosshairs#legacy-crosshair-whayay)
+* [Knuckles' crosshairs _(Legacy)_](https://github.com/rbjaxter/budhud/wiki/Crosshairs#legacy-crosshair-knuckles)
+* [Fog's crosshairs _(Legacy)_](https://github.com/rbjaxter/budhud/wiki/Crosshairs#legacy-crosshair-fog)
 
 Please note that legacy crosshairs have an extra step in the instructions below. Having this extra step prevents the game load time from being too exorbitant. 
 
@@ -27,13 +27,14 @@ Damage flash is enabled by default only for `hud_crosshair_1`. This is to preven
 ## Enabling Multiple Crosshairs
 Up to three crosshairs can be added by default. To enable more crosshairs, enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set separately by following the same steps in the Crosshair Color section.
 
-
 ## Crosshair Alignment Issues
 If your crosshairs are not centered correctly, you can either:
 * In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values
 * Increase or decrease the font size
 
 Unfortunately due to the nature of font crosshairs, there will be cases where they cannot be truly centered.
+
+***
 
 # Legacy Crosshair: whayay
 ![Legacy whayay Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/whayay's%20crosshairs.png)
@@ -53,6 +54,8 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
+***
+
 # Legacy Crosshair: Knuckles
 ![Legacy Knuckles Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Knuckles'%20Crosshairs.png)
 
@@ -70,6 +73,8 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
+
+***
 
 # Legacy Crosshair: Fog
 ![Legacy Fog Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Fog's%20crosshairs.png)
