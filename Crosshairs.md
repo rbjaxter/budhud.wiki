@@ -18,11 +18,15 @@ Please note that legacy crosshairs have an extra step in the instructions below.
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
-## Crosshair Color and Damage Flash
+## Crosshair Color
 Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
 
+## Crosshair Damage Flash
+Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
+
 ## Enabling Multiple Crosshairs
-Up to three crosshairs can be added by default. To enable more crosshairs, simply enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set separately by following the same steps above.
+Up to three crosshairs can be added by default. To enable more crosshairs, enable `hud_crosshair_2` and/or `hud_crosshair_3` and set the `labeltext` appropriately. These crosshair colors can also be set separately by following the same steps in the Crosshair Color section.
+
 
 ## Crosshair Alignment Issues
 If your crosshairs are not centered correctly, you can either:
@@ -43,8 +47,11 @@ Unfortunately due to the nature of font crosshairs, there will be cases where th
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
-## Crosshair Color and Damage Flash
+## Crosshair Color
 Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+## Crosshair Damage Flash
+Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
 # Legacy Crosshair: Knuckles
 ![Legacy Knuckles Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Knuckles'%20Crosshairs.png)
@@ -58,8 +65,11 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
-## Crosshair Color and Damage Flash
+## Crosshair Color
 Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+## Crosshair Damage Flash
+Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
 # Legacy Crosshair: Fog
 ![Legacy Fog Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Fog's%20crosshairs.png)
@@ -73,8 +83,11 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
-## Crosshair Color and Damage Flash
+## Crosshair Color
 Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+
+## Crosshair Damage Flash
+Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
 ## Crosshair Alternatives
 You can use a website such as [cfg.tf](https://cfg.tf/tools/crosshairs/) to generate VTF crosshairs, which will allow you to assign specific crosshairs to specific weapons. I don't provide support for this, but you shouldn't run into any issues using this with the hud.
