@@ -27,6 +27,8 @@ This will ensure that your graphics settings do not affect the quality of the ba
 
 8. Finally, navigate to `\budhud\#customization\` and move `bh_menu_hidegif.res` into the `_enabled` folder.
 
+***
+
 ## Animated Gif Background Steps:
 
 1. Extract the individual frames of the gif you'd like to use. This can be done with a website such as this [this](https://ezgif.com/split)
