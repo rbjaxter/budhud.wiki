@@ -29,10 +29,11 @@ Up to three crosshairs can be added by default. To enable more crosshairs, enabl
 
 ## Crosshair Alignment Issues
 If your crosshairs are not centered correctly, you can either:
-* In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values
-* Increase or decrease the font size
+1. In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values for the appropriate crosshair
+* With this method, you can almost perfectly center any crosshair
+2. Try increasing or decreasing the font size
+* There is a much smaller chance this solution will work
 
-Unfortunately due to the nature of font crosshairs, there will be cases where they cannot be truly centered.
 
 ***
 
@@ -54,6 +55,13 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
+## Crosshair Alignment Issues
+If your crosshairs are not centered correctly, you can either:
+1. In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values for the appropriate crosshair
+* With this method, you can almost perfectly center any crosshair
+2. Try increasing or decreasing the font size
+* There is a much smaller chance this solution will work
+
 ***
 
 # Legacy Crosshair: Knuckles
@@ -73,6 +81,13 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
+
+## Crosshair Alignment Issues
+If your crosshairs are not centered correctly, you can either:
+1. In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values for the appropriate crosshair
+* With this method, you can almost perfectly center any crosshair
+2. Try increasing or decreasing the font size
+* There is a much smaller chance this solution will work
 
 ***
 
@@ -94,7 +109,14 @@ Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_c
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
 
-## Crosshair Alternatives
+## Crosshair Alignment Issues
+If your crosshairs are not centered correctly, you can either:
+1. In `bh_crosshairs.res`, adjust the `xpos` and `ypos` values for the appropriate crosshair
+* With this method, you can almost perfectly center any crosshair
+2. Try increasing or decreasing the font size
+* There is a much smaller chance this solution will work
+
+# Crosshair Alternatives
 You can use a website such as [cfg.tf](https://cfg.tf/tools/crosshairs/) to generate VTF crosshairs, which will allow you to assign specific crosshairs to specific weapons. I don't provide support for this, but you shouldn't run into any issues using this with the hud.
 
 ## Crosshair Credits:
