@@ -46,6 +46,7 @@
 * [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
 * [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
 * [**Hide Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Stats)
+* [**Get Default Main Menu**](https://github.com/rbjaxter/budhud/wiki/Get-Default-Main-Menu)
 
 ### Payload
 * [**Custom Payload Icons**](https://github.com/rbjaxter/budhud/wiki/Custom-Payload-Icons)
