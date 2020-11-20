@@ -35,30 +35,30 @@
 * :zap: [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 
 ### TargetIDs
-* [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
-* [**Health Size**](https://github.com/rbjaxter/budhud/wiki/Health-Size)
+* :zap: [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
+* :zap: [**Health Size**](https://github.com/rbjaxter/budhud/wiki/Health-Size)
 
 ### Main Menu
 * :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
 * [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
-* [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
-* [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
-* [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
-* [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
-* [**Hide Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Stats)
+* :zap: [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
+* :zap: [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
+* :zap: [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
+* :zap: [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
+* :zap: [**Hide Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Stats)
 * [**Get Default Main Menu**](https://github.com/rbjaxter/budhud/wiki/Get-Default-Main-Menu)
 
 ### Payload
-* [**Custom Payload Icons**](https://github.com/rbjaxter/budhud/wiki/Custom-Payload-Icons)
+* [**Remove Custom Payload Icons**](https://github.com/rbjaxter/budhud/wiki/Custom-Payload-Icons)
 
 ### Engineer Customizations
 * [**Building Display**](https://github.com/rbjaxter/budhud/wiki/Building-Display)
 * [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Metal-Location)
 
 ### Medic Customizations
-* [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
+* :zap: [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
 * [**Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Rainbow-Ubercharge)
-* [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
+* :zap: [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
 
 ### Advanced
 * [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
