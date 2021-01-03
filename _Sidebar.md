@@ -45,7 +45,7 @@
 * :zap: [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
 * :zap: [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
 * :zap: [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
-* :zap: [**Hide Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Stats)
+* :zap: [**Hide Menu Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Stats)
 * [**Get Default Main Menu**](https://github.com/rbjaxter/budhud/wiki/Get-Default-Main-Menu)
 
 ### Payload
