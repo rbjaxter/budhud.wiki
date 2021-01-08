@@ -1,5 +1,5 @@
 ## Preface
-Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead.
+Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc).
 
 ## Video Explanation
 A video explaining how to install the HUD can be viewed below:
@@ -21,7 +21,8 @@ Once extracted, you should have a folder called `budhud-master`.
 
 3. Move `budhud-master` into your `custom` folder.
 
-Your file directory should now look similar to this picture: 
+Your file directory should now look similar to this picture:
+
 ![File Directory](https://user-images.githubusercontent.com/509599/103961934-720e6180-510a-11eb-8b3b-ebda81b90f9b.png)
 
 **IMPORTANT**: The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`.
@@ -35,9 +36,7 @@ Your file directory should now look similar to this picture:
 
 **Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ just `_budhud`. 
 
-The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`. It will look similar to the image below.
-
-![](https://i.imgur.com/BImF33s.png)
+The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`.
 
 > **Problem**: I've installed the hud correctly, but only the menu background is working.
 
