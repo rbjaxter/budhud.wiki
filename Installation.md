@@ -19,14 +19,12 @@ Alternatively, you can navigate to `<> Code` in the navbar above, click `Code`, 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 Once extracted, you should have a folder called `budhud-master`.
 
-The only files that you **do not** need in the `budhud-master` folder are `.gitignore`, `README.md`, and `ref.txt`. These files can either be left in the folder or deleted. **Every other file and folder is needed for the hud to work.**
-
 3. Move `budhud-master` into your `custom` folder.
 
 Your file directory should now look similar to this picture: 
-![File Directory](https://i.imgur.com/reKRzh9.png)
+![File Directory](https://user-images.githubusercontent.com/509599/103961934-720e6180-510a-11eb-8b3b-ebda81b90f9b.png)
 
-**IMPORTANT**: The installation path for any TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`.
+**IMPORTANT**: The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`.
 
 * Incorrect Install: `..\tf\custom\budhud-master\budhud-master`
 * Incorrect Install: `..\tf\custom\_budhud`
