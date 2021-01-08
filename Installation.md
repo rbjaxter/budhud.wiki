@@ -1,6 +1,12 @@
 ## Preface
 Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). This installation tutorial is also available in [video form](https://youtu.be/2w91LplQKmg) if you prefer hearing my obnoxious voice describe this process instead.
 
+## Video Explanation
+A video explaining how to install the HUD can be viewed below:
+[![YouTube Video](https://user-images.githubusercontent.com/509599/103961527-80a84900-5109-11eb-9565-7150d26f3058.png)](https://www.youtube.com/watch?v=6I1j5C3bDc8)
+
+_Updated January 1st, 2021_
+
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to download the latest version of the hud.
 
