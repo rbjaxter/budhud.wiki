@@ -14,6 +14,12 @@ These items are suspected to be present within the default hud.
 
 >* In MvM, opening the scoreboard while in the upgrade station causes boxes to form around text.
 
+>* The "Select Style" option in your character loadout doesn't correctly display styles.
+
+>* In the killcam, a rank medal will appear in the top left.
+>
+> This has been confirmed to also happen with other HUDs, such as Toonhud.
+
 ## ⚠️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
