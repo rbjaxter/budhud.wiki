@@ -4,6 +4,8 @@ These items are confirmed to be present within the default hud.
 
 >* When connecting to a server while already in a server, the loading bar appears in the center of the screen.
 
+>* The strange icon on the Flying Guillotine overlaps with the "Set Style" button
+
 ## ❔ Unconfirmed TF2 Issues
 These items are suspected to be present within the default hud.
 >* When joining a game, stats sometimes appear overlapped with the name of the map.
