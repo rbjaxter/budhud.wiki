@@ -32,6 +32,10 @@ Your file directory should now look similar to this picture:
 * Correct Install: `..\tf\custom\budhud-master`
 
 ## Troubleshooting
+> **Problem**: I can't find my Team Fortress 2 folder.
+
+**Solution**: Navigate to your Steam library > right click on Team Fortress 2 > Local Files > Browse...
+
 > **Problem**: My game crashes after launch.
 
 **Solution**: Ensure that you moved the entire `budhud-master` folder, _not_ just `_budhud`. 
