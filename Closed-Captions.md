@@ -6,9 +6,10 @@ This HUD supports the display of closed captions to show various important infor
 
 Type `closecaption 1` in console
 
-If this doesn't work, try running `exec bh_captions.cfg` or `bh_captions_competitive.cfg`. 
-* `bh_captions_competitive.cfg` displays all of the captions available
-* `bh_captions.cfg` displays only important captions
+If this doesn't work, try running `exec bh_captions` or `bh_captions_competitive`. 
+* `bh_captions_competitive` displays all of the captions available
+* `bh_captions` displays only important captions
+* `closecaption 0` in console will disable closed captions
 
 ***
 
