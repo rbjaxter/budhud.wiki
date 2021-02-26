@@ -11,8 +11,7 @@ This will replace the default HUD's font everywhere it is used. Though this proc
 The following are the three main directories and/or files you'll need to be concerned with:
 1. `..\budhud\resource\fonts` - Contains the actual font file
 2. `..\budhud\resource\clientscheme\bh_fontentries.res` - Defines and loads the custom font file
-3. `..\budhud\resource\fonts` - Contains the font definitions file ~(_this may be moved to `..\budhud\#customization` in the future_)~
-
+3. `..\budhud\resource\fonts` - Contains the font definitions file
 4. `..\budhud\resource\clientscheme.res` - Points to the custom font definition file
 
 ## Steps
