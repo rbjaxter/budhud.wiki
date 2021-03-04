@@ -3,13 +3,12 @@
 * _Popular topics = :star:_
 * _Quick customizations = :zap:_
 
-## General Information
+## HUD Information
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 * [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
 * [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
-* [**Misc HUD Stuff**](https://github.com/rbjaxter/budhud/wiki/Misc-HUD-Editing-Information)
 
 ## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
@@ -63,3 +62,7 @@
 ### Advanced
 * [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
 * [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
+
+## Misc HUD Information
+* [**Misc HUD Stuff**](https://github.com/rbjaxter/budhud/wiki/Misc-HUD-Editing-Information)
+* [**Adding / Replacing Custom Fonts**]()
