@@ -53,6 +53,7 @@ Example Path: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\
 Find the element whose font you'd like to change.
 
 - The following hierarchy tree can be used to find element names by using the following console command: `sv_cheats 1; vgui_drawtree 1`
+- This thing is hecka good and will save your ass, if you're serious about HUD editing you'll want to learn to use it as is shown below
 
 ![05 - Find the name of the element you want to change](https://user-images.githubusercontent.com/509599/110185599-a1b6ae80-7dc7-11eb-8fea-2ab4e053f353.png)
 
