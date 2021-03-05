@@ -6,7 +6,7 @@
 This guide is primarily geared towards a HUD that has a traditional file structure. A majority of huds use this traditional file structure, but some HUDs (such as budhud) have files in different locations than this guide will show (generally for organizational purposes).
 
 ## Known Variations
-I may(tm) add known hud file structure variations below if I'm not lazy. More than likely, you can skip this section and go to the Guide.
+I may(tm) add known hud file structure variations below if I'm not lazy. More than likely, you can skip this section and go to the [Guide](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts#guide).
 
 For budhud:
 - (Step 1) Font file location: `\budhud\resource\fonts\font-lato-semibold.ttf`
