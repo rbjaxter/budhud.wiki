@@ -6,7 +6,7 @@ WIP
 # Guide
 
 ## Step 1
-Download, extract, and then move your font into your HUD's `resource` folder
+Download, extract, and then move your font into your HUD's `resource` folder.
 
 Example Path: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\my_example_hud\resource`
 
@@ -40,7 +40,18 @@ Example Path: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\
 ![04 - Add font entry to clientscheme](https://user-images.githubusercontent.com/509599/110185227-a75fc480-7dc6-11eb-9d2d-5b979a58cd26.png)
 
 ## Step 5
-Find the element whose font you'd like to change
+Find the element whose font you'd like to change.
 
 - The following hierarchy tree can be used to find element names by using the following console command: `sv_cheats 1; vgui_drawtree 1`
 
+![05 - Find the name of the element you want to change](https://user-images.githubusercontent.com/509599/110185599-a1b6ae80-7dc7-11eb-8fea-2ab4e053f353.png)
+
+## Step 6
+Open the file relating to the element you found in step 5, search for the section name, and add your new font definition.
+
+Example Path: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\my_example_hud\resource\ui\hudplayerhealth.res`
+
+![06 - Add your font definition](https://user-images.githubusercontent.com/509599/110186179-4980ac00-7dc9-11eb-9b2d-679eb050ca2f.png)
+
+## Step 7 
+Advanced font entry information: maybe eventually (tm)
