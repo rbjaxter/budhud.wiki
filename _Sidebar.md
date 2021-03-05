@@ -65,4 +65,4 @@
 
 ## Misc HUD Information
 * [**Element Positioning**](https://github.com/rbjaxter/budhud/wiki/Element-Positioning)
-* [**Adding / Replacing Custom Fonts**]()
+* [**Adding / Replacing Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts)
