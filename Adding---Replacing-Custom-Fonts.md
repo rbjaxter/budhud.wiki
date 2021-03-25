@@ -1,9 +1,10 @@
 # Prerequisites
 - Font of your choice (OTF or TTF font file extensions should both work)
-- Custom
 
-# Preface
+# Information
 This guide is primarily geared towards a HUD that has a traditional file structure. A majority of huds use this traditional file structure, but some HUDs (such as budhud) have files in different locations than this guide will show (generally for organizational purposes).
+
+_To see the full size of an image in this guide, right click on the image > Open image in new tab_
 
 ## Known Variations
 I may(tm) add known hud file structure variations below if I'm not lazy. More than likely, you can skip this section and go to the [Guide](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts#guide).
