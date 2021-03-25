@@ -64,5 +64,6 @@
 * [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
 
 ## Misc HUD Information
+* [**Finding Elements**](https://github.com/rbjaxter/budhud/wiki/Finding-Elements)
 * [**Element Positioning**](https://github.com/rbjaxter/budhud/wiki/Element-Positioning)
 * [**Adding / Replacing Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts)
