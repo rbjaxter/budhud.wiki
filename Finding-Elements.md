@@ -1,6 +1,15 @@
 # Prerequisites
 - `sv_cheats 1` enabled server
 
+# Information
+- `vgui_drawtree` is a very useful tool for hud developers to use to track down elements for modification
+- To see the full size of an image in this guide, right click on the image > Open image in new tab
+
+# File Lists
+Some files (such as itemeffectmeters) can still be tricky to track down. Check these useful links to find those:
+- [Revan - TF2 Resource File List (w/ Images)](https://github.com/cooolbros/tf2-res-file-list)
+- [JarateKing - Master file list](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/2-LISTS/Filelist.md)
+
 # Guide
 
 ## Step 1
