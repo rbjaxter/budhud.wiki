@@ -2,8 +2,9 @@
 - `sv_cheats 1` enabled server
 
 # Information
-- `vgui_drawtree` is a very useful tool for hud developers to use to track down elements for modification
-- To see the full size of an image in this guide, right click on the image > Open image in new tab
+`vgui_drawtree` is a very useful tool for hud developers to use to track down elements for modification.
+
+_To see the full size of an image in this guide, right click on the image > Open image in new tab_
 
 # File Lists
 Some files (such as itemeffectmeters) can still be tricky to track down. Check these useful links to find those:
