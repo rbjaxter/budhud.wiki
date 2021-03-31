@@ -62,6 +62,7 @@
 ### Advanced
 * [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
 * [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
+* [**Item Meters & Item Counters**](https://github.com/rbjaxter/budhud/wiki/Item-Meters-&-Item-Counters)
 
 ## Misc HUD Information
 * [**Finding Elements**](https://github.com/rbjaxter/budhud/wiki/Finding-Elements)
