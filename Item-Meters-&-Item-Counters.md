@@ -14,9 +14,9 @@ These are positioned so that primary meters are in the center with secondary met
 ## Item Counters
 These are positioned based on how often you're likely to see the counter.
 - `huditemeffectmeter_base_counters.res`: Contains all of primary values that are then modified by the files below
-- `huditemeffectmeter_base_counters_pos1`.res: Killstreak counter
-- `huditemeffectmeter_base_counters_pos2`.res: Class-specific counters
-- `huditemeffectmeter_base_counters_pos3`.res: MvM canteen / other
+- `huditemeffectmeter_base_counters_pos1.res`: Killstreak counter
+- `huditemeffectmeter_base_counters_pos2.res`: Class-specific counters
+- `huditemeffectmeter_base_counters_pos3.res`: MvM canteen / other
 
 ![Item Meters & Counters](https://user-images.githubusercontent.com/509599/113183856-5bf3d700-9209-11eb-9a97-fd076b645d0f.png)
 
