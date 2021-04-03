@@ -26,6 +26,11 @@ Check `Highlight Selected` and then go down the tree until you find the element 
 
 ![02 - Finding the element](https://user-images.githubusercontent.com/509599/112548765-f8395c00-8d79-11eb-90e8-b2b9c0a000ee.png)
 
+It is worth noting that some elements can still be tricky to track down. For instance, `TargetDataLabel` is shown as being under `CMainTargetID`, but the file itself is in `..\resource\ui\targetid.res`. Just be prepared to have to think outside of the box to find the exact element you're trying to edit.
+
+![TargetDataLabel Location Example](https://user-images.githubusercontent.com/509599/113493273-c53a4b00-9492-11eb-964f-9b26d407e845.png)
+
+
 ## Step 3
 Use Notepad++ (or similar program) to search your hud's directory for the element.
 
