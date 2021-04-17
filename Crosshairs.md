@@ -38,7 +38,7 @@ If your crosshairs are not centered correctly, you can either:
 ***
 
 # Legacy Crosshair: whayay
-![Legacy whayay Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/whayay's%20crosshairs.png)
+![Legacy whayay Crosshair Image]![whayay's crosshairs](https://user-images.githubusercontent.com/509599/115099078-7fe13900-9ee8-11eb-904e-3f0e7d95ba88.png)
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **below** it
@@ -65,7 +65,7 @@ If your crosshairs are not centered correctly, you can either:
 ***
 
 # Legacy Crosshair: Knuckles
-![Legacy Knuckles Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Knuckles'%20Crosshairs.png)
+![Knuckles' Crosshairs](https://user-images.githubusercontent.com/509599/115099088-8d96be80-9ee8-11eb-99f0-605ff003be97.png)
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
@@ -92,7 +92,7 @@ If your crosshairs are not centered correctly, you can either:
 ***
 
 # Legacy Crosshair: Fog
-![Legacy Fog Crosshair Image](https://github.com/rbjaxter/budhud/blob/master/%23customization/Crosshair%20Images/Fog's%20crosshairs.png)
+![Fog's crosshairs](https://user-images.githubusercontent.com/509599/115099099-9d160780-9ee8-11eb-854e-f3acd1b2c83b.png)
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **below** it
