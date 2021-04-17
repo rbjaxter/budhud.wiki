@@ -38,7 +38,7 @@ If your crosshairs are not centered correctly, you can either:
 ***
 
 # Legacy Crosshair: whayay
-![Legacy whayay Crosshair Image]![whayay's crosshairs](https://user-images.githubusercontent.com/509599/115099078-7fe13900-9ee8-11eb-904e-3f0e7d95ba88.png)
+![whayay's crosshairs](https://user-images.githubusercontent.com/509599/115099078-7fe13900-9ee8-11eb-904e-3f0e7d95ba88.png)
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **below** it
