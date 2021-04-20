@@ -1,5 +1,3 @@
-## Troubleshooting
-
 ## I can't find my Team Fortress 2 folder.
 Navigate to your Steam library > right click on Team Fortress 2 > Local Files > Browse...
 
