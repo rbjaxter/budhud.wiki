@@ -1,5 +1,5 @@
 ## I can't find my Team Fortress 2 folder.
-Navigate to your Steam library > right click on Team Fortress 2 > Local Files > Browse...
+This can be found by using Steam. Navigate to your Steam library > right click on `Team Fortress 2` > `Local Files` > `Browse...`
 
 ## My game crashes after launch.
 Ensure that you moved the entire `budhud-master` folder, _not_ just `_budhud`. 
@@ -7,7 +7,7 @@ Ensure that you moved the entire `budhud-master` folder, _not_ just `_budhud`.
 The `budhud-master` folder should contain the files and folder shown on the [Github Page](https://github.com/rbjaxter/budhud), including `info.vdf`.
 
 ## I've installed the hud correctly, but only the menu background is working.
-This is likely due to a TF2 update. When there are major TF2 updates, the `ui_version` in `info.vdf` needs to be incremented by 1. If this number does not match the default game's version, the hud will not load.
+This is likely due to a TF2 update. When there are major TF2 updates, the `ui_version` in `info.vdf` needs to be incremented by 1. If this number does not match the default game's version, the hud will not load (this is to avoid huds causing crashes with major game updates).
 
 ## I get the following error...
 
