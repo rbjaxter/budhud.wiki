@@ -6,6 +6,7 @@
 ## HUD Information
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 * [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
+* [**HUD Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
 * [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
