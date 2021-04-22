@@ -1,9 +1,54 @@
-# Element Positioning
+# TL;DR
 * xpos/ypos/wide/tall are controlled by units, not screen pixels
 * Minimum screen size is 640x480
 * Maximum xpos is dependent on user resolution
 * Maximum ypos value is 480
 * In general, elements are moved from the top left corner of their box (depending on pin type, pinned elements may move differently than this)
+
+## Values
+HUD element locations are controlled on a cartesian coordinate plane system (xyz).
+
+```
+    "Example Element"
+    {
+        "ControlName"                                               "ImagePanel"
+        "fieldName"                                                 "Example Element"
+        "xpos"                                                      "0"
+        "ypos"                                                      "50"
+        "zpos"                                                      "0"
+        "wide"                                                      "f0"
+        "tall"                                                      "100"
+        "autoResize"                                                "0"
+        "pinCorner"                                                 "0"
+        "labeltext"                                                 ""
+        "visible"                                                   "1"
+        "enabled"                                                   "1"
+        "fillcolor"                                                 "bh_Theme_BG20"
+        "image"                                                     ""
+        "paintbackgroundtype"                                       "0"
+    }
+```
+
+- `xpos` controls left/right positioning
+- `ypos` controls up/down positioning
+- `zpos` controls front/back positioning (an element with a higher `zpos` will draw above an element with a lower `zpos`)
+
+## Bounding Box
+When adjusting these values, the element is moved relative to the top left corner of the element. The `wide` and `tall` values determine the overall size of the element, which I refer to as the bounding box.
+
+![Element Bounding Box](https://user-images.githubusercontent.com/509599/115640904-daa1d880-a2cc-11eb-85dd-381ba8a1806c.png)
+
+When an element is nested within another element (in other words, the element has a parent element), it is possible to move the nested element outside of the parent element's own bounding box. This is almost always the explanation for elements or text being cut off.
+
+### Example
+Here's a quick visualization of a child element (`SubButton`) being cut off by its parent element's (`MutePlayersButton`) bounding box:
+
+![image](https://user-images.githubusercontent.com/509599/115641931-e2fb1300-a2ce-11eb-88bc-6da92b40d7d3.png)
+
+## HUD Units
+The unit of measurement for TF2 hud editing are units, not screen pixels. The minimum screen size for TF2 is 640 `x` units and 480 `y` units. The maximum `x` unit is dependent on your resolution, whereas the maximum `y` unit will always be 480 units.
+
+This means that, on any resolution, a `ypos` value of `480` will place the element at the bottom edge of the screen. Because elements move from the top left corner of the element, an element using this value will be just off-screen, and thus not visible. Setting the `ypos` value to `479` will show only one row of pixels of the element.
 
 ## Quick Reference
 
