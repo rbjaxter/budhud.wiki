@@ -1,3 +1,5 @@
+(this is a work in progress)
+
 # TL;DR
 * xpos/ypos/wide/tall are controlled by units, not screen pixels
 * Minimum screen size is 640x480
@@ -46,9 +48,13 @@ Here's a quick visualization of a child element (`SubButton`) being cut off by i
 ![image](https://user-images.githubusercontent.com/509599/115641931-e2fb1300-a2ce-11eb-88bc-6da92b40d7d3.png)
 
 ## HUD Units
-The unit of measurement for TF2 hud editing are units, not screen pixels. The minimum screen size for TF2 is 640 `x` units and 480 `y` units. The maximum `x` unit is dependent on your resolution, whereas the maximum `y` unit will always be 480 units.
+The unit of measurement for TF2 hud editing are units, not screen pixels. The minimum screen size for TF2 is 640 `x` units and 480 `y` units. The maximum `x` unit is dependent on your aspect ratio, whereas the maximum `y` unit will always be 480 units.
 
-This means that, on any resolution, a `ypos` value of `480` will place the element at the bottom edge of the screen. Because elements move from the top left corner of the element, an element using this value will be just off-screen, and thus not visible. Setting the `ypos` value to `479` will show only one row of pixels of the element.
+This means that any `ypos` value between 0 and 480 will show in the same place on every resolution. Anything over this value is therefore not guaranteed to be in the same place on every aspect ratio.
+
+The maximum `xpos` value is a bit harder to explain, because it varies so much. I need to flesh out this section, but the general rule of thumb is that using c-values (see "Quick Reference" for more info) whenever possible for `xpos` values will save you a lot of headaches. c-values will position the element from the center of the screen instead of the top left corner of the screen, which mitigates a lot of issues you might run into with other aspect ratios.
+
+Because elements move from the top left corner of the element, an element using this value will be just off-screen, and thus not visible. Setting the `ypos` value to `479` will show only one row of pixels of the element (can be seen under "Quick Reference" below).
 
 ## Quick Reference
 
@@ -104,11 +110,11 @@ This means that, on any resolution, a `ypos` value of `480` will place the eleme
 
 ## xpos: 0, ypos: 479
 * This shows how y-based screen space is fixed to 480 units
-* ypos: 479 equates to only showing one unit's worth of pixels in the bottom left
+* `ypos 479` translates to only showing one unit's worth of pixels in the bottom left
 ![0 479](https://user-images.githubusercontent.com/509599/96358506-c29e9180-10bc-11eb-98f1-39bb36598236.png)
 
 ## xpos: r0, ypos: r0
-* r-value: the "r" refers to (in my head) "reverse" but more likely means "right"
+* r-value: the "r" means "right" (probably)
 * xpos: Value moves from **right** to **left**
 * ypos: Value moves from **bottom** to **top**
 * Element not visible and appearing just off-screen in the bottom right
