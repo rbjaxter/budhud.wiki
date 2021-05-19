@@ -21,7 +21,7 @@ Here's an example from my hud:
 
 ![Example 1](https://i.imgur.com/UJ4LiX1.png)
 
-When you load into a game, one of the files TF2 will attempt to load is `basechat.res`, located in `\<custom>\resource\ui`. The `#base` lines shown in the image above tell TF2 to try to find and load the files in those three paths, and it first starts with the lower most #base include. TF2 will first load `_tf2hud\resource\ui\globalchat.res`. Then, it will look at the code in `_budhud\resource\ui\globalchat.res` and "merge" this into the `_tf2hud\resource\ui\globalchat.res` file. Finally, it looks at `_stream\resource\ui\globalchat.res` and merges those changes into the two other files.
+When you load into a game, one of the files TF2 will attempt to load is `basechat.res`, located in `\<custom>\resource\ui`. This is the file above. The `#base` lines above then tell TF2 to try to find and load the files in those three paths. TF2 will load the #base lines from bottom to top, with each step along the way overwriting values from the previous step. So, TF2 will first load `_tf2hud\resource\ui\globalchat.res`. Then, it will look at the code in `_budhud\resource\ui\globalchat.res` and "merge" this into the `_tf2hud\resource\ui\globalchat.res` file. Finally, it looks at `_stream\resource\ui\globalchat.res` and merges those changes into the two other files.
 
 This means that I can tell TF2 to load the default hud files, _then_ my hud's changes, _then_ any stream hud changes. This allows me to cleanly separate out and prioritize the different versions of my hud.
 
