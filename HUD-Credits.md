@@ -1,19 +1,11 @@
-### Testers & Feedback
-* Auzzie
-* Gamecube762
-* HunnyBunny
-* ly_dee
-* powah
-* sheybey
-* Virtual Panda
-* ... et al (from the Steam group, Discord, etc)!
-
-### HUD Help
+### HUD Editing Help
 * doodles
 * flatline
+* Hypnotize
 * JarateKing
 * omnibombulator
 * raysfire
+* Revan
 * Wiethoofd
 
 ### HUD Font
