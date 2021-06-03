@@ -17,19 +17,27 @@
 * Wiethoofd
 
 ### HUD Font
-* Lato, by Łukasz Dziedzic | http://www.lukaszdziedzic.eu/
+* Lato, by Łukasz Dziedzic: http://www.lukaszdziedzic.eu/
 
-### Custom Icons
-* Freepik | http://www.freepik.com/
+### HUD Icons
+* Freepik: http://www.freepik.com/
 
-### Crosshairs
+### HUD Translations
+* Chinese: Ultra Violet Amethyst 紫微星宿
+* French: ly_dee
+* German: donuttt
+* Portuguese: powah
+* Spanish: LJoacks
+
+### TF2 Crosshairs
 * Knuckles
 * Fog
+* Hypnotize
 * whayay
 
 ### Closed Captions
-clovervidia | https://steamcommunity.com/sharedfiles/filedetails/?id=167785751
+clovervidia: https://steamcommunity.com/sharedfiles/filedetails/?id=167785751
 
 ## Previous Fonts
-* Roboto Condensed | https://www.fontsquirrel.com/fonts/roboto
-* Designosaur | https://fontlibrary.org/en/font/designosaur
+* Roboto Condensed: https://www.fontsquirrel.com/fonts/roboto
+* Designosaur: https://fontlibrary.org/en/font/designosaur
