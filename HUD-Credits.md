@@ -19,6 +19,7 @@
 * French: ly_dee
 * German: donuttt
 * Portuguese: powah
+* Russian: CriticalFlaw
 * Spanish: LJoacks
 
 ### TF2 Crosshairs
