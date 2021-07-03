@@ -10,6 +10,6 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 The core HUD must be installed the same either way (see: [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation)).
 
 # Notes
-Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. If you attempt to make a change to the hud in `_budhud` but a `#users` customization is already changing that same file and value, your value will not affect the hud. 
+Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
 
-This is because `#users` customizations are designed to be loaded before anything else.
+If you attempt to make a change to the hud in `_budhud` but a `#users` customization is already changing that same file and value, your value will not affect the hud. This is because `#users` customizations are designed to be loaded before anything else.
