@@ -8,3 +8,11 @@ There are many color customizatons that can be made to the hud. All of the instr
 2. Read through the notes included within the file
 
 ***
+
+🚧 Updated article for upcoming July release 🚧
+## Description
+All budhud color customizations and instructions can be found in the `clientscheme_colors.res` file. 
+
+This file can be found by navigating to [`..\budhud\#customization\_enabled\bh_colors.res`](#).
+
+***
