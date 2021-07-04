@@ -19,7 +19,7 @@ Please note that legacy crosshairs have an extra step in the instructions below.
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
 ## Crosshair Color
-Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+Colors for crosshairs are controlled in [`..\budhud\_budhud\resource\clientscheme_colors.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/clientscheme_colors.res).
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
@@ -50,7 +50,7 @@ If your crosshairs are not centered correctly, you can either:
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
 ## Crosshair Color
-Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+Colors for crosshairs are controlled in [`..\budhud\_budhud\resource\clientscheme_colors.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/clientscheme_colors.res).
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
@@ -77,7 +77,7 @@ If your crosshairs are not centered correctly, you can either:
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
 ## Crosshair Color
-Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+Colors for crosshairs are controlled in [`..\budhud\_budhud\resource\clientscheme_colors.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/clientscheme_colors.res).
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
@@ -104,7 +104,7 @@ If your crosshairs are not centered correctly, you can either:
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
 ## Crosshair Color
-Colors for crosshairs are controlled in [`..\budhud\#customization\_enabled\bh_colors.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/_enabled/bh_colors.res).
+Colors for crosshairs are controlled in [`..\budhud\_budhud\resource\clientscheme_colors.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/resource/clientscheme_colors.res).
 
 ## Crosshair Damage Flash
 Damage flash is enabled by default only for `hud_crosshair_1`. This is to prevent performance impact from animation multiple crosshairs altogether. To enable damage flash for other crosshairs, navigate to `budhud/scripts/bh_hudanimations/bh_crosshairs.txt` and uncomment the appropriate section.
