@@ -23,7 +23,7 @@
 ### General UI
 * :star::zap: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
 * :star::zap: [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
-* :star::zap: [**YouTube & Twitch User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
+* :star::zap: [**YouTube/Twitch #User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
 * :star: [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
 * :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
 * :zap: [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
