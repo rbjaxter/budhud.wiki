@@ -9,6 +9,26 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 
 The core HUD must be installed the same either way (see: [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation)).
 
+## For those interested in having their own #users folder
+Generally speaking the only conditions I have for adding `#users` folders is that:
+- You don't plan to stop using the hud like a week after I make all of their changes
+    - Some people compulsively switch huds, for instance
+- You're someone with a userbase that would benefit from it (youtubers, twitch streamers, etc)
+    - My original reason for doing this was to:
+        - (1) Make it easier for people who predominantly use budhud to update their hud, and;
+        - (2) Make it easier for your audience to find your hud changes
+- You don't want a complete rewrite/ludicrous number of changes to the hud
+    - This one is a rather subjective point, as what constitutes a "ludicrous number of changes" is probably not what a non-hud developer might expect
+    - That said, here are some "easy changes" examples:
+        - (Almost) anything relating to HUD colors
+        - HUD crosshair
+        - HUD background
+        - The positioning of anything that is not a menu (ammo, health, TargetIDs, etc)
+    - Examples of "hard changes" would be:
+        - Adjusting menu positioning
+        - Any changes involving `chat_english`
+        - Animation changes
+    
 ## Additional Note
 Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
 
