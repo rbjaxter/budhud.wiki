@@ -4,7 +4,7 @@
 
 Note: This tutorial is specifically for budhud, so just keep in mind that file names/directories will be different with other huds.
 
-## Image Background Steps:
+## Image Background Steps
 
 1. Open VTFEdit
 
@@ -28,7 +28,9 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 ***
 
-## Animated Gif Background Steps:
+## Animated Gif Background Steps
+
+**NOTE: If the final size of your VTF is larger than 32 MB, it will not work! (thanks for the information sheybey)**
 
 1. Extract the individual frames of the gif you'd like to use. This can be done with a website such as [this one](https://ezgif.com/split)
 
