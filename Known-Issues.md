@@ -16,15 +16,15 @@ These items are suspected to be present within the default hud.
 
 >* In MvM, opening the scoreboard while in the upgrade station causes boxes to form around text.
 
->* The "Select Style" option in your character loadout doesn't correctly display styles.
+>* ~The "Select Style" option in your character loadout doesn't correctly display styles.~ **Fixed**
 
 >* In the killcam, a rank medal will appear in the top left.
 >
-> This has been confirmed to also happen with other HUDs, such as Toonhud.
+> This has been confirmed to also happen with other HUDs, such as Toonhud. This most often happens when the scoreboard is open during the killcam.
 
 ## ⚠️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
 >* Casual/Competitive rank and level "flicker" when the main menu is opened.
 >
->When the menu is loaded, the rank and stats first assume their default `text-alignment` before being updated to the correct version. Unfortunately, I don't know if there's anything I can do about this.
+>When the menu is loaded, the rank and stats first assume their default `text-alignment` before being updated to the correct version. Unfortunately, I don't know if there's anything I can do about this. I believe it's caused from using #base
