@@ -1,7 +1,7 @@
 ## Want to translate?
-To translate the hud, all one needs to do is find the appropriate language file in [`..\budhud\resource`](https://github.com/rbjaxter/budhud/tree/master/resource) and then replace the English words on the right side of the file with the appropriate translation.
+To translate the hud, all you need to do is find the appropriate language file in [`..\budhud\resource`](https://github.com/rbjaxter/budhud/tree/master/resource) and then replace the English words on the right side of the file with the appropriate translation.
 
-Alternatively, if you're familiar with Git, you can also fork the hud and then make a pull request containing your chat_ files.
+Alternatively, if you're familiar with Git, you can also fork the hud and then make a pull request containing your chat_ file changes.
 
 Here are some important notes:
 - In your word editor, make sure "Encoding" is set to UCS-2 LE BOM (Little Endian) (or UTF-16 if not available)
