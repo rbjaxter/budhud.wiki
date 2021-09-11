@@ -20,4 +20,9 @@ Older versions of budhud can be installed by looking through Github commits.
 
 ![image](https://user-images.githubusercontent.com/509599/132934546-2bf450d1-cb2a-434f-98c8-88b2c8ca63a1.png)
 
+## Searching by file
+- Instead of looking through commits, you can also select a file on Github and then browse the commit history for that specific file
+- If you have issues installing the HUD, ensure you have the `info.vdf` file (this file was not required on older versions of the hud)
+- I cannot provide hud-related help on these versions of the hud
+
 ***
