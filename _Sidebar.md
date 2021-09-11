@@ -7,6 +7,7 @@
 * [**Home**](https://github.com/rbjaxter/budhud/wiki)
 * [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [**HUD Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
+* [**Downloading Older Versions**](https://github.com/rbjaxter/budhud/wiki/Downloading-Older-Versions)
 * [**Translating budhud**](https://github.com/rbjaxter/budhud/wiki/Translations)
 * [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
 * [**Credits**](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
