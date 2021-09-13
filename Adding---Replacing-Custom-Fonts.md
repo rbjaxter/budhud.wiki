@@ -10,9 +10,9 @@ _To see the full size of an image in this guide, right click on the image > Open
 I may(tm) add known hud file structure variations below if I'm not lazy. More than likely, you can skip this section and go to the [Guide](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts#guide).
 
 For budhud:
-- (Step 1) Font file location: `\budhud\resource\fonts\font-lato-semibold.ttf`
-- (Step 3) `CustomFontFiles` clientcheme location: `budhud\resource\clientscheme\bh_fontentries.res`
-- (Step 4) `Fonts` clientscheme location: `\budhud\resource\fonts\bh_lato.res`
+- (Step 1) Font file location: `\budhud\resource\fonts\font-latosemibold-original.ttf`
+- (Step 3) `CustomFontFiles` clientcheme location: `budhud\resource\clientscheme\clientscheme_fontentries.res`
+- (Step 4) `Fonts` clientscheme location: `\budhud\resource\fonts\clientscheme_lato.res`
 
 # Guide
 
