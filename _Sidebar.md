@@ -5,14 +5,14 @@
 
 ## HUD Information
 * [**Home**](../)
-* [**Installation**](../Installation)
-* [**HUD Troubleshooting**](../HUD-Troubleshooting)
-* [**Downloading Older Versions**](../Downloading-Older-Versions)
-* [**Translating budhud**](../Translations)
-* [**FAQs**](../FAQs)
-* [**Credits**](../HUD-Credits)
-* [**Known Issues**](../Known-Issues)
-* [**Lore Zone**](../Lore-Zone)
+* [**Installation**](Installation)
+* [**HUD Troubleshooting**](HUD-Troubleshooting)
+* [**Downloading Older Versions**](Downloading-Older-Versions)
+* [**Translating budhud**](Translations)
+* [**FAQs**](FAQs)
+* [**Credits**](HUD-Credits)
+* [**Known Issues**](Known-Issues)
+* [**Lore Zone**](Lore-Zone)
 
 ## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
@@ -23,52 +23,52 @@
 ## Customizations
 
 ### General UI
-* :star::zap: [**3D Player Class Model**](../Player-Class-3D-Model)
-* :star::zap: [**Closed Captions**](../Closed-Captions)
-* :star::zap: [**YouTube/Twitch #User HUDs**](../YouTube-&-Twitch-User-HUDs)
-* :star: [**Crosshairs**](../Crosshairs)
-* :star: [**Modifying Colors**](../Modifying-Colors)
-* :zap: [**Chat Location**](../Chat-Location)
-* :zap: [**Streamer HUD**](../Streamer-HUD)
-* :zap: [**Transparent Viewmodels**](../Transparent-Viewmodels)
-* [**Damage Numbers**](../Damage-Numbers)
+* :star::zap: [**3D Player Class Model**](Player-Class-3D-Model)
+* :star::zap: [**Closed Captions**](Closed-Captions)
+* :star::zap: [**YouTube/Twitch #User HUDs**](YouTube-&-Twitch-User-HUDs)
+* :star: [**Crosshairs**](Crosshairs)
+* :star: [**Modifying Colors**](Modifying-Colors)
+* :zap: [**Chat Location**](Chat-Location)
+* :zap: [**Streamer HUD**](Streamer-HUD)
+* :zap: [**Transparent Viewmodels**](Transparent-Viewmodels)
+* [**Damage Numbers**](Damage-Numbers)
 
 ### Health and Ammo
-* :zap: [**Larger Health & Ammo**](../Larger-Health-&-Ammo)
-* :zap: [**Player Health Cross**](../Player-Health-Cross)
+* :zap: [**Larger Health & Ammo**](Larger-Health-&-Ammo)
+* :zap: [**Player Health Cross**](Player-Health-Cross)
 
 ### TargetIDs
-* :zap: [**Health Cross**](../Health-Cross)
+* :zap: [**Health Cross**](Health-Cross)
 * :zap: [**Health Size**](Health-Size)
 
 ### Main Menu
-* :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
-* [**Server Favorites**](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
-* :zap: [**Hide Friends**](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
-* :zap: [**Hide Menu GIF**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-GIF)
-* :zap: [**Hide Menu Background**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Background)
-* :zap: [**Hide MOTD**](https://github.com/rbjaxter/budhud/wiki/Hide-MOTD)
-* :zap: [**Hide Menu Stats**](https://github.com/rbjaxter/budhud/wiki/Hide-Menu-Stats)
-* [**Get Default Main Menu**](https://github.com/rbjaxter/budhud/wiki/Get-Default-Main-Menu)
+* :star: [**Menu Background**](Custom-Menu-Background)
+* [**Server Favorites**](Server-Favorites)
+* :zap: [**Hide Friends**](Hide-Friends)
+* :zap: [**Hide Menu GIF**](Hide-Menu-GIF)
+* :zap: [**Hide Menu Background**](Hide-Menu-Background)
+* :zap: [**Hide MOTD**](Hide-MOTD)
+* :zap: [**Hide Menu Stats**](Hide-Menu-Stats)
+* [**Get Default Main Menu**](Get-Default-Main-Menu)
 
 ### Payload
-* [**Remove Custom Payload Icons**](https://github.com/rbjaxter/budhud/wiki/Custom-Payload-Icons)
+* [**Remove Custom Payload Icons**](Custom-Payload-Icons)
 
 ### Engineer Customizations
-* [**Building Display**](https://github.com/rbjaxter/budhud/wiki/Building-Display)
-* [**Metal Location**](https://github.com/rbjaxter/budhud/wiki/Metal-Location)
+* [**Building Display**](Building-Display)
+* [**Metal Location**](Metal-Location)
 
 ### Medic Customizations
-* :zap: [**Full Width Charge Meter**](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
-* [**Rainbow Charge**](https://github.com/rbjaxter/budhud/wiki/Rainbow-Ubercharge)
-* :zap: [**Uber % Near Crosshair**](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
+* :zap: [**Full Width Charge Meter**](Full-Width-Charge-Meter)
+* [**Rainbow Charge**](Rainbow-Ubercharge)
+* :zap: [**Uber % Near Crosshair**](Uber-Percentage-Near-Crosshair)
 
 ### Advanced
-* [**Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
-* [**Health & Ammo Animations**](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
-* [**Item Meters & Item Counters**](https://github.com/rbjaxter/budhud/wiki/Item-Meters-&-Item-Counters)
+* [**Custom Fonts**](Adding-Custom-Fonts)
+* [**Health & Ammo Animations**](Health-&-Ammo-Animations)
+* [**Item Meters & Item Counters**](Item-Meters-&-Item-Counters)
 
 ## Misc HUD Information
-* [**Finding Elements**](https://github.com/rbjaxter/budhud/wiki/Finding-Elements)
-* [**Element Positioning**](https://github.com/rbjaxter/budhud/wiki/Element-Positioning)
-* [**Adding / Replacing Custom Fonts**](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts)
+* [**Finding Elements**](Finding-Elements)
+* [**Element Positioning**](Element-Positioning)
+* [**Adding / Replacing Custom Fonts**](Adding---Replacing-Custom-Fonts)
