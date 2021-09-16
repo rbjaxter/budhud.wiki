@@ -4,15 +4,15 @@
 * _Quick customizations = :zap:_
 
 ## HUD Information
-* [**Home**](https://github.com/rbjaxter/budhud/wiki)
-* [**Installation**](https://github.com/rbjaxter/budhud/wiki/Installation)
-* [**HUD Troubleshooting**](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
-* [**Downloading Older Versions**](https://github.com/rbjaxter/budhud/wiki/Downloading-Older-Versions)
-* [**Translating budhud**](https://github.com/rbjaxter/budhud/wiki/Translations)
-* [**FAQs**](https://github.com/rbjaxter/budhud/wiki/FAQs)
-* [**Credits**](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
-* [**Known Issues**](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
-* [**Lore Zone**](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
+* [**Home**](../)
+* [**Installation**](../Installation)
+* [**HUD Troubleshooting**](../HUD-Troubleshooting)
+* [**Downloading Older Versions**](../Downloading-Older-Versions)
+* [**Translating budhud**](../Translations)
+* [**FAQs**](../FAQs)
+* [**Credits**](../HUD-Credits)
+* [**Known Issues**](../Known-Issues)
+* [**Lore Zone**](../Lore-Zone)
 
 ## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
@@ -23,23 +23,23 @@
 ## Customizations
 
 ### General UI
-* :star::zap: [**3D Player Class Model**](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
-* :star::zap: [**Closed Captions**](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
-* :star::zap: [**YouTube/Twitch #User HUDs**](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
-* :star: [**Crosshairs**](https://github.com/rbjaxter/budhud/wiki/Crosshairs)
-* :star: [**Modifying Colors**](https://github.com/rbjaxter/budhud/wiki/Modifying-Colors)
-* :zap: [**Chat Location**](https://github.com/rbjaxter/budhud/wiki/Chat-Location)
-* :zap: [**Streamer HUD**](https://github.com/rbjaxter/budhud/wiki/Streamer-HUD)
-* :zap: [**Transparent Viewmodels**](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
-* [**Damage Numbers**](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
+* :star::zap: [**3D Player Class Model**](../Player-Class-3D-Model)
+* :star::zap: [**Closed Captions**](../Closed-Captions)
+* :star::zap: [**YouTube/Twitch #User HUDs**](../YouTube-&-Twitch-User-HUDs)
+* :star: [**Crosshairs**](../Crosshairs)
+* :star: [**Modifying Colors**](../Modifying-Colors)
+* :zap: [**Chat Location**](../Chat-Location)
+* :zap: [**Streamer HUD**](../Streamer-HUD)
+* :zap: [**Transparent Viewmodels**](../Transparent-Viewmodels)
+* [**Damage Numbers**](../Damage-Numbers)
 
 ### Health and Ammo
-* :zap: [**Larger Health & Ammo**](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
-* :zap: [**Player Health Cross**](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
+* :zap: [**Larger Health & Ammo**](../Larger-Health-&-Ammo)
+* :zap: [**Player Health Cross**](../Player-Health-Cross)
 
 ### TargetIDs
-* :zap: [**Health Cross**](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
-* :zap: [**Health Size**](https://github.com/rbjaxter/budhud/wiki/Health-Size)
+* :zap: [**Health Cross**](../Health-Cross)
+* :zap: [**Health Size**](Health-Size)
 
 ### Main Menu
 * :star: [**Menu Background**](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
