@@ -4,7 +4,7 @@
 * _Quick customizations = :zap:_
 
 ## HUD Information
-* [**Home**](wiki)
+* [**Home**](Home)
 * [**Installation**](Installation)
 * [**HUD Troubleshooting**](HUD-Troubleshooting)
 * [**Downloading Older Versions**](Downloading-Older-Versions)
