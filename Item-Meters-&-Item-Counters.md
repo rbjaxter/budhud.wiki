@@ -11,6 +11,31 @@ These are positioned so that primary meters are in the center with secondary met
 - `huditemeffectmeter_base_meters_pos2.res`: Primary weapon meters appear here
 - `huditemeffectmeter_base_meters_pos3.res`: Secondary weapons and some specific melee weapons (scout) appear here
 
+|	This item's position ...	|	... is normally controlled in ...	|	... is actually controlled by ...	|	... and any missing values are pulled from ...	|
+|	----------:	|	:----------:	|	:----------:	|	:----------:	|
+|	Scout - Flying Guillotine	|	huditemeffectmeter_cleaver	|	huditemeffectmeter_base_meters_pos1	|	huditemeffectmeter_base_meters	|
+|	Spy - Sapper (MvM)	|	huditemeffectmeter_sapper	|	huditemeffectmeter_base_meters_pos1	|	huditemeffectmeter_base_meters	|
+|	Scout - Bonk! Atomic Punch, Crit-a-Cola, Mad Milk	|	huditemeffectmeter_scout	|	huditemeffectmeter_base_meters_pos1	|	huditemeffectmeter_base_meters	|
+|	MvM - Medic shield	|	huditemeffectmeter_scout	|	huditemeffectmeter_base_meters_pos1	|	huditemeffectmeter_base_meters	|
+|		|		|		|		|
+|	Heavy - (MvM) Push-back upgrade	|	huditemeffectmeter_heavy	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Halloween cart minigame	|	huditemeffectmeter_kartcharge	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Soldier - Cow Mangler 5000	|	huditemeffectmeter_particlecannon	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Engineer - Pomson 6000	|	huditemeffectmeter_pomson	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Pyro - Phlogistinator	|	huditemeffectmeter_pyro	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Sniper - Hitman's Heatmaker	|	huditemeffectmeter_sniperfocus	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Scout - Baby Face's Blaster, Soda Popper	|	huditemeffectmeter_sodapopper	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|	Spy - Spycicle	|	huditemeffectmeter_spyknife	|	huditemeffectmeter_base_meters_pos2	|	huditemeffectmeter_base_meters	|
+|		|		|		|		|
+|	Scout - Sandman, Wrap Assassin	|	huditemeffectmeter	|	huditemeffectmeter_base_meters_pos3	|	huditemeffectmeter_base_meters	|
+|	Soldier - Buff Banner, Battalion's Backup, Concheror	|	huditemeffectmeter	|	huditemeffectmeter_base_meters_pos3	|	huditemeffectmeter_base_meters	|
+|	Heavy - Sandvich, Buffalo Steak Sandvich	|	huditemeffectmeter	|	huditemeffectmeter_base_meters_pos3	|	huditemeffectmeter_base_meters	|
+|	Sniper - Jarate	|	huditemeffectmeter	|	huditemeffectmeter_base_meters_pos3	|	huditemeffectmeter_base_meters	|
+|	Spy - Invis Watch, Clock and Dagger, Dead Ringer	|	huditemeffectmeter	|	huditemeffectmeter_base_meters_pos3	|	huditemeffectmeter_base_meters	|
+|	Soldier - Righteous Bison	|	huditemeffectmeter_raygun	|		|	huditemeffectmeter_base_meters	|
+|		|		|		|		|
+|	Pyro - Thermal Thruster	|	hudrocketpack	|	huditemeffectmeter_base_meters_pos3_2bars	|	huditemeffectmeter_base_meters	|
+
 ## Item Counters
 These are positioned based on how often you're likely to see the counter.
 - `huditemeffectmeter_base_counters.res`: Contains all of primary values that are then modified by the files below
