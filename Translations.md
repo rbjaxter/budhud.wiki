@@ -38,7 +38,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [ ] Pirate
 - [ ] Polish
 - [x] Portuguese - _Translated by powah_
-- [ ] Romanian
+- [x] Romanian - _Translated by Dr4kecl_
 - [x] Russian - _Translated by CriticalFlaw_
 - [ ] Schinese
 - [ ] Slovak
