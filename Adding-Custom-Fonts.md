@@ -10,9 +10,9 @@ This will replace the default HUD's font everywhere it is used. Though this proc
 ## Important Directories
 The following are the three main directories and/or files you'll need to be concerned with:
 1. `..\budhud\resource\fonts` - Contains the actual font file
-2. `..\budhud\resource\clientscheme\bh_fontentries.res` - Defines and loads the custom font file
-3. `..\budhud\resource\clientscheme\bh_lato.res` - Defines the font definitions
-4. `..\budhud\resource\clientscheme.res` - Points to the custom font definition file
+2. `..\_budhud\resource\clientscheme_fontentries.res` - Defines and loads the custom font file
+3. `..\_budhud\resource\clientscheme_bh_lato.res` - Defines the font definitions
+4. `..\_budhud\resource\clientscheme.res` - Points to the custom font definition file
 
 ## Steps
 For this example, I'll be adding a font called [Product Sans](https://befonts.com/product-sans-font.html).
@@ -27,12 +27,12 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 ![Figure 2](https://i.imgur.com/pjlycyh.png)
 
-5. Navigate to `..\budhud\resource\clientscheme\bh_fontentries.res` and open the file.
+5. Navigate to `..\_budhud\resource\clientscheme_fontentries.res` and open the file.
 6. Scroll to the bottom of the file and add a new entry as shown in the image below. For the "name" field, use the name you found in the `Details` tab of the font in step 2. For the number, just increment the last value used by one.
 
 ![Figure 3](https://i.imgur.com/zg91ps0.png)
 
-6. Navigate to `..\budhud\resource\clientscheme` and duplicate the file `bh_Lato.res`. Rename your new file to whatever name you used in Step 4. In this case, we'll be renaming ours to `bh_product_sans.res`.
+6. Navigate to `..\_budhud\resource` and duplicate the file `clientscheme_lato.res`. Rename your new file to whatever name you used in Step 4. In this case, we'll be renaming ours to `bh_product_sans.res`.
 7. Open your new file. Assuming you have Notepad++ installed, hit `CTRL` + `F` on Windows to open up the `Find` window. Next, switch to the `Replace` tab. Under `Find what:`, set it to `"Lato Semibold"`. Under `Replace with:`, set it to the name you found in the `Details` tab of the font in step 2 and hit `Replace All`.
 
 ![Figure 4](https://i.imgur.com/0RnKFNn.png)
