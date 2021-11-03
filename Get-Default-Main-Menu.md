@@ -30,6 +30,12 @@ Delete, rename, or move the following files in `budhud/resource/ui`:
 * `matchmakingpingpanel.res`
 * `matchmakingtooltip.res`
 
+Delete, rename, or move the following files in `budhud/resource/ui/econ`:
+* `genericnotificationtoast.res` - Maybe this one, not sure
+* `genericnotificationtoastmainmenu.res`
+* `notificationspresentpanel.res`
+* `notificationtoastcontrol.res`
+
 These are the only files starting with `matchmaking` that you should keep (as they don't relate to the main menu):
 * `matchmakingdashboardpopup_newmatch.res`
 * `matchmakingdashboardpopup_nextmapvoting.res`
