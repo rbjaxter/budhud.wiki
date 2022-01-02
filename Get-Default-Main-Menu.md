@@ -2,7 +2,7 @@
 
 This explains how to get the default main menu in budhud.
 
-Please note the default menu will still use the HUD's font; to change the font used only in the menus would require an immense amount of work. Also note that this is kind of a pain in the ass.
+Please note the default menu will still use the HUD's font; to change the font used specifically in the menus would require an immense amount of work. Also note that this is kind of a pain in the ass.
 
 ## Steps
 Delete, rename, or move the following files in `budhud/resource`:
@@ -22,9 +22,12 @@ Delete, rename, or move the following files in `budhud/resource/ui`:
     * `matchmakingdashboardmvmcriteria.res`
     * `matchmakingdashboardmvmmodeselect.res`
     * `matchmakingdashboardplaylist.res`
-    * `matchmakingdashboardpopup_newmatch.res` (Optional) - Casual/Competitive "match found" popup
-    * `matchmakingdashboardpopup_nextmapvoting.res` (Optional) - Casual/Competitive next map voting popup
-    * `matchmakingdashboardpopup_nextmapwinner.res` (Optional) - Casual/Competitive next map decided popup
+    * `matchmakingdashboardpopup_newmatch.res`
+        * (Optional) - Casual/Competitive "match found" popup
+    * `matchmakingdashboardpopup_nextmapvoting.res`
+        * (Optional) - Casual/Competitive next map voting popup
+    * `matchmakingdashboardpopup_nextmapwinner.res`
+        * (Optional) - Casual/Competitive next map decided popup
     * `matchmakingdashboardsidepanel.res`
     * `matchmakinggrouppanel.res`
     * `matchmakingpingpanel.res`
