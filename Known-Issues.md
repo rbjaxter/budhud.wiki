@@ -25,6 +25,10 @@ These items are suspected to be present within the default hud.
 ## ⚠️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
+>* Engineer / Spy UI appears in the top left
+>
+>This commonly happens to those using controllers when playing TF2, which is something I had not entirely anticipated. It is something I hope to fix in the future.
+
 >* Casual/Competitive rank and level "flicker" when the main menu is opened.
 >
 >When the menu is loaded, the rank and stats first assume their default `text-alignment` before being updated to the correct version. Unfortunately, I don't know if there's anything I can do about this. I believe it's caused from using #base
