@@ -33,4 +33,4 @@ These items are confirmed to be issues caused by budhud.
 
 >* Casual/Competitive rank and level "flicker" when the main menu is opened.
 >
->When the menu is loaded, the rank and stats first assume their default `text-alignment` before being updated to the correct version. Unfortunately, I don't know if there's anything I can do about this. I believe it's caused from using #base
+>When using any `text-alignment` value that isn't `north-west`, the text will not appear correctly for a moment. Unfortunately there's nothing I can do since the menu UI is entirely based around being centered.
