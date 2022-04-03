@@ -6,6 +6,8 @@ These items are confirmed to be present within the default hud.
 
 >* The strange icon on the Flying Guillotine overlaps with the "Set Style" button
 
+>* Opening Engineer UI induces some FPS stuttering
+
 ## ❔ Unconfirmed TF2 Issues
 These items are suspected to be present within the default hud.
 >* When joining a game, stats sometimes appear overlapped with the name of the map.
