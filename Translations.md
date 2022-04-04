@@ -15,8 +15,7 @@ Note: Any changes to a chat_ file require a game restart to take effect
 
 ## Languages
 Here is a list of the languages available in budhud, showing those that have and have not been translated.
-- [ ] Arabic
-- [ ] Brazilian (Brazilian Portuguese)
+- [ ] Brazilian (Brazilian Portuguese) - _Translated by powah_
 - [ ] Bulgarian
 - [ ] Czech
 - [ ] Danish
@@ -26,25 +25,19 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] French - _Translated by ly_dee_
 - [x] German - _Translated by donuttt_
 - [ ] Greek
-- [ ] Hebrew
 - [ ] Hungarian
 - [x] Italian - _Translated by Hypnotize_
 - [ ] Japanese
 - [ ] Korean
-- [ ] Koreana
-- [ ] Latvian
-- [ ] Lithuanian
 - [ ] Norwegian
-- [ ] Pirate
 - [ ] Polish
-- [x] Portuguese - _Translated by powah_
+- [ ] Portuguese
 - [x] Romanian - _Translated by Dr4kecl_
 - [x] Russian - _Translated by CriticalFlaw_
-- [ ] Schinese
-- [ ] Slovak
+- [ ] Simplified Chinese
 - [x] Spanish - _Translated by LJoacks_
 - [ ] Swedish
-- [ ] Tchinese (Traditional Chinese)
+- [x] Traditional Chinese - _Translated by Ultra Violet Amethyst 紫微星宿, sneak spy_
 - [ ] Thai
 - [ ] Turkish
 - [ ] Ukrainian
