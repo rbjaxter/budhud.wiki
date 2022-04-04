@@ -20,7 +20,7 @@ This is likely due to a TF2 update. When there are major TF2 updates, the `ui_ve
 
 ## I get the following error...
 
->![50d73e5d29af9927fa099a557fc14917](https://user-images.githubusercontent.com/509599/108314235-6d5bb500-716e-11eb-921a-fd70af1b8eb5.png)
+<kbd>![50d73e5d29af9927fa099a557fc14917](https://user-images.githubusercontent.com/509599/108314235-6d5bb500-716e-11eb-921a-fd70af1b8eb5.png)</kbd>
 
 Ensure that all of the hud files & folders (`materials`, `resource`, `scripts`, `info.vdf`, etc) are in `custom\budhud`, NOT just your `custom` folder.
 
