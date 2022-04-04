@@ -43,6 +43,6 @@ Your file directory should now look similar to this picture:
 * **Correct**: `..\tf\custom\budhud-master`
 
 ## Troubleshooting
-Check out troubleshooting [tips](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting).
+Check out [HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting).
 
 ***
