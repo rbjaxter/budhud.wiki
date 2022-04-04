@@ -15,14 +15,14 @@ Wiethoofd used `#base` by having his hud's files reference the default tf2 hud f
 
 # Demonstration of #base
 
-![explainingbase](https://user-images.githubusercontent.com/509599/134754165-8bdd9bad-8d23-42ea-a4bb-28244aeedaab.png)
+<kbd>![explainingbase](https://user-images.githubusercontent.com/509599/134754165-8bdd9bad-8d23-42ea-a4bb-28244aeedaab.png)</kbd>
 I tried to make this to make base easier to understand, but I think I may have just made it harder lol.
 
 `#base` could be compared to layers in photo editing software. The higher a layer is, the more "precedence" it has -- it will be displayed above any layers below it. Furthermore, anything you drew in a lower layer doesn't need to also be drawn in the upper layers. These two principles are what makes #base flexible, especially when it comes to updating the default TF2 hud files when there are updates.
 
 Here's an example from my hud:
 
-![Example 1](https://i.imgur.com/UJ4LiX1.png)
+<kbd>![Example 1](https://i.imgur.com/UJ4LiX1.png)</kbd>
 
 When you load into a game, one of the files TF2 will attempt to load is `basechat.res`, located in `\<custom>\resource\ui`. This is the file above. The `#base` lines above then tell TF2 to try to find and load the files in those three paths. TF2 will load the #base lines from bottom to top, with each step along the way overwriting values from the previous step. So, TF2 will first load `_tf2hud\resource\ui\globalchat.res`. Then, it will look at the code in `_budhud\resource\ui\globalchat.res` and "merge" this into the `_tf2hud\resource\ui\globalchat.res` file. Finally, it looks at `_stream\resource\ui\globalchat.res` and merges those changes into the two other files.
 
@@ -30,7 +30,7 @@ This means that I can tell TF2 to load the default hud files, _then_ my hud's ch
 
 One of the cool things I discovered was that you could also use this to "hide" files until they're needed by the end user. When you first download the hud, the folder called `_stream` is actually called `_stream_`. When the same file check is done in the above example, TF2 can't find the file in `_stream` and skips over it. This makes it possible to simply drag and drop files into a folder to enable them. 
 
-![Example 2](https://i.imgur.com/FAgSTLx.png)
+<kbd>![Example 2](https://i.imgur.com/FAgSTLx.png)</kbd>
 
 Here's a more involved example. Given that HudDev, User Customization, and HUD Customization are disabled by default, it makes sense to have these be the files at the top first; if you're enabling customizations, they should overwrite anything the default hud would set. Since `#base` files are loaded in ascending order, a higher `#base` line results in higher priority.
 
@@ -55,8 +55,3 @@ As of 8/23/20:
 * Materials: ~28.6 MB (~23 MB of backgrounds)
 
 **Overall Size**: ~37 MB (62% of which is backgrounds)
-
-
-***
-
-also if you read all of this you should totally tell me in the [Discord](https://discord.gg/PTWkt3h) how much sense it made (if any). <3
