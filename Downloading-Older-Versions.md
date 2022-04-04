@@ -1,6 +1,6 @@
 ## Description
 
-Older versions of budhud can be installed by looking through Github commits.
+Older versions of budhud can be installed by looking through Github commits. This also applies to any other TF2 HUD that's been on GitHub for a majority of its lifespan.
 
 ## Instructions
 
