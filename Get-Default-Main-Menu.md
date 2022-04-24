@@ -39,7 +39,7 @@ Delete, rename, or move the following files in `budhud/resource/ui/econ`:
 * `notificationspresentpanel.res`
 * `notificationtoastcontrol.res`
 
-Delete or comment out the following section in `budhud/scripts/bh_hudanimations/bh_general.txt`:
+Delete or comment out (put `//` in front of each line)` the following section in `budhud/scripts/bh_hudanimations/bh_general.txt`:
 * https://github.com/rbjaxter/budhud/blob/master/scripts/bh_hudanimations/bh_general.txt#L282-L346
 * These are the specific animation names, if the above link becomes outdated:
     * `event CasualCategory_Selected`
