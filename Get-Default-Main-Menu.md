@@ -1,8 +1,9 @@
 ## Description
+![Default Main Menu](https://user-images.githubusercontent.com/509599/164997159-f3f78683-d504-4644-9f50-605f3857f96e.png)
 
 This explains how to get the default main menu in budhud.
 
-Please note the default menu will still use the HUD's font; to change the font used specifically in the menus would require an immense amount of work. Also note that this is kind of a pain in the ass.
+Please note that this does not affect the backpack, shop, etc. The default menu will also still use the HUD's font; to change the font used specifically in the menus would require an immense amount of work. Also note that this is kind of a pain in the ass.
 
 ## Steps
 Delete, rename, or move the following files in `budhud/resource`:
