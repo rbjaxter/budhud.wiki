@@ -11,6 +11,8 @@ Delete, rename, or move the following files in `budhud/resource`:
 Delete, rename, or move the following files in `budhud/resource/ui`:
 * `mainmenuoverride.res`
 * `mainmenuplaylistentry.res`
+* `pvprankpanel.res`
+* `pvpcomprankpanel.res`
 * All of the files starting with `matchmaking`
     * `matchmakingcasualcriteria.res`
     * `matchmakingcategorymappanel.res`
