@@ -1,5 +1,5 @@
 ## Description
-![Default Main Menu](https://user-images.githubusercontent.com/509599/164997159-f3f78683-d504-4644-9f50-605f3857f96e.png)
+<kbd>![Default Main Menu](https://user-images.githubusercontent.com/509599/164997159-f3f78683-d504-4644-9f50-605f3857f96e.png)</kbd>
 
 This explains how to get the default main menu in budhud.
 
