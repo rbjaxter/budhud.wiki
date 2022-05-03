@@ -9,9 +9,10 @@ Please note that this does not affect the backpack, shop, etc. The default menu 
 Delete, rename, or move the following files in `budhud/resource`:
 * `gamemenu.res`
 
-Delete, rename, or move the following files in `budhud/resource/ui`:
+Delete, rename, or move the following files in `..budhud/_budhud/resource/ui`:
 * `mainmenuoverride.res`
 * `mainmenuplaylistentry.res`
+* `hudmatchsummary.res`
 * `pvprankpanel.res`
 * `pvpcomprankpanel.res`
 * All of the files starting with `matchmaking`
@@ -36,7 +37,7 @@ Delete, rename, or move the following files in `budhud/resource/ui`:
     * `matchmakingpingpanel.res`
     * `matchmakingtooltip.res`
 
-Delete, rename, or move the following files in `budhud/resource/ui/econ`:
+Delete, rename, or move the following files in `..budhud/_budhud/resource/ui/econ`:
 * `genericnotificationtoast.res`
 * `genericnotificationtoastmainmenu.res`
 * `notificationspresentpanel.res`
