@@ -39,15 +39,15 @@ For more information on #base, I'd encourage you to check out JarateKing's expla
 # So, what do all the folders do?
 
 I use a variety of folders to keep my hud easy for me to work on:
-* `_tf2hud` contains all of the core TF2 hud files necessary for the hud to work. They are slightly modified by a bat file I run, but otherwise remain untouched. You should never need to edit any files in here
-* `_budhud` contains all of my changes to the `_tf2hud` files
+* `_tf2hud` contains all of the core TF2 hud files necessary for the hud to work. They are slightly modified by a script I run to remove conditional lines (`if, minmode, etc), but otherwise remain untouched. You should never need to edit any files in here
+* `_budhud` contains all of my changes to the `_tf2hud` (default hud) files
 * `_stream` contains changes that modify the `_budhud` and `_tf2hud` files to hide any server-revealing information
 * `#customization` contains any of budhud's various customization options. These changes will supersede every other file in the hud
 * `materials` contains any of the custom images and icons used in budhud
 * `resource` and `scripts` contain the files that TF2 actually look for when it first loads, and these files reference all of the above folders (`_tf2hud`, `_budhud`, `_stream`, and so on)
 
 # File Sizes
-budhud itself is actually fairly lightweight, but sees a majority of its overall file size attributed to backgrounds.
+budhud itself is actually fairly lightweight, but a majority of its overall file size comes from backgrounds.
 
 As of 8/23/20:
 * TF2 Hud files: ~3.86 MB
