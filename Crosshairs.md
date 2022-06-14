@@ -46,6 +46,7 @@ If your crosshairs are not centered correctly, you can either:
 3. Find the section titled `hud_crosshair_whayay` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
 4. Set `visible` and `enabled` to 1
 5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_whayay.res` into the `_enabled` folder
+* Note that if you're in-game when you do this step, you will need to restart TF2 once to begin to see the crosshairs. This is because the `bh_crosshairs` files are actually clientscheme files, and scheme files require a complete game restart to show.
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
@@ -73,6 +74,7 @@ If your crosshairs are not centered correctly, you can either:
 3. Find the section titled `hud_crosshair_knuckles` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
 4. Set `visible` and `enabled` to 1
 5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_knuckles.res` into the `_enabled` folder
+* Note that if you're in-game when you do this step, you will need to restart TF2 once to begin to see the crosshairs. This is because the `bh_crosshairs` files are actually clientscheme files, and scheme files require a complete game restart to show.
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
@@ -100,6 +102,7 @@ If your crosshairs are not centered correctly, you can either:
 3. Find the section titled `hud_crosshair_fog` and change the letter next to `labeltext` to the letter/number/symbol you found in step 1
 4. Set `visible` and `enabled` to 1
 5. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and move `bh_crosshairs_fog.res` into the `_enabled` folder
+* Note that if you're in-game when you do this step, you will need to restart TF2 once to begin to see the crosshairs. This is because the `bh_crosshairs` files are actually clientscheme files, and scheme files require a complete game restart to show.
 
 If you have the default TF2 crosshair enabled, you'll also have to disable it by using `crosshair 0` in console.
 
