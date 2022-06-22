@@ -12,11 +12,11 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 3. On the next screen, leave the options at their defaults and hit okay
 
-![Fig 1](http://i.imgur.com/Ps5Reuq.png)
+<kbd>![Fig 1](http://i.imgur.com/Ps5Reuq.png)</kbd>
 
 4. Under `Flags:` on the left, ensure that `No Mipmap` and `No level of detail` are checked. These settings ensure that your graphics settings do not affect the quality of the background
 
-![Fig 2](http://i.imgur.com/Si4Nxbp.png)
+<kbd>![Fig 2](http://i.imgur.com/Si4Nxbp.png)</kbd>
 
 5. Navigate to `File > Save as` and name it `background_upward`. It will then be saved with the .vtf (Valve Texture File) extension.
 
@@ -40,7 +40,7 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 4. On the next screen, leave the options to their defaults and hit okay
 
-![Fig 1](https://i.imgur.com/xDmb8Fe.png)
+<kbd>![Fig 1](https://i.imgur.com/xDmb8Fe.png)</kbd>
 
 5. Navigate to File > Save as and name it `menugif`. It will then be saved with the .vtf (Valve Texture File) extension
 
@@ -48,4 +48,4 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 7. After doing this, launch your game and see if the speed of the gif is acceptable. If the gif is too fast or too slow, you can adjust the framerate by opening `menugif.vmt` in the same directory as step 6 and changing the value after `animatedtextureframerate`. This will require a game restart after every change.
 
-![Fig 2](https://i.imgur.com/O2UuZ95.png)
+<kbd>![Fig 2](https://i.imgur.com/O2UuZ95.png)</kbd>
