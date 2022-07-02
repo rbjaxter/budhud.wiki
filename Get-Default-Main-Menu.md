@@ -43,16 +43,5 @@ Delete, rename, or move the following files in `..budhud/_budhud/resource/ui/eco
 * `notificationspresentpanel.res`
 * `notificationtoastcontrol.res`
 
-Delete or comment out (put `//` in front of each line)` the following section in `budhud/scripts/bh_hudanimations/bh_general.txt`:
-* https://github.com/rbjaxter/budhud/blob/master/scripts/bh_hudanimations/bh_general.txt#L112-L121
-* https://github.com/rbjaxter/budhud/blob/master/scripts/bh_hudanimations/bh_general.txt#L282-L346
-* These are the specific animation names, if the above link becomes outdated:
-    * `event CompetitiveGame_ShowPvPRankPanel`
-    * `event CasualCategory_Selected`
-    * `event CasualCategory_NotSelected`
-    * `event HasNotificationsBlink`
-    * `event HasNotificationsBlinkLoop`
-    * `event HasNotificationsBlinkStop`
-    * `event NotificationsPresentBlink`
-    * `event NotificationsPresentBlinkLoop`
-    * `event NotificationsPresentBlinkStop`
+Delete, rename, or move the following file in `..budhud/scripts/bh_hudanimations`:
+* `bh_mainmenu.txt`
