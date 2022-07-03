@@ -26,21 +26,23 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] German - _Translated by donuttt_
 - [ ] Greek
 - [ ] Hungarian
-- [x] Italian - _Translated by Hypnotize_
+- [x] Italian - _Translated by [Hypnotize](https://github.com/Hypnootize)_
 - [ ] Japanese
 - [ ] Korean
 - [ ] Norwegian
 - [ ] Polish
 - [ ] Portuguese
 - [x] Romanian - _Translated by Dr4kecl_
-- [x] Russian - _Translated by CriticalFlaw_
-- [ ] Simplified Chinese
+- [x] Russian - _Translated by [CriticalFlaw](https://github.com/CriticalFlaw)_
+- [x] Simplified Chinese - _Translated by [Hoto_Cocoa](https://github.com/HotoCocoaco)_
 - [x] Spanish - _Translated by LJoacks_
 - [ ] Swedish
 - [x] Traditional Chinese - _Translated by Ultra Violet Amethyst 紫微星宿, sneak spy_
 - [ ] Thai
 - [ ] Turkish
 - [ ] Ukrainian
+
+_If you translated a file and are not properly credited here or want your link changed/added, let me know!_
 
 ## In-game Chat Color Coding
 This can be ignored, and is for Whisker's reference.
