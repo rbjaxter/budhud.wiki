@@ -6,7 +6,9 @@ These items are confirmed to be present within the default hud.
 
 >* The strange icon on the Flying Guillotine overlaps with the "Set Style" button
 
->* Opening Engineer UI induces some FPS stuttering
+>* Casual/Competitive rank and level "flicker" when the main menu is opened.
+>
+>When using any `text-alignment` value that isn't `north-west`, the text will not appear correctly for a moment. Unfortunately there's nothing I can do since the menu UI is entirely based around being centered.
 
 ## ❔ Unconfirmed TF2 Issues
 These items are suspected to be present within the default hud.
@@ -18,8 +20,6 @@ These items are suspected to be present within the default hud.
 
 >* In MvM, opening the scoreboard while in the upgrade station causes boxes to form around text.
 
->* ~The "Select Style" option in your character loadout doesn't correctly display styles.~ **Fixed**
-
 >* In the killcam, a rank medal will appear in the top left.
 >
 > This has been confirmed to also happen with other HUDs, such as Toonhud. This most often happens when the scoreboard is open during the killcam.
@@ -29,8 +29,9 @@ These items are confirmed to be issues caused by budhud.
 
 >* Engineer / Spy UI appears in the top left
 >
->This commonly happens to those using controllers when playing TF2, which is something I had not entirely anticipated. It is something I hope to fix in the future.
+>~This commonly happens to those using controllers when playing TF2, which is something I had not entirely anticipated. It is something I hope to fix in the future.~
+>This is currently being fixed, and may be fixed as of you reading this
 
->* Casual/Competitive rank and level "flicker" when the main menu is opened.
+>* Opening Engineer UI induces some FPS stuttering
 >
->When using any `text-alignment` value that isn't `north-west`, the text will not appear correctly for a moment. Unfortunately there's nothing I can do since the menu UI is entirely based around being centered.
+>This is likely due to the improper (over) usage of #base for these elements, and is something I hope to clean up in the future.
