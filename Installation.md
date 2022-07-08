@@ -36,8 +36,9 @@ Your file directory should now look similar to this picture:
 
 <kbd>![File Directory](https://user-images.githubusercontent.com/509599/103961934-720e6180-510a-11eb-8b3b-ebda81b90f9b.png)</kbd>
 
-**IMPORTANT**: The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`.
+**IMPORTANT**: The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`, **NOT** `..\tf\custom\<HUD_NAME>\<HUD_NAME>\<HUD_FILES>`
 
+For budhud:
 * **Incorrect**: `..\tf\custom\budhud-master\budhud-master`
 * **Incorrect**: `..\tf\custom\_budhud`
 * **Correct**: `..\tf\custom\budhud-master`
