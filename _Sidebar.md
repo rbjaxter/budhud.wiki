@@ -52,7 +52,7 @@
 * [**Get Default Main Menu**](Get-Default-Main-Menu)
 
 ### Payload
-* [**Remove Custom Payload Icons**](Custom-Payload-Icons)
+* [**Get Default Payload Icons**](Get-Default-Payload-Icons)
 
 ### Engineer Customizations
 * [**Building Display**](Building-Display)
