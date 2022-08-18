@@ -10,8 +10,8 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 The core HUD must be installed the same either way (see: [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation)).
 
 ## For those interested in having their own #users folder
-Generally speaking the only conditions I have for me editing and adding a `#users` folders is that:
-- You don't plan to stop using the hud like a week after I make all of their changes
+Generally speaking the only conditions I have for me editing and adding a `#users` folder is that:
+- You don't plan to stop using the hud like a week after I make all of the changes (lol)
     - Some people compulsively switch huds, for instance
 - You're someone with a userbase that would benefit from it (youtubers, twitch streamers, etc)
     - My original reason for doing this was to:
