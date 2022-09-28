@@ -43,6 +43,7 @@ I use a variety of folders to keep my hud easy for me to work on:
 * `_budhud` contains all of my changes to the `_tf2hud` (default hud) files
 * `_stream` contains changes that modify the `_budhud` and `_tf2hud` files to hide any server-revealing information
 * `#customization` contains any of budhud's various customization options. These changes will supersede every other file in the hud
+* `#users` is like `#customization` but already tuned to a specific person/player's preferences, and supersedes any `#customization` changes
 * `materials` contains any of the custom images and icons used in budhud
 * `resource` and `scripts` contain the files that TF2 actually look for when it first loads, and these files reference all of the above folders (`_tf2hud`, `_budhud`, `_stream`, and so on)
 
