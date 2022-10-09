@@ -1,3 +1,20 @@
+### HUD Font
+* Lato, by Łukasz Dziedzic: http://www.lukaszdziedzic.eu/
+
+### HUD Icons
+* Freepik: http://www.freepik.com/
+
+### HUD Compiler
+* Lange: https://github.com/alvancamp
+
+### HUD Translations
+* Chinese: Ultra Violet Amethyst 紫微星宿
+* French: ly_dee
+* German: donuttt
+* Portuguese: powah
+* Russian: CriticalFlaw
+* Spanish: LJoacks
+
 ### HUD Editing Help
 * doodles
 * flatline
@@ -7,20 +24,6 @@
 * raysfire
 * Revan
 * Wiethoofd
-
-### HUD Font
-* Lato, by Łukasz Dziedzic: http://www.lukaszdziedzic.eu/
-
-### HUD Icons
-* Freepik: http://www.freepik.com/
-
-### HUD Translations
-* Chinese: Ultra Violet Amethyst 紫微星宿
-* French: ly_dee
-* German: donuttt
-* Portuguese: powah
-* Russian: CriticalFlaw
-* Spanish: LJoacks
 
 ### TF2 Crosshairs
 * Knuckles
