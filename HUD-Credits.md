@@ -11,8 +11,11 @@
 * Chinese: Ultra Violet Amethyst 紫微星宿
 * French: ly_dee
 * German: donuttt
+* Italian: Hypnotize
 * Portuguese: powah
+* Romanian: Dr4kecl
 * Russian: CriticalFlaw
+* Simplified Chinese: Hoto_Cocoa
 * Spanish: LJoacks
 
 ### HUD Editing Help
@@ -23,6 +26,7 @@
 * omnibombulator
 * raysfire
 * Revan
+* sheybey
 * Wiethoofd
 
 ### TF2 Crosshairs
