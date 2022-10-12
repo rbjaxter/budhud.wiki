@@ -46,7 +46,7 @@ Your file directory should now look similar to this picture:
 
 \*_Your HUD may not always have all of these folders_
 
-Having these files/folders anywhere else such as `..\tf\custom\budhud-master\budhud-master`) will result in them not loading.
+Having these files/folders anywhere else (such as `..\tf\custom\budhud-master\budhud-master`) will result in them not loading.
 
 For budhud:
 * **Incorrect**: `..\tf\custom\budhud-master\budhud-master`
