@@ -14,7 +14,7 @@ Some files (such as itemeffectmeters) can still be tricky to track down. Check t
 # Guide
 
 ## Step 1
-Open the drawtree by typing `vgui_drawtree 1` in console.
+Open the drawtree by typing `vgui_drawtree 1` in console (requires `sv_cheats 1` to be set)
 
 <kbd>![01a - Console](https://user-images.githubusercontent.com/509599/112548623-be685580-8d79-11eb-882e-acba7caf4fd3.png)</kbd>
 <kbd>![01b - vgui_drawtree](https://user-images.githubusercontent.com/509599/112548698-db048d80-8d79-11eb-91f4-cd4e457a2335.png)</kbd>
