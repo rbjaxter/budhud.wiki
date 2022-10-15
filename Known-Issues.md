@@ -27,11 +27,6 @@ These items are suspected to be present within the default hud.
 ## ⚠️ Confirmed budhud Issues
 These items are confirmed to be issues caused by budhud.
 
->* Engineer / Spy UI appears in the top left
->
->~This commonly happens to those using controllers when playing TF2, which is something I had not entirely anticipated. It is something I hope to fix in the future.~
->This is currently being fixed, and may be fixed as of you reading this
-
 >* Opening Engineer UI induces some FPS stuttering
 >
->This is likely due to the improper (over) usage of #base for these elements, and is something I hope to clean up in the future.
+>~This is likely due to the improper (over) usage of #base for these elements, and is something I hope to clean up in the future.~ A future update that compiles #base lines will fix this.
