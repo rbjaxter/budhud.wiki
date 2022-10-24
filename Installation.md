@@ -1,8 +1,5 @@
-## Preface
-Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc).
-
-## NEW: HUD Installer / Customizer
-CriticalFlaw and Revan are currently developing **TF2HUD.Editor**, which will allow you to install and customize budhud (and other huds) quickly and easily. 
+## Note
+Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). As an FYI, CriticalFlaw and Revan are currently developing **TF2HUD.Editor**, which will allow you to install and customize budhud (and other huds) quickly and easily. 
 
 Click [here](https://github.com/CriticalFlaw/TF2HUD.Editor/releases) to see the latest release, and feel free to join CriticalFlaw's Discord [here](https://discord.gg/hTdtK9vBhE) if you'd like to make suggestions!
 
@@ -46,7 +43,7 @@ Your file directory should now look similar to this picture:
 
 \*_Your HUD may not always have all of these folders_
 
-Having these files/folders anywhere else (such as `..\tf\custom\budhud-master\budhud-master`) will result in them not loading.
+Having these files/folders anywhere else (such as `..\tf\custom\budhud-master\budhud-master`) will result in the hud not working.
 
 For budhud:
 * **Incorrect**: `..\tf\custom\budhud-master\budhud-master`
