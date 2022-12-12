@@ -17,6 +17,7 @@ Alternatively, you can navigate to `<> Code` in the navbar above, click `Code`, 
 ## Installation
 
 1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
+    - For linux, this path is located at: `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom/`
 - The easiest way to find your `Team Fortress 2` directory is through Steam.
     - Open up Steam
     - Click on `Games` and go to `View Game Library`
