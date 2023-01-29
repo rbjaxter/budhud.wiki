@@ -11,23 +11,23 @@ The core HUD must be installed the same either way (see: [HUD Installation](http
 
 ## For those interested in having their own #users folder
 Generally speaking the only conditions I have for me editing and adding a `#users` folder is that:
-- You don't plan to stop using the hud like a week after I make all of the changes (lol)
-    - Some people compulsively switch huds, for instance
 - You're someone with a userbase that would benefit from it (youtubers, twitch streamers, etc)
-    - My original reason for doing this was to:
+    - My original reason for making #users folders was to:
         - (1) Make it easier for people who predominantly use budhud to update their hud, and;
-        - (2) Make it easier for your audience to find your hud changes
+        - (2) Make it easier for your audience to find your specific hud
+- You don't plan to stop using the hud like a week after I make all of the changes (lol)
 - You don't want a complete rewrite/ludicrous number of changes to the hud
     - This one is a rather subjective point, as what constitutes a "ludicrous number of changes" is probably not what a non-hud developer might expect
     - That said, here are some "easy changes" examples:
         - (Almost) anything relating to HUD colors
         - HUD crosshair
-        - HUD background
+        - HUD background (though I'm hesitant about this because menu backgrounds are like 80% of the hud's size lol)
         - The positioning of anything that is not a menu (ammo, health, TargetIDs, etc)
+    - Examples of "not ideal changes" would be:
+        - Any changes involving `chat_english.txt` -- requires an extra step for your audience
+        - Animation changes -- requires an extra step for your audience
     - Examples of "hard changes" would be:
-        - Adjusting menu positioning
-        - Any changes involving `chat_english`
-        - Animation changes
+        - Adjusting menus -- just a whole lotta work unless you've already done it lol
     
 ## Additional Note
 Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
