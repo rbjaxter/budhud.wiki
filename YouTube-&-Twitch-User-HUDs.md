@@ -19,13 +19,13 @@ Generally speaking the only conditions I have for me editing and adding a `#user
 - You don't want a complete rewrite/ludicrous number of changes to the hud
     - This one is a rather subjective point, as what constitutes a "ludicrous number of changes" is probably not what a non-hud developer might expect
     - That said, here are some "easy changes" examples:
+        - The positioning of anything that is not a menu (ammo, health, TargetIDs, etc)
         - (Almost) anything relating to HUD colors
         - HUD crosshair
         - HUD background (though I'm hesitant about this because menu backgrounds are like 80% of the hud's size lol)
-        - The positioning of anything that is not a menu (ammo, health, TargetIDs, etc)
     - Examples of "not ideal changes" would be:
         - Any changes involving `chat_english.txt` -- requires an extra step for your audience
-        - Animation changes -- requires an extra step for your audience
+        - Animation changes (such as health/ammo animations) -- requires an extra step for your audience
     - Examples of "hard changes" would be:
         - Adjusting menus -- just a whole lotta work unless you've already done it lol
     
