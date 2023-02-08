@@ -28,6 +28,8 @@ Generally speaking the only conditions I have for me editing and adding a `#user
         - Animation changes (such as health/ammo animations) -- requires an extra step for your audience
     - Examples of "hard changes" would be:
         - Adjusting menus -- just a whole lotta work unless you've already done it lol
+
+If you've already made your own #users folder and have your customizations implemented that way, the process of adding your files will be exceedingly easy. If you're on a very old version of budhud, though, and you've been editing the `_budhud` folder directly, it will be more challenging.
     
 ## Additional Note
 Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
