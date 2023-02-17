@@ -5,6 +5,8 @@ This explains how to get the default main menu in budhud.
 
 Please note that this does not affect the backpack, shop, etc. The default menu will also still use the HUD's font; to change the font used specifically in the menus would require an immense amount of work. Also note that this is kind of a pain in the ass.
 
+Unfortunately, this is still not a perfect solution, and there appear to be some issues that linger after changing this (end of match screen showing level, the medal looks big, etc). Because so many of these files are being removed, I can't really provide good help if you run into issues relating to them.
+
 ## Steps
 Delete, rename, or move the following files in `budhud/resource`:
 * `gamemenu.res`
