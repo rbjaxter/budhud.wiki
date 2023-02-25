@@ -17,6 +17,7 @@
 * Russian: CriticalFlaw
 * Simplified Chinese: Hoto_Cocoa
 * Spanish: LJoacks
+* Turkish: BerkayUnlu
 
 ### HUD Editing Help
 * doodles
