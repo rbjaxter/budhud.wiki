@@ -78,6 +78,13 @@ Because elements move from the top left corner of the element, an element using 
 * wide/tall: Element extends the length of the parent and then subtracts the specified offset
 * If no offset given (e.g., `f0`), it will fill the entire distance
 
+### p (proportional) Value
+
+### o Value
+* xpos/ypos: Element's position is based on a **percentage** of the other value
+* wide/tall: Same as above
+* Example: `wide 100`, `tall o1` is equal to `wide 100`, `tall 100`. `tall o0.5` would be **50%** of `wide 100`, so `tall 50` would be its equivalent.
+
 ## Test Element
 ```
 	"Test Element"	
