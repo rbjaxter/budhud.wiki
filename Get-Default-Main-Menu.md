@@ -48,8 +48,8 @@ Delete, rename, or move the following files in `..budhud/_budhud/resource/ui/eco
 If you'd also like the default TF2 menu backgrounds, do the following:
 
 Delete, rename, or move the following file in `..budhud/materials/console`:
-* background_upward.vtf
-* background_upward_widescreen.vtf
+* `background_upward.vtf`
+* `background_upward_widescreen.vtf`
 
 Delete, rename, or move the following file in `..budhud/scripts`:
-* chapterbackgrounds.txt
+* `chapterbackgrounds.txt`
