@@ -35,7 +35,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] Romanian - _Translated by Dr4kecl_
 - [x] Russian - _Translated by [CriticalFlaw](https://github.com/CriticalFlaw)_
 - [x] Simplified Chinese - _Translated by [Hoto_Cocoa](https://github.com/HotoCocoaco)_
-- [x] Spanish - _Translated by LJoacks_
+- [x] Spanish - _Translated by flower_
 - [ ] Swedish
 - [x] Traditional Chinese - _Translated by Ultra Violet Amethyst 紫微星宿, sneak spy_
 - [ ] Thai
