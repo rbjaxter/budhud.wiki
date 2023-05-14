@@ -1,5 +1,5 @@
 ## Prerequisites:
-- VTFEdit - ~[Website](http://nemesis.thewavelength.net/index.php)~ [Website (Reupload)](https://gamebanana.com/tools/95) _Original website currently down_
+- VTFEdit - ~[Website](http://nemesis.thewavelength.net/index.php)~ [VTFReloaded](https://gamebanana.com/tools/10059)
 - An image that matches your native TF2 resolution (otherwise, it will stretch to fill your screen)
 
 Note: This tutorial is specifically for budhud, so just keep in mind that file names/directories will be different with other huds.
