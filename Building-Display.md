@@ -1,5 +1,7 @@
 ## Description
-By default, the engineer building display appears in the center of the left side of your screen. This can be changed below.
+By default, the engineer building display appears in the center of the left side of your screen. This can be changed below. 
+
+Note that you may need to move the achievement tracker if you're intending to use that as well, as it may overlap. The achievement tracker is controlled in the [`hudlayout.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/scripts/hudlayout.res#L488-L496) file.
 
 ## Customizing
 
