@@ -2,6 +2,8 @@
 
 The chat starts in the top left by default, but can be easily moved into the lower left corner of your screen.
 
+Note that you may need to move the achievement tracker depending on where you move the chat, as it may overlap. The achievement tracker is controlled in the [`hudlayout.res`](https://github.com/rbjaxter/budhud/blob/master/_budhud/scripts/hudlayout.res#L488-L496) file.
+
 ## Appearance
 ![](https://i.imgur.com/BgyslgI.png)
 _Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
