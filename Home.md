@@ -17,7 +17,10 @@ budhud includes a shell script (budhud Updater.ps1) in the base directory that w
 
 To open this file, you need to Right click the file and select Run with PowerShell. 
 
-If this does not work, you may need to run the command `Set-ExecutionPolicy Unrestricted` in a PowerShell window. You can read more about what this does [here](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.security/set-executionpolicy), but it basically allows you to run scripts. The full source of the budhud updater script is (of course) also available here in the repo, if you'd like to check it. :)
+If this does not work, you may need to change your execution policy. Searching for "execution policy" in Windows should bring you to the correct setting.
+![NVIDIA_Share_bOoMQWeEWo](https://github.com/rbjaxter/budhud/assets/509599/70628512-c61e-44c2-8d4f-28a8b4616d2a)
+![ApplicationFrameHost_Jc7Lku9oXW](https://github.com/rbjaxter/budhud/assets/509599/d50be921-d3eb-4e37-a46e-17070e3ea8e8)
+
 
 ## Additional Help
 If you need more help, feel free to post in the [**Discord**](https://discord.gg/PTWkt3h) and someone will help you out!
