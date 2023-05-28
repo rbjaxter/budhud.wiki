@@ -6,5 +6,16 @@ If you plan to make changes to the hud, it is best to use a code editor such as 
 * Windows: Notepad++, http://notepad-plus-plus.org/ 
 * Mac: Sublime, http://www.sublimetext.com/3
 
+## budhud Updater Script
+budhud includes a shell script (budhud Updater.ps1) in the base directory that will allow you to do a few different things:
+
+- Verify that your HUD installation is correct
+- Download/update the default HUD files
+- Download/install a fresh version of the HUD from GitHub
+- Set your HUD language
+- Compile the HUD's #base lines (which improves performances in certain scenarios)
+
+To open this file, you need to Right click the file and select Run with PowerShell.
+
 ## Additional Help
 If you need more help, feel free to post in the [**Discord**](https://discord.gg/PTWkt3h) and someone will help you out!
