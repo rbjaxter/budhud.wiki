@@ -1,5 +1,6 @@
 ## Prerequisites:
-- VTFEdit - ~[Website](http://nemesis.thewavelength.net/index.php)~ [VTFReloaded](https://gamebanana.com/tools/10059)
+- VTFReloaded - ~[Website](http://nemesis.thewavelength.net/index.php)~ [VTFReloaded](https://gamebanana.com/tools/10059)
+    - **NOTE: VTFReloaded supports a higher version of VTF than TF2 supports, so you may need to save VTFs as an older version (7.4)**
 - An image that matches your native TF2 resolution (otherwise, it will stretch to fill your screen)
     - **NOTE: If the final size of your VTF is larger than 32 MB, it will not work! (thanks for the information sheybey)**
 
