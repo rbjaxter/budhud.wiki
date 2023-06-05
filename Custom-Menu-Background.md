@@ -1,6 +1,7 @@
 ## Prerequisites:
 - VTFEdit - ~[Website](http://nemesis.thewavelength.net/index.php)~ [VTFReloaded](https://gamebanana.com/tools/10059)
 - An image that matches your native TF2 resolution (otherwise, it will stretch to fill your screen)
+    - **NOTE: If the final size of your VTF is larger than 32 MB, it will not work! (thanks for the information sheybey)**
 
 Note: This tutorial is specifically for budhud, so just keep in mind that file names/directories will be different with other huds.
 
