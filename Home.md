@@ -15,12 +15,15 @@ budhud includes a shell script (budhud Updater.ps1) in the base directory that w
 - Set your HUD language
 - Compile the HUD's #base lines (which improves performances in certain scenarios)
 
+![WindowsTerminal_vEDDoxRSa5](https://github.com/rbjaxter/budhud/assets/509599/36636534-0e38-494e-8314-aefba76faea6)
+
 To open this file, you need to Right click the file and select Run with PowerShell. 
 
 If this does not work, you may need to change your execution policy. Searching for "execution policy" in Windows should bring you to the correct setting.
 <kbd>![NVIDIA_Share_OlE9BXFv8s](https://github.com/rbjaxter/budhud/assets/509599/1a88144c-a00e-4613-8b05-d972c8715c29)</kbd>
 <kbd>![ApplicationFrameHost_Jc7Lku9oXW](https://github.com/rbjaxter/budhud/assets/509599/d50be921-d3eb-4e37-a46e-17070e3ea8e8)</kbd>
 
+The source code for the PS script is here, in case you'd like to look over it: https://github.com/rbjaxter/budhud/blob/master/budhud%20Updater.ps1
 
 ## Additional Help
 If you need more help, feel free to post in the [**Discord**](https://discord.gg/PTWkt3h) and someone will help you out!
