@@ -8,7 +8,7 @@ A video explaining how to install the HUD can be viewed below (_Updated January 
 <kbd>[![YouTube Video](https://user-images.githubusercontent.com/509599/103961527-80a84900-5109-11eb-9565-7150d26f3058.png)](https://www.youtube.com/watch?v=6I1j5C3bDc8)</kbd>
 
 ## Download
-Click [this link](https://github.com/rbjaxter/budhud/archive/master.zip) to immediately start downloading the latest version of the hud. Alternatively, you can navigate to `<> Code` in the navbar above, click `Code`, and then press `Download ZIP` (it's the same link).
+Click [this link](https://github.com/rbjaxter/budhud/releases) to find the latest release.
 
 GitHub will always be the best place to find the HUD, but you can also download it from [comfig huds](https://comfig.app/huds/page/budhud/) or [TF2Huds](https://tf2huds.dev/hud/budhud).
 
