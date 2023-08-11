@@ -1,4 +1,4 @@
-## Note
+> [!NOTE]
 Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). As an FYI, CriticalFlaw and Revan are currently developing **TF2HUD.Editor**, which will allow you to install and customize budhud (and other huds) quickly and easily. 
 
 Click [here](https://github.com/CriticalFlaw/TF2HUD.Editor/releases) to see the latest release, and feel free to join CriticalFlaw's Discord [here](https://discord.gg/hTdtK9vBhE) if you'd like to make suggestions!
