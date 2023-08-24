@@ -27,7 +27,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [ ] Greek
 - [ ] Hungarian
 - [x] Italian - _Translated by [Hypnotize](https://github.com/Hypnootize)_
-- [ ] Japanese
+- [x] Japanese - _Translated by [hibibibi](https://github.com/hibibibi22)_
 - [ ] Korean
 - [ ] Norwegian
 - [ ] Polish
