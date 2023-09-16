@@ -29,7 +29,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] Italian - _Translated by [Hypnotize](https://github.com/Hypnootize)_
 - [x] Japanese - _Translated by [hibibibi](https://github.com/hibibibi22)_
 - [ ] Korean
-- [ ] Norwegian
+- [x] Norwegian - _Translated by [TheWisehobgoblin](https://github.com/thewisehobgoblin)_
 - [ ] Polish
 - [ ] Portuguese
 - [x] Romanian - _Translated by Dr4kecl_
