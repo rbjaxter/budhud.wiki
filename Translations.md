@@ -15,7 +15,7 @@ Note: Any changes to a chat_ file require a game restart to take effect
 
 ## Languages
 Here is a list of the languages available in budhud, showing those that have and have not been translated.
-- [ ] Brazilian (Brazilian Portuguese) - _Translated by powah_
+- [x] Brazilian (Brazilian Portuguese) - _Translated by powah_
 - [ ] Bulgarian
 - [ ] Czech
 - [ ] Danish
