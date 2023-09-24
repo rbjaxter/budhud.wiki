@@ -12,16 +12,23 @@ Click [this link](https://github.com/rbjaxter/budhud/releases) to find the lates
 
 GitHub will always be the best place to find the HUD, but you can also download it from [comfig huds](https://comfig.app/huds/page/budhud/) or [TF2Huds](https://tf2huds.dev/hud/budhud).
 
+## Installation (TL;DR)
+* Download and then extract `budhud-master` into your `../tf/custom` folder
+* Make sure the path ends up being `../tf/custom/budhud-master`, not `../tf/custom/budhud-master/budhud-master`
+
 ## Installation
 
 1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
     - For linux, this path is located at: `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom/`
 - The easiest way to find your `Team Fortress 2` directory is through Steam.
     - Open up Steam
-    - Click on `Games` and go to `View Game Library`
+    - Click on `LIBRARY`
     - Right click `Team Fortress 2` and click on `Properties...`
-    - Navigate to the `LOCAL FILES` tab on the left
-    - Click `Browse...`
+    - Navigate to the `Installed Files` tab on the left
+    - Next to "Size of installation:", click `Browse...`
+
+<kbd>![steamwebhelper_lFt7lMey4F](https://github.com/rbjaxter/budhud/assets/509599/c7029e30-27bc-4ffc-89c0-b2da4eeff462)</kbd>
+
 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 Once extracted, you should have a folder called `budhud-master`.
