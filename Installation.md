@@ -49,7 +49,7 @@ The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES
 * `sound`*
 * `info.vdf`
 
-\*_Your HUD may not always have all of these folders_
+\*_HUDs may not always have all of these folders_
 
 Having these files/folders anywhere else (such as `..\tf\custom\budhud-master\budhud-master`) will result in the hud not working.
 
