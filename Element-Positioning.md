@@ -52,33 +52,38 @@ The units of measurement for TF2 hud editing are known as units, not screen pixe
 
 This means that any `ypos` value between 0 and 480 will show in the same place on every resolution. Anything over 480 is not guaranteed to be in the same place on every aspect ratio. 
 
-Another way to understand this: if you were to set the `ypos` value of something to `479`, it would only show one row of pixels of that element (can be seen under "Quick Reference" below).
+Because HUD elements move from the top left corner of the element, setting the `ypos` value of something to `479` would only show one row of pixels of that element (I know this explanation kinda sucks, but you can also see it under "Quick Reference" below).
 
-The maximum `xpos` value is a bit harder to explain, because it varies due to aspect ratio. I need to flesh out this section, but the general rule of thumb is that using c-values ("center" values, such as `c50`. see "Quick Reference" for more info) in your `xpos` values will save you a lot of headaches. c-values will position the element from the center of the screen instead of the left corner of the screen, which mitigates a lot of issues you might run into with other aspect ratios. 
+The maximum `xpos` value is a bit harder to explain, because it varies due to aspect ratio. I need to flesh out this section, but the general rule of thumb is that using c-values ("center" values, such as `c50`. see "Quick Reference" for more info) in your `xpos` values will save you a lot of headaches. c-values will position the element from the center of the screen instead of the left corner of the screen, which mitigates a lot of issues you might run into on other aspect ratios. 
 
-A c-value will stay where it is relative to the center regardless of aspect ratio, whereas a regular value will adjust based on aspect ratio. As an example, if I have a "close" button that I want to stay on the left edge of my screen, I would use a regular xpos value (e.g., `"xpos" "50"`). When my resolution increases, it will stay that distance away from the left side of my screen. If I instead wanted it to stay in the same place regardless of resolution (such as for health or ammo), I would use a c-value (such as `xpos` `c-50`).
+A c-value will stay where it is relative to the center regardless of aspect ratio, whereas a regular value will adjust based on aspect ratio. As an example, if I have a "CLOSE" button that I want to stay on the left edge of my screen, I would use a regular xpos value (e.g., `"xpos" "50"`). When my resolution increases, it will remain 50 units away from the left side of my screen, thus moving to the left as the horizontal resolution increases. If I instead wanted it to stay in the same place regardless of resolution (such as for health or ammo), I would use a c-value (such as `xpos` `c-50`). Center values work this way because they are based on where the center of the screen is, not the edges of the screen.
 
 ## Quick Reference
 
 ### Normal Value
-* xpos: Element moves from **left** to **right**
-* ypos: Element moves from **top** to **bottom**
+* xpos: Element moves from the **left** of the screen to the **right**
+* ypos: Element moves from the **top** of the screen to the **bottom**
 
 ### r (reverse/right) Value
-* xpos: Element moves from **right** to **left**
-* ypos: Element moves from **bottom** to **top**
+* xpos: Element moves from the **right** of the screen to the **left**
+* ypos: Element moves from the **bottom** of the screen to the **top**
 
 ### c (center) Value
-* xpos: Element moves from the center of the screen from **left** to **right**
-* ypos: Element moves from the center of the screen from **top** to **bottom**
+* xpos: Element moves from the **center** of the screen
+    * If you use a positive value, it moves from **center** to the **right**
+    * If you use a negative value, it moves from **center** to the **left**
+* ypos: Element moves from the **center** of the screen
+    * If you use a positive value, it moves from **center** to the **top**
+    * If you use a negative value, it moves from **center** to the **bottom**
 
 ### s (scale) Value
 * xpos/ypos: Element's position is based on a **percentage** of the **total size of the element** (e.g., its wide or tall value)
 * Example: s0.5 will move the element 50% of the distance of the parent's wide or tall value
 
 ### f (fill) Value
-* wide/tall: Element extends the length of the parent and then subtracts the specified offset
+* wide/tall: Element extends the length of the parent and then subtracts the specified offset (if any set).
 * If no offset given (e.g., `f0`), it will fill the entire distance
+* For getting started, all you really need to know about is `f0`. You do this for a lot of the main elements so your bounding boxes always takes up the whole screen, thus avoiding any cut-off issues
 
 ### p (proportional) Value
 
@@ -86,6 +91,8 @@ A c-value will stay where it is relative to the center regardless of aspect rati
 * xpos/ypos: Element's position is based on a **percentage** of the other value
 * wide/tall: Same as above
 * Example: `wide 100`, `tall o1` is equal to `wide 100`, `tall 100`. `tall o0.5` would be **50%** of `wide 100`, so `tall 50` would be its equivalent.
+
+Some of these value types can be complicated to understand, but if it's any consolation: from personal experience with budhud, I've found that 90% of my hud uses regular, r-values, or c-values. For f-values, I really only ever use f0. For scale values, I only ever really use `cs-0.5`.
 
 ## Test Element
 ```
