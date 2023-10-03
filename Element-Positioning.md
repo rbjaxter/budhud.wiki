@@ -36,7 +36,7 @@ HUD element locations are controlled on a cartesian coordinate plane system (xyz
 - `zpos` controls front/back positioning (an element with a higher `zpos` will draw above an element with a lower `zpos`)
 
 ## Bounding Box
-When adjusting these values, the element is moved relative to the top left corner of the element. The `wide` and `tall` values determine the overall size of the element, which I refer to as the bounding box.
+When adjusting these values, the element is moved relative to the top left corner of the element. The `wide` and `tall` values determine the overall size of the element, which I refer to as the bounding box (there may honestly be a more proper name but w/e lmao).
 
 ![Element Bounding Box](https://user-images.githubusercontent.com/509599/115640904-daa1d880-a2cc-11eb-85dd-381ba8a1806c.png)
 
@@ -48,13 +48,15 @@ Here's a quick visualization of a child element (`SubButton`) being cut off by i
 ![image](https://user-images.githubusercontent.com/509599/115641931-e2fb1300-a2ce-11eb-88bc-6da92b40d7d3.png)
 
 ## HUD Units
-The unit of measurement for TF2 hud editing are units, not screen pixels. The minimum screen size for TF2 is 640 `x` units and 480 `y` units. The maximum `x` unit is dependent on your aspect ratio, whereas the maximum `y` unit will always be 480 units.
+The units of measurement for TF2 hud editing are known as units, not screen pixels. The minimum screen size for TF2 is 640 `x` units and 480 `y` units. The maximum `x` unit is dependent on your aspect ratio, whereas the maximum `y` unit will always be 480 units.
 
-This means that any `ypos` value between 0 and 480 will show in the same place on every resolution. Anything over this value is therefore not guaranteed to be in the same place on every aspect ratio.
+This means that any `ypos` value between 0 and 480 will show in the same place on every resolution. Anything over 480 is not guaranteed to be in the same place on every aspect ratio. 
 
-The maximum `xpos` value is a bit harder to explain, because it varies so much. I need to flesh out this section, but the general rule of thumb is that using c-values (see "Quick Reference" for more info) whenever possible for `xpos` values will save you a lot of headaches. c-values will position the element from the center of the screen instead of the top left corner of the screen, which mitigates a lot of issues you might run into with other aspect ratios.
+Another way to understand this: if you were to set the `ypos` value of something to `479`, it would only show one row of pixels of that element (can be seen under "Quick Reference" below).
 
-Because elements move from the top left corner of the element, an element using this value will be just off-screen, and thus not visible. Setting the `ypos` value to `479` will show only one row of pixels of the element (can be seen under "Quick Reference" below).
+The maximum `xpos` value is a bit harder to explain, because it varies due to aspect ratio. I need to flesh out this section, but the general rule of thumb is that using c-values ("center" values, such as `c50`. see "Quick Reference" for more info) in your `xpos` values will save you a lot of headaches. c-values will position the element from the center of the screen instead of the left corner of the screen, which mitigates a lot of issues you might run into with other aspect ratios. 
+
+A c-value will stay where it is relative to the center regardless of aspect ratio, whereas a regular value will adjust based on aspect ratio. As an example, if I have a "close" button that I want to stay on the left edge of my screen, I would use a regular xpos value (e.g., `"xpos" "50"`). When my resolution increases, it will stay that distance away from the left side of my screen. If I instead wanted it to stay in the same place regardless of resolution (such as for health or ammo), I would use a c-value (such as `xpos` `c-50`).
 
 ## Quick Reference
 
