@@ -1,20 +1,23 @@
 # Prerequisites
 - `sv_cheats 1` enabled server
+- Alternatively, you can use this in any server: `alias vt "incrementvar vgui_drawtree 0 1 1"`
 
 # Information
-`vgui_drawtree` is a very useful tool for hud developers to use to track down elements for modification.
+`vgui_drawtree` is a very useful tool for hud developers to use to track down elements so you can modify them.
 
 _To see the full size of an image in this guide, right click on the image > Open image in new tab_
 
 # File Lists
-Some files (such as itemeffectmeters) can still be tricky to track down. Check these useful links to find those:
+To preface, you'll likely be able to find a majority of what you'd need by searching through these two links:
 - [Revan - TF2 Resource File List (w/ Images)](https://github.com/cooolbros/tf2-res-file-list)
 - [JarateKing - Master file list](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/2-LISTS/Filelist.md)
+
+Knowing how to use drawtree is still very helpful, however.
 
 # Guide
 
 ## Step 1
-Open the drawtree by typing `vgui_drawtree 1` in console (requires `sv_cheats 1` to be set)
+Open drawtree by typing `vgui_drawtree 1` in console (requires `sv_cheats 1` to be set, unless using the alias above)
 
 <kbd>![01a - Console](https://user-images.githubusercontent.com/509599/112548623-be685580-8d79-11eb-882e-acba7caf4fd3.png)</kbd>
 <kbd>![01b - vgui_drawtree](https://user-images.githubusercontent.com/509599/112548698-db048d80-8d79-11eb-91f4-cd4e457a2335.png)</kbd>
