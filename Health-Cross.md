@@ -5,10 +5,7 @@ TargetIDs can be changed to show a health cross next to the health number.
 ## Steps
 
 1. Navigate to `..\budhud\#customization`
-2. Move these three files into the `_enabled` folder:
-    - `bh_targetid_healthcross1-of-3.res`
-    - `bh_targetid_healthcross2-of-3.res`
-    - `bh_targetid_healthcross3-of-3.res`
+2. Move the entire `bh_targetid_healthcross` folder into `_enabled`
 
 _If you're on an older version of budhud, they will be labeled as `bh_targetid_healthcross1.res`, `bh_targetid_healthcross2.res`, and `bh_targetid_healthcross3.res`._
 
