@@ -4,11 +4,11 @@ TargetIDs can be changed to show a health cross next to the health number.
 
 ## Steps
 
-1. Navigate to [`..\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization)
+1. Navigate to `..\budhud\#customization`
 2. Move these three files into the `_enabled` folder:
-    - [`bh_targetid_healthcross1-of-3.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_targetid_healthcross1.res)
-    - [`bh_targetid_healthcross2-of-3.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_targetid_healthcross2.res)
-    - [`bh_targetid_healthcross3-of-3.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_targetid_healthcross3.res)
+    - `bh_targetid_healthcross1-of-3.res`
+    - `bh_targetid_healthcross2-of-3.res`
+    - `bh_targetid_healthcross3-of-3.res`
 
 ## Appearance (screenshots courtesy of sheybey)
 
