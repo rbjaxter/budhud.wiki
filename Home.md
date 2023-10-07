@@ -13,7 +13,7 @@ budhud includes a shell script (budhud Updater.ps1) in the base directory that w
 - Download/update the default HUD files
 - Download/install a fresh version of the HUD from GitHub
 - Set your HUD language
-- Compile the HUD's #base lines (which improves performances in certain scenarios)
+- Compile the HUD's #base lines (which can improve performance in certain scenarios)
 
 ![WindowsTerminal_vEDDoxRSa5](https://github.com/rbjaxter/budhud/assets/509599/36636534-0e38-494e-8314-aefba76faea6)
 
