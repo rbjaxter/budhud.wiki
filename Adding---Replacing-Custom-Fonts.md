@@ -8,16 +8,16 @@ _To see the full size of an image in this guide, right click on the image > Open
 
 ## Known Variations
 budhud:
-- (Step 1) Font file location: `\budhud\resource\fonts\font-latosemibold-original.ttf`
-- (Step 3) `CustomFontFiles` clientcheme location: `budhud\resource\clientscheme\clientscheme_fontentries.res`
-- (Step 4) `Fonts` clientscheme location: `\budhud\resource\fonts\clientscheme_lato.res`
+- (Step 1) Font file location: `../budhud/resource/fonts/font-latosemibold-original.ttf`
+- (Step 3) `CustomFontFiles` clientcheme location: `../budhud/_budhud/resource/clientscheme_fontentries.res`
+- (Step 4) `Fonts` clientscheme location: `../budhud/_budhud/resource/clientscheme_lato.res`
 
 # Guide
 
 ## Step 1
 Download, extract, and then move your font into your HUD's `resource` folder.
 
-Example File Location: `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\custom\my_example_hud\resource`
+Example File Location: `C:/Program Files (x86)/Steam/steamapps/common/Team Fortress 2/tf/custom/my_example_hud/resource`
 
 <kbd>![01 - Download and Move Font](https://user-images.githubusercontent.com/509599/110182293-60230500-7dc1-11eb-9b81-4944f1742ce5.png)</kbd>
 
@@ -37,14 +37,14 @@ This can be found by opening the font in Windows Font Viewer...
 ## Step 3
 Load the font by adding it to the `CustomFontFiles` section of the clientscheme, at the bottom of the file.
 
-Example File Location: `..\tf\custom\my_example_hud\resource\clientscheme.res`
+Example File Location: `../tf/custom/my_example_hud/resource/clientscheme.res`
 
 <kbd>![03 - Load font in Clientscheme](https://user-images.githubusercontent.com/509599/110183746-68307400-7dc4-11eb-9800-aab7336dd9ec.png)</kbd>
 
 ## Step 4
 Create a definition for your font by adding it to the `Fonts` section of the clientscheme.
 
-Example File Location: `..\tf\custom\my_example_hud\resource\clientscheme.res`
+Example File Location: `../tf/custom/my_example_hud/resource/clientscheme.res`
 
 <kbd>![04 - Add font entry to clientscheme](https://user-images.githubusercontent.com/509599/110185227-a75fc480-7dc6-11eb-9d2d-5b979a58cd26.png)</kbd>
 
@@ -61,6 +61,6 @@ Find the element whose font you'd like to change.
 ## Step 6
 Open the file relating to the element you found in step 5, search for the section name, and add your new font definition.
 
-Example File Location: `..\tf\custom\my_example_hud\resource\ui\hudplayerhealth.res`
+Example File Location: `../tf/custom/my_example_hud/resource/ui/hudplayerhealth.res`
 
 <kbd>![06 - Add your font definition](https://user-images.githubusercontent.com/509599/110186179-4980ac00-7dc9-11eb-9b2d-679eb050ca2f.png)</kbd>
