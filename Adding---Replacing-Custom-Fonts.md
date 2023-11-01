@@ -24,7 +24,7 @@ Example File Location: `C:/Program Files (x86)/Steam/steamapps/common/Team Fortr
 ## Step 2
 Check the font's properties to determine its true name.
 
-- The internal name of the font may not match the name of the font file itself
+- This needs to be checked because a font's internal name may not always match the name of the font file itself
 
 This can be found by opening the font in Windows Font Viewer...
 
