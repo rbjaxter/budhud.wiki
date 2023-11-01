@@ -52,8 +52,9 @@ Example File Location: `../tf/custom/my_example_hud/resource/clientscheme.res`
 Find the element whose font you'd like to change.
 
 - The following hierarchy tree can be used to find element names by using the following console command: `sv_cheats 1; vgui_drawtree 1`
-- Drawtree is hecka good and will save your ass, if you're serious about HUD editing you'll want to learn to use it as is shown below
-- Drawtree will not always point you to the _exact_ file name, so be prepared to use common sense at times (in this example, `HudPlayerHealth` is nested within `HudPlayerStatus`, but `HudPlayerHealth` is actually its own hud file)
+- Drawtree is incredibly useful and and will save your ass, if you're serious about HUD editing you'll want to learn how to use it
+- Drawtree will not always point you to the _exact_ file name, so be prepared to use common sense at times (in this example, `HudPlayerHealth` is shownas nested within `HudPlayerStatus`, but the actual `HudPlayerHealth` file is in its own hud file)
+- Drawtree and the "Find in Files" command (Notepad++, VSCode, etc etc) is your best friend for tracking down elements
 
 <kbd>![05 - Find the name of the element you want to change](https://user-images.githubusercontent.com/509599/110185599-a1b6ae80-7dc7-11eb-8fea-2ab4e053f353.png)
 "Right click > Open image in new tab" to see the full size image</kbd>
