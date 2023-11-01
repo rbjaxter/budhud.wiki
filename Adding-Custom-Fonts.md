@@ -26,7 +26,7 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 3. Navigate to `../budhud/resource/clientscheme.res` and open the file. 
 
-4. Comment out `#base    "../_budhud/resource/clientscheme_lato.res"`. Then, add a new line below it containing `#base "bh_product_sans.res"`. This can be named whatever you want; it'll just need to match the name you will use for the file in Step 6.
+4. Comment out `#base    "../budhud/_budhud/resource/clientscheme_lato.res"`. Then, add a new line below it containing `#base "bh_product_sans.res"`. This can be named whatever you want; it'll just need to match the name you will use for the file in Step 6.
 
 5. Navigate to `../budhud/_budhud/resource/clientscheme_fontentries.res` and open the file.
 
