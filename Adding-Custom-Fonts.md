@@ -10,9 +10,10 @@ In addition to this, finding fonts that have both good numbers as well as letter
 ## Important Directories
 The following are the three main directories and/or files you'll need to be concerned with:
 1. `../budhud/resource/fonts` - Contains the actual font file
-2. `../_budhud/resource/clientscheme_fontentries.res` - Defines and loads the custom font file
-3. `../_budhud/resource/clientscheme_lato.res` - Defines the font definitions
-4. `../_budhud/resource/clientscheme.res` - Points to the custom font definition file
+2. `../budhud/resource/clientscheme.res` - Points to the custom font definition file
+3. `../budhud/_budhud/resource/clientscheme_fontentries.res` - Defines and loads the custom font file
+4. `../budhud/_budhud/resource/clientscheme_lato.res` - Defines the font definitions
+
 
 ## Steps
 For this example, I'll be adding a font called [Product Sans](https://befonts.com/product-sans-font.html).
@@ -25,9 +26,9 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 3. Navigate to `../budhud/resource/clientscheme.res` and open the file. 
 
-4. Comment out `#base "../_budhud/resource/clientscheme_lato.res"`. Then, add a new line below it containing `#base "bh_product_sans.res"`. This can be named whatever you want; it'll just need to match the name you will use for the file in Step 6.
+4. Comment out `#base    "../_budhud/resource/clientscheme_lato.res"`. Then, add a new line below it containing `#base "bh_product_sans.res"`. This can be named whatever you want; it'll just need to match the name you will use for the file in Step 6.
 
-5. Navigate to `../_budhud/resource/clientscheme_fontentries.res` and open the file.
+5. Navigate to `../budhud/_budhud/resource/clientscheme_fontentries.res` and open the file.
 
 6. Scroll to the bottom of the file and add a new entry as shown in the image below. For the "name" field, use the name you found in the `Details` tab of the font in step 2. For the number, just increment the last value used by one.
 
@@ -35,7 +36,7 @@ For this example, I'll be adding a font called [Product Sans](https://befonts.co
 
 6. Navigate to `../_budhud/resource` and duplicate the file `clientscheme_lato.res`. Rename your new file to whatever name you used in Step 4. In this case, we'll be renaming ours to `bh_product_sans.res`.
 
-7. Open your new file. Assuming you have Notepad++ installed, hit `CTRL` + `F` on Windows to open up the `Find` window. Next, switch to the `Replace` tab. Under `Find what:`, set it to `"Lato Semibold"`. Under `Replace with:`, set it to the name you found in the `Details` tab of the font in step 2 and hit `Replace All`.
+7. Open your new file. Assuming you have Notepad++ or VSCode installed, hit `CTRL` + `F` on Windows to open up the `Find` window. Next, switch to the `Replace` tab. Under `Find what:`, set it to `"Lato Semibold"`. Under `Replace with:`, set it to the name you found in the `Details` tab of the font in step 2 and hit `Replace All`.
 
 ![Figure 4](https://i.imgur.com/0RnKFNn.png)
 
