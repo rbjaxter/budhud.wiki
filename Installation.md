@@ -2,11 +2,10 @@ Installation of the hud remains the same regardless of what you intend on using 
 
 Click [here](https://github.com/CriticalFlaw/TF2HUD.Editor/releases) to see the latest release, and feel free to join CriticalFlaw's Discord [here](https://discord.gg/hTdtK9vBhE) if you'd like to make suggestions!
 
-| 📹 Video Explanation|
-|-|
-A video explaining how to install the HUD (_Updated November 11th, 2023_):
-<kbd>[![Video Explanation](https://github.com/rbjaxter/budhud/assets/509599/b0718a48-b3e7-4bc9-b9b9-312dd3ff95d8)](https://www.youtube.com/watch?v=8izmublNsfE)</kbd>
-_And [here](https://www.youtube.com/watch?v=6I1j5C3bDc8) is the old video explanation (January 1st, 2021)_
+> [!NOTE]
+> Here's a video explaining how to install the HUD (_Updated November 11th, 2023_):
+> <kbd>[![Video Explanation](https://github.com/rbjaxter/budhud/assets/509599/b0718a48-b3e7-4bc9-b9b9-312dd3ff95d8)](https://www.youtube.com/watch?v=8izmublNsfE)</kbd>
+> _And [here](https://www.youtube.com/watch?v=6I1j5C3bDc8) is the old video explanation (January 1st, 2021)_
 
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/releases) to find the latest release.
@@ -42,15 +41,14 @@ Once extracted, you should have a folder called `budhud-master`.
 Your file directory should now look similar to this picture:
 <kbd>![File Directory](https://github.com/rbjaxter/budhud/assets/509599/2dc0c0ff-9395-42c8-8df8-5b9bf1201af8)</kbd>
 
-| ❗ IMPORTANT|
-|-|
-The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`, where `<HUD_FILES>` are the typical folders/files you would see in a hud: 
-* `cfg`*
-* `materials`*
-* `resource`
-* `scripts`
-* `sound`*
-* `info.vdf`
+> [!IMPORTANT]
+> The installation path for **any** TF2 HUD is `..\tf\custom\<HUD_NAME>\<HUD_FILES>`, where `<HUD_FILES>` are the typical folders/files you would see in a hud: 
+> * `cfg`*
+> * `materials`*
+> * `resource`
+> * `scripts`
+> * `sound`*
+> * `info.vdf`
 
 \*_HUDs may not always have all of these folders_
 
