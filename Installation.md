@@ -18,8 +18,7 @@ GitHub will always be the best place to find the HUD, but you can also download 
     * See the picture below on how to find your custom folder quickly
 
 > [!IMPORTANT]
-> Make sure the path to the HUD ends up being `../tf/custom/budhud-master`, 
-> not `../tf/custom/budhud-master/budhud-master`
+> The path to the HUD should be `../tf/custom/budhud-master`, not `../tf/custom/budhud-master/budhud-master`
 
 ## Installation
 
