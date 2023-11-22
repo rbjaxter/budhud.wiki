@@ -1,5 +1,5 @@
 ## budhud Updater Script
-budhud includes a shell script (`budhud Updater.ps1`) in the base directory that will allow you to do a few different things (including troubleshoot your install):
+budhud includes a shell script (`budhud Updater.ps1`) in the base directory that will allow you to do a few different things:
 
 - Verify that your HUD installation is correct
 - Download/update the default HUD files
