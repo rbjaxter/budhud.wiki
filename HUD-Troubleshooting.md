@@ -7,6 +7,8 @@ budhud includes a shell script (`budhud Updater.ps1`) in the base directory that
 - Set your HUD language
 - Compile the HUD's #base lines (which can improve performance in certain scenarios)
 
+This can be used to check for the most common issues someone has when trying to install a HUD.
+
 ![WindowsTerminal_vEDDoxRSa5](https://github.com/rbjaxter/budhud/assets/509599/36636534-0e38-494e-8314-aefba76faea6)
 
 To open this file, you need to Right click the file and select Run with PowerShell. 
