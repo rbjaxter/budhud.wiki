@@ -9,6 +9,10 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 
 The core HUD must be installed the same either way (see: [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation)).
 
+> [!NOTE]
+> Here's a video explaining how to install the HUD (_Updated November 11th, 2023_):
+> <kbd>[![Video Explanation](https://github.com/rbjaxter/budhud/assets/509599/abb2769c-2cff-4183-9991-ee5ef4dc2903)](https://www.youtube.com/watch?v=c9I0wFFaCZw)</kbd>
+
 ## Additional Note
 Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
 
