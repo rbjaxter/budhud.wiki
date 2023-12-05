@@ -1,6 +1,7 @@
 # Prerequisites
 - `sv_cheats 1` enabled server
-- Alternatively, you can use this in any server: `alias vt "incrementvar vgui_drawtree 0 1 1"`
+- Alternatively, you can use this alias in any server: `alias vt "incrementvar vgui_drawtree 0 1 1"`
+    - Then, just type `vt` in console and it'll open the drawtree
 
 # Information
 `vgui_drawtree` is a very useful tool for hud developers to use to track down elements so you can modify them.
