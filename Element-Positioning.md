@@ -5,7 +5,8 @@
 * Minimum screen size is 640x480
 * Maximum xpos is dependent on user resolution
 * Maximum ypos value is 480
-* In general, elements are moved from the top left corner of their box (depending on pin type, pinned elements may move differently than this)
+* In general, elements are moved from the top left corner of their overall bounding box 
+    * Depending on if the element is pinned, it may move differently than this
 
 ## Values
 HUD element locations are controlled on a cartesian coordinate plane system (xyz).
