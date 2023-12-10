@@ -43,8 +43,7 @@
 ### Main Menu
 * :star: [**Menu Background**](Custom-Menu-Background)
 * :zap: [**Hide Friends**](Hide-Friends)
-* :zap: [**Hide Menu GIF**](Hide-Menu-GIF)
-* :zap: [**Hide Menu Background**](Hide-Menu-Background)
+* :zap: [**Hide Menu GIF / Get Default Menu Background**](Get-Default-Menu-Background)
 * :zap: [**Hide MOTD**](Hide-MOTD)
 * :zap: [**Hide Menu Stats**](Hide-Menu-Stats)
 * [**Server Favorites**](Server-Favorites)
