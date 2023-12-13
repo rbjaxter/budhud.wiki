@@ -31,6 +31,8 @@ This can be found by opening the font in Windows Font Viewer...
 <kbd>![02a - Windows Font Viewer](https://user-images.githubusercontent.com/509599/110182445-9e202900-7dc1-11eb-8eda-16c215f74a18.png)</kbd>
 
 ...or by right clicking on the font, going to `Properties`, and then the `Details` tab.
+> [!WARNING]
+> This method shows the correct value a _large majority_ of the time, but in rare instances it can be incorrect.
 
 <kbd>![02B - Properties - Details](https://user-images.githubusercontent.com/509599/110183131-10ddd400-7dc3-11eb-9c9e-a7c8f0905119.png)</kbd>
 
