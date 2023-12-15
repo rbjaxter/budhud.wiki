@@ -1,6 +1,5 @@
 ## Prerequisites:
 - VTFReloaded - ~[Website](http://nemesis.thewavelength.net/index.php)~ [VTFReloaded](https://gamebanana.com/tools/10059)
-    - **NOTE: VTFReloaded supports a higher version of VTF than TF2 supports, so you may need to save VTFs as an older version (7.4)**
 - An image that matches your native TF2 resolution (otherwise, it will stretch to fill your screen)
     - **NOTE: If the final size of your VTF is larger than 32 MB, it will not work! (thanks for the information sheybey)**
 
@@ -13,6 +12,9 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 2. Navigate to `File > Import` and find the image you'd like to use
 
 3. On the next screen, leave the options at their defaults and hit okay
+
+> [!IMPORTANT]
+> VTFReloaded saves images at a higher VTF version than TF2 supports. When you first import your image, check to see if you can change the version to 7.4 or lower.
 
 <kbd>![Fig 1](http://i.imgur.com/Ps5Reuq.png)</kbd>
 
