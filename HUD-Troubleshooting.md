@@ -21,6 +21,9 @@ If this does not work, you may need to change your execution policy. Searching f
 
 The source code for the PS script is here, in case you'd like to look over it: https://github.com/rbjaxter/budhud/blob/master/budhud%20Updater.ps1
 
+## The Engineer PDA shows the incorrect ammo cost for buildings
+This is almost certainly due to one of your mods overwriting the metal cost file (e.g., smokeless explosions mod). You'd have to remove this mod to fix it.
+
 ## I see a bunch of rectangles with question marks in them
 This is due to an old font that was used to find hidden characters in bot names being installed on your PC, and acting as the primary font.
 
