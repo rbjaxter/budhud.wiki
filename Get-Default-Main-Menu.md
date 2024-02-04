@@ -45,11 +45,4 @@ Delete, rename, or move the following files in `..budhud/_budhud/resource/ui/eco
 * `notificationspresentpanel.res`
 * `notificationtoastcontrol.res`
 
-If you'd also like the default TF2 menu backgrounds, do the following:
-
-Delete, rename, or move the following file in `..budhud/materials/console`:
-* `background_upward.vtf`
-* `background_upward_widescreen.vtf`
-
-Delete, rename, or move the following file in `..budhud/scripts`:
-* `chapterbackgrounds.txt`
+If you'd also like the default TF2 menu backgrounds, do the following customization as well: https://github.com/rbjaxter/budhud/wiki/Get-Default-Menu-Background
