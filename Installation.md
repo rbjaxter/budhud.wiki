@@ -1,18 +1,21 @@
 Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc).
 
-> [!NOTE]
-> Here's a video explaining how to install the HUD (_Updated November 11th, 2023_):
-> <kbd>[![Video Explanation](https://github.com/rbjaxter/budhud/assets/509599/b0718a48-b3e7-4bc9-b9b9-312dd3ff95d8)](https://www.youtube.com/watch?v=NJeYJgupXTw)</kbd>
-> _And [here](https://www.youtube.com/watch?v=6I1j5C3bDc8) is the old video explanation (January 1st, 2021)_
+## Video Guide
+Here's a video explaining how to install the HUD (_Updated November 11th, 2023_):
+<kbd>[![Video Explanation](https://github.com/rbjaxter/budhud/assets/509599/b0718a48-b3e7-4bc9-b9b9-312dd3ff95d8)](https://www.youtube.com/watch?v=NJeYJgupXTw)</kbd>
+_And [here](https://www.youtube.com/watch?v=6I1j5C3bDc8) is the old video explanation (January 1st, 2021)_
 
 ## Download
 Click [this link](https://github.com/rbjaxter/budhud/releases) to find the latest release.
 
-GitHub will always be the best place to find the HUD, but you can also download it from [comfig huds](https://comfig.app/huds/page/budhud/) or [TF2Huds](https://tf2huds.dev/hud/budhud).
+Other places you can download it:
+- [comfig huds](https://comfig.app/huds/page/budhud/)
+- [TF2Huds](https://tf2huds.dev/hud/budhud)
 
 ## Installation (TL;DR)
 * Download the hud and then extract `budhud-master` into your `../tf/custom` folder
     * Create the `custom` folder if it does not exist
+    * Make sure the `budhud-master` folder isn't nested within _another_ `budhud-master` folder
     * See the picture below on how to find your custom folder quickly
 
 > [!IMPORTANT]
@@ -35,6 +38,8 @@ The easiest way to find your `Team Fortress 2` directory is through Steam.
 
 2. Extract the hud with your preferred extraction program (I personally use [7zip](http://www.7-zip.org/download.html)).
 Once extracted, you should have a folder called `budhud-master`.
+> [!TIP]
+> If you're on Windows and don't have an extraction program already, you can also right click on the compressed zip folder -> select "Extract all..."
 
 3. Move `budhud-master` into your `custom` folder.
 
@@ -52,7 +57,7 @@ Your file directory should now look similar to this picture:
 
 \*_HUDs may not always have all of these folders_
 
-Having these files/folders anywhere else (such as `..\tf\custom\budhud-master\budhud-master`) will result in the hud not working.
+Having these files/folders anywhere else (such as within a nested folder like `..\tf\custom\budhud-master\budhud-master`) will result in the hud not working.
 
 For budhud:
 * **Incorrect**: `..\tf\custom\budhud-master\budhud-master`
