@@ -1,6 +1,4 @@
-Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc). As an FYI, CriticalFlaw and Revan are currently developing **TF2HUD.Editor**, which will allow you to install and customize budhud (and other huds) quickly and easily. 
-
-Click [here](https://github.com/CriticalFlaw/TF2HUD.Editor/releases) to see the latest release, and feel free to join CriticalFlaw's Discord [here](https://discord.gg/hTdtK9vBhE) if you'd like to make suggestions!
+Installation of the hud remains the same regardless of what you intend on using (stream/players hud, etc).
 
 > [!NOTE]
 > Here's a video explaining how to install the HUD (_Updated November 11th, 2023_):
@@ -22,7 +20,7 @@ GitHub will always be the best place to find the HUD, but you can also download 
 
 ## Installation
 
-1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2\tf\`. If you do not have a `custom` folder in this directory, create one.
+1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:/Program Files (x86)/Steam/steamapps/common/Team Fortress 2/tf/`. If you do not have a `custom` folder in this directory, create one.
     - For linux, this path is located at: `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom/`
 
 The easiest way to find your `Team Fortress 2` directory is through Steam.
@@ -50,7 +48,7 @@ Your file directory should now look similar to this picture:
 > * `resource`
 > * `scripts`
 > * `sound`*
-> * `info.vdf`
+> * `info.vdf` _REQUIRED_
 
 \*_HUDs may not always have all of these folders_
 
