@@ -166,8 +166,9 @@ _Standard button colors used in budhud_
     "depressedBgColor_override"                                 "bh_Theme_BG30"
     "border_default"                                            "bh_b_NESW"
     "border_armed"                                              "bh_b_NESW"
+```
 
-    # Button Colors
+```
     "image_drawcolor"                                           "255 255 255 255"
     "image_armedcolor"                                          "240 134 49 255"
 ```
