@@ -30,27 +30,31 @@ BIG NUMBER MAKE DOPAMINE GO UP
 - Killfeed font: /scripts/hudlayout.res -> "font" under "HudDeathNotice"
 - Equipped item font: resource/clientscheme -> ItemFontNameSmallest, ItemFontNameSmall, ItemFontNameLarge, ItemFontNameLarger
 - Change Item Preset names (A, B, C, D) by adding the following to chat_english.txt:
+```
     "TF_ItemPresetName0"    "<name>"
     "TF_ItemPresetName1"    "<name>"
     "TF_ItemPresetName2"    "<name>"
     "TF_ItemPresetName3"    "<name>"
+```
 (will probably muck up the quickswitch menu)
 
 ## VTF/VMT Information
 For VMTs, the following are (in my experience) the only parameters you need to have:
-"$baseTexture"
-    - Required to locate the VTF
-"$translucent"
-    - Must be set to 1 for VTFs with any transparency
-    - Can safely be left set to 1 for all VMTs with no issue
-"$vertexcolor"
-    - Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor
-    - Can safely be left set to 1 for all VMTs with no issue
-"$vertexalpha"
-    - Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor AND the
-      RGBA value used is not fully opaque (alpha value is a value between 0 and 254)
-    - Example in budhud: cog.vtf is used in the main menu to change your rank from casual to competitive.
-      Since the RGBA used for image_drawcolor has transparency (255 255 255 001), $vertexalpha must be set to 1
+
+### `"$baseTexture"`
+- Required to locate the VTF
+
+### `"$translucent"`
+- Must be set to 1 for VTFs with any transparency
+- Can safely be left set to 1 for all VMTs with no issue
+
+### `"$vertexcolor"`
+- Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor
+- Can safely be left set to 1 for all VMTs with no issue
+
+### `"$vertexalpha"`
+- Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor AND the RGBA value used is not fully opaque (alpha value is a value between 0 and 254)
+- Example in budhud: cog.vtf is used in the main menu to change your rank from casual to competitive. Since the RGBA used for image_drawcolor has transparency (255 255 255 001), $vertexalpha must be set to 1
 
 ## Payload Icon Notes
 Used in PLR:
@@ -203,6 +207,7 @@ No text, just image
 - Good for things like shadows, etc.
 - Bear in mind x/y values move the pinned element oppositely as they usually do
 - xpos 100 will move it 100 units to the LEFT instead of RIGHT, etc
+- I think there might actually be a way to change this reversing pin behavior by changing the pin corner or something
 
 ```
 "bh_PinTemplate"
@@ -228,7 +233,7 @@ No text, just image
     "ypos"                                                      "-1"
 ```
 
-# Combobox (w/ dropdown arrow) Color Control
+## Combobox (w/ dropdown arrow) Color Control
 - "Button" is what controls the drop-down arrow's appearance in the dropdown box
 
 ```    
@@ -259,12 +264,12 @@ No text, just image
     "bgcolor_override"                                          "bh_white"
 ```
 
-VTF File Compression
+## VTF File Compression
 _Information courtesy of peaches_
 - DXT1 - Use for images with no transparency
 - DXT5 - Use for images with transparency
 
-# Animations
+## Animations
 _From TF Team's hudanimations_tf.txt_
 
 ```
