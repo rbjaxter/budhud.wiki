@@ -96,7 +96,7 @@ _No text, just image_
 ```
 
 ## Element Template
-_Generic image panel with fillcolr_
+_Generic image panel with fillcolor_
 ```
 "bh_Template_Block"
 {
