@@ -5,8 +5,8 @@ Downloads: 393,280 | Views: 1,165,827
 
 BIG NUMBER MAKE DOPAMINE GO UP
 
-## Things I could and why I haven't done them
-- [x] speedo
+## Things I could do and why I haven't done them
+- [x] speedo - i was lazy, this is implemented now
 - [ ] uber timer - don't want to, takes up voicemenu + kinda perf heavy
 - [ ] VTF crosshairs - varies too much on someone's preferences
 
