@@ -81,7 +81,7 @@ Used in PL:
 - bh_TooltipBG            - Replaces ReplayGrayDialogBorder
 
 ## "Close" Buttons
-No text, just image
+_No text, just image_
 ```
     "CloseButton"
     {
@@ -96,8 +96,8 @@ No text, just image
 ```
 
 ## Element Template
-```
 _Generic image panel with fillcolr_
+```
 "bh_Template_Block"
 {
     "ControlName"                                               "ImagePanel"
@@ -119,8 +119,8 @@ _Generic image panel with fillcolr_
 ```
 
 ## Button Template
-```
 _Generic CExButton with command execution_
+```
 "bh_Template_Button"
 {
     "ControlName"                                               "CExButton"
