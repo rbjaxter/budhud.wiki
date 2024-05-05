@@ -97,6 +97,7 @@ No text, just image
 
 ## Element Template
 ```
+_Generic image panel with fillcolr_
 "bh_Template_Block"
 {
     "ControlName"                                               "ImagePanel"
@@ -119,6 +120,7 @@ No text, just image
 
 ## Button Template
 ```
+_Generic CExButton with command execution_
 "bh_Template_Button"
 {
     "ControlName"                                               "CExButton"
@@ -154,7 +156,7 @@ No text, just image
 ```
 
 ## Button Colors
-
+_Standard button colors used in budhud_
 ```
     "defaultFgColor_override"                                   "bh_Theme_TextSecondary"
     "armedFgColor_override"                                     "bh_Theme_TextAccent"
@@ -171,6 +173,7 @@ No text, just image
 ```
 
 ## "Combobox" Colors
+_Standard combobox (filter search) colors used in budhud_
 ```
 "fgcolor_override"                                          "bh_white"
 "bgcolor_override"                                          "bh_blank"
