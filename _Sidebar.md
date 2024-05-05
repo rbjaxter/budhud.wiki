@@ -12,6 +12,7 @@
 * [**Credits**](HUD-Credits)
 * [**Known Issues**](Known-Issues)
 * [**Lore Zone**](Lore-Zone)
+* [**budhud Dev Reference**](budhud-Dev-Reference)
 
 ## HUD Links
 * :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
