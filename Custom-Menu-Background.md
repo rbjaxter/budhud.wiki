@@ -22,9 +22,9 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 <kbd>![Fig 2](http://i.imgur.com/Si4Nxbp.png)</kbd>
 
-5. Navigate to `File > Save as` and name it `background_upward`. It will then be saved with the .vtf (Valve Texture File) extension.
+5. Navigate to `File > Save as` and name it `background01`. It will then be saved with the .vtf (Valve Texture File) extension.
 
-6. Next, duplicate this file and rename the copy to `background_upward_widescreen`. You should now have two VTF files called `background_upward` and `background_upward_widescreen`. 
+6. Next, duplicate this file and rename the copy to `background01_widescreen`. You should now have two VTF files called `background01` and `background01_widescreen`. 
 
 7. Navigate to `..\budhud\materials\console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
 
