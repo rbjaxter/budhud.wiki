@@ -26,9 +26,9 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 6. Next, duplicate this file and rename the copy to `background01_widescreen`. You should now have two VTF files called `background01` and `background01_widescreen`. 
 
-7. Navigate to `..\budhud\materials\console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
+7. Navigate to `../budhud/materials/console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
 
-8. Finally, navigate to `..\budhud\#customization\` and move `bh_menu_hidegif.res` into the `_enabled` folder.
+8. Finally, navigate to `../budhud\#customization/` and move `bh_menu_hidegif.res` into the `_enabled` folder.
 
 ***
 
@@ -48,7 +48,7 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 5. Navigate to File > Save as and name it `menugif`. It will then be saved with the .vtf (Valve Texture File) extension
 
-6. Navigate to `..\budhud\materials\vgui\replay\thumbnails\menu_icons` and move the file you created into this directory. If you followed these steps correctly, it will ask to overwrite the file already present in this directory
+6. Navigate to `../budhud/materials/vgui/replay/thumbnails/menu_icons` and move the file you created into this directory. If you followed these steps correctly, it will ask to overwrite the file already present in this directory
 
 7. After doing this, launch your game and see if the speed of the gif is acceptable. If the gif is too fast or too slow, you can adjust the framerate by opening `menugif.vmt` in the same directory as step 6 and changing the value after `animatedtextureframerate`. This will require a game restart after every change.
 
