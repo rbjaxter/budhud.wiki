@@ -28,7 +28,7 @@ Note: This tutorial is specifically for budhud, so just keep in mind that file n
 
 7. Navigate to `../budhud/materials/console` and move the two files you created into this directory. If you did this right, it'll ask to overwrite the two files already present in this directory.
 
-8. Finally, navigate to `../budhud\#customization/` and move `bh_menu_hidegif.res` into the `_enabled` folder.
+8. Finally, navigate to `../budhud/#customization/` and move `bh_menu_hidegif.res` into the `_enabled` folder.
 
 ***
 
