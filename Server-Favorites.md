@@ -1,9 +1,10 @@
 ## Description
-The two hearts that appear on the main menu are used to quickly connect to a server.
+Two hearts can be added to the main menu to the left and right of the - budhud - text that link to a specific server.
 
 ## Steps
 
-1. Navigate to `..\budhud\_budhud\resource\gamemenu.res`
+1. Navigate to `..budhud/#customization/_enabled/` and delete or rename `bh_menu_hidefavorites.res`
+2. Next, navigate to `../budhud/_budhud/resource/gamemenu.res`
 2. Look for `bh_Favorite1` and `bh_Favorite2`
 2. Change the IP under `command` and the description under `tooltip`
 
