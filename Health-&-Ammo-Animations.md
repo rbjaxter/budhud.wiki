@@ -1,4 +1,4 @@
-> [!Tip]
+> [!Note]
 > _Updated for July 2024 version of budhud_
 
 ## Description
