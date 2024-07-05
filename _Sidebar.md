@@ -34,6 +34,7 @@
 * [**Damage Numbers**](Damage-Numbers)
 
 ### Health and Ammo
+* :zap: [**Health & Ammo Animations**](Health-&-Ammo-Animations)
 * :zap: [**Larger Health & Ammo**](Larger-Health-&-Ammo)
 * :zap: [**Player Health Cross**](Player-Health-Cross)
 
@@ -64,7 +65,6 @@
 
 ### Advanced
 * [**Custom Fonts**](Adding-Custom-Fonts)
-* [**Health & Ammo Animations**](Health-&-Ammo-Animations)
 * [**Item Meters & Item Counters**](Item-Meters-&-Item-Counters)
 
 ## Misc HUD Information
