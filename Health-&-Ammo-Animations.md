@@ -1,54 +1,17 @@
+> [!Tip]
+> _Updated for July 2024 version of budhud_
+
 ## Description
+By default, when your health or ammo is low the shadow is animated. There are also two different health/ammo animations you can enable instead.
 
+## Enable Animating Foreground Text
+1. Navigate to `..budhud/#customization`
+2. Move the `bh_animate_foreground.txt` file into `_enabled`
 
-## Enabling
+## Enabling Boxes Behind Health/Ammo
+<kbd>![Boxes Customization](https://github.com/rbjaxter/budhud/assets/509599/e9be98c6-2a4c-4f97-91f8-126f4bab715d)</kbd>
+1. Navigate to `..budhud/#customization`
+2. Move the `bh_player_boxes.res` folder into `_enabled`
 
-1. Navigate to [`..\budhud\scripts\hudanimations_manifest.txt`](https://github.com/rbjaxter/budhud/blob/master/scripts/hudanimations_manifest.txt)
-2. Decide which health and ammo type you'd like to use
-
-* `bh_ammo_shadow`, `bh_health_shadow`: The shadow of the ammo and health will be animated when low/buffed _(default)_
-* `bh_ammo_box`, `bh_health_box`: A box will appear behind the ammo and health and will be animated when low/buffed
-* `bh_ammo_foreground`, `bh_health_foreground`: The ammo and health themselves will be animated when low/buffed
-
-3. Uncomment the customization for both the health and ammo you intend to use and comment out the other two choices
-
-## Example
-If I wanted my health and ammo to be animated instead of the shadow, I would change it from ...
-```
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	// Ammo Customizations
-	// Only uncomment one line!
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	"file"		"scripts/bh_hudanimations/bh_ammo_shadow.txt"
-//	"file"		"scripts/bh_hudanimations/bh_ammo_box.txt"
-//	"file"		"scripts/bh_hudanimations/bh_ammo_foreground.txt"
-	
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	// Health Customizations
-	// Only uncomment one line!
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	"file"		"scripts/bh_hudanimations/bh_health_shadow.txt"
-//	"file"		"scripts/bh_hudanimations/bh_health_box.txt"
-//	"file"		"scripts/bh_hudanimations/bh_health_foreground.txt"
-```
-
-... to:
-```
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	// Ammo Customizations
-	// Only uncomment one line!
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-//	"file"		"scripts/bh_hudanimations/bh_ammo_shadow.txt"
-//	"file"		"scripts/bh_hudanimations/bh_ammo_box.txt"
-	"file"		"scripts/bh_hudanimations/bh_ammo_foreground.txt"
-	
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-	// Health Customizations
-	// Only uncomment one line!
-	////////////////////////////////////////////////////////////////////////////////////////////////////
-//	"file"		"scripts/bh_hudanimations/bh_health_shadow.txt"
-//	"file"		"scripts/bh_hudanimations/bh_health_box.txt"
-	"file"		"scripts/bh_hudanimations/bh_health_foreground.txt"
-```
 
 ***
