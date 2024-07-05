@@ -1,10 +1,11 @@
 Welcome to the budhud wiki! Please check the sidebar to the right for help and information regarding the hud.
 
 ## Modifying the HUD
-If you plan to make changes to the hud, it is best to use a code editor such as either of the two listed below. Otherwise, the code will look like a jumbled mess. Depending on what version of Windows you're on, this may no longer be an issue thanks to Notepad adding support for Unix-style line endings.
+For minor changes, whatever your native text editor is should be fine. 
 
-* Windows: Notepad++, http://notepad-plus-plus.org/ 
-* Mac: Sublime, http://www.sublimetext.com/3
+* Windows: [VSCode](https://code.visualstudio.com/download) with Revan's [VSCode VDF](https://marketplace.visualstudio.com/items?itemName=pfwobcke.vscode-vdf)
+     * Nothing comes close to these two things combined when it comes to HUD Editing
+* Mac: [Sublime](http://www.sublimetext.com/3)
 
 ## budhud Updater Script
 budhud includes a shell script (budhud Updater.ps1) in the base directory that will allow you to do a few different things:
