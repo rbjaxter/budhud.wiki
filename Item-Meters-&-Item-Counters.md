@@ -5,7 +5,7 @@ budhud uses #base to make editing item meters and counters easier, though this s
 Item meters and counters are controlled in `../budhud/_budhud/resource/ui/` by every file starting with `huditemeffectmeter`.
 
 ## Item Meters
-These are positioned so that primary meters are in the center with secondary meters appearing below and melees appearing above. There is currently an inconsistency with the scout-specific weapons (drinks, melees).
+These are positioned so that primary meters are in the center with secondary meters appearing below and melees appearing above (except for scout drinks and melees, because they share the same file in the base game).
 - `huditemeffectmeter_base_meters.res`: Contains all of primary values that are then modified by the files below
 - `huditemeffectmeter_base_meters_pos1.res`: Melee weapon meters and some specific secondary weapons (scout) appear here
 - `huditemeffectmeter_base_meters_pos2.res`: Primary weapon meters appear here
