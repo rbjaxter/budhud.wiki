@@ -21,7 +21,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [ ] Danish
 - [ ] Dutch
 - [x] English
-- [ ] Finnish
+- [x] Finnish - _Translated by [Eerorri](https://github.com/Eerorri)_
 - [x] French - _Translated by ly_dee_
 - [x] German - _Translated by donuttt_
 - [ ] Greek
