@@ -28,6 +28,7 @@
 * :star::zap: [**YouTube/Twitch #User HUDs**](YouTube-&-Twitch-User-HUDs)
 * :star: [**Crosshairs**](Crosshairs)
 * :star: [**Modifying Colors**](Modifying-Colors)
+* :zap: [**Speedometer**](Speedometer)
 * :zap: [**Chat Location**](Chat-Location)
 * :zap: [**Streamer HUD**](Streamer-HUD)
 * :zap: [**Transparent Viewmodels**](Transparent-Viewmodels)
