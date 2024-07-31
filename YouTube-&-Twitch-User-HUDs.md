@@ -33,7 +33,7 @@ Here are some "easy changes" examples:
 
 Examples of "not ideal changes" would be:
 - `chat_english.txt` changes -- requires an extra step for your audience
-- Animation changes (such as health/ammo animations) -- requires an extra step for your audience
+- ~~Animation changes (such as health/ammo animations)~~ these are fine now, actually
 
 Examples of "hard changes" would be:
 - Adjusting menus -- just a whole lotta work unless you've already done it lol
