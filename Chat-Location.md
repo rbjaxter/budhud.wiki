@@ -6,7 +6,7 @@ Note that you may need to move the achievement tracker depending on where you mo
 
 ## Appearance
 ![](https://i.imgur.com/BgyslgI.png)
-_Picture Credit: [Spacecoreflake](https://github.com/Spacecoreflake)_
+_Picture Credit: Spacecoreflake_
 
 ## Enabling
 
