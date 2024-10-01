@@ -20,7 +20,8 @@ Other places you can download it:
 
 > [!IMPORTANT]
 > The path to the HUD should be `../tf/custom/budhud-master`, NOT `../tf/custom/budhud-master/budhud-master`.
-> **This is the most common mistake people make when installing a hud**
+> 
+> **This is the most common mistake people make when installing a hud.**
 
 ## Installation
 
