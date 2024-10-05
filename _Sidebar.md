@@ -61,7 +61,7 @@
 
 ### Medic Customizations
 * :zap: [**Full Width Charge Meter**](Full-Width-Charge-Meter)
-* [**Rainbow Charge**](Rainbow-Ubercharge)
+* :zap: [**Rainbow Charge**](Rainbow-Ubercharge)
 * :zap: [**Uber % Near Crosshair**](Uber-Percentage-Near-Crosshair)
 
 ### Advanced
