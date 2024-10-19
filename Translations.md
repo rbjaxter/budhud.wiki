@@ -40,7 +40,7 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] Traditional Chinese - _Translated by Ultra Violet Amethyst 紫微星宿, sneak spy_
 - [ ] Thai
 - [x] Turkish - _Translated by [BerkayUnlu](https://github.com/BerkayUnlu)_
-- [ ] Ukrainian
+- [x] Ukrainian - _Translated by [kadabusha](https://github.com/kadabusha)_
 
 _If you translated a file and are not properly credited here or want your link changed/added, let me know!_
 
