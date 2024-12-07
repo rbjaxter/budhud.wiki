@@ -9,6 +9,16 @@ Some users prefer their HUD to look slightly different from the core HUD, and th
 
 The core HUD must be installed the same either way (see: [HUD Installation](https://github.com/rbjaxter/budhud/wiki/Installation)).
 
+## #Users Screenshots
+### Dane:
+<img width="960" alt="tf_win64_U3t3kx4CBX" src="https://github.com/user-attachments/assets/2e2c1b80-fa1c-466e-bc02-0beaba4fa6ab">
+
+### jayhyunpae:
+<img width="960" alt="tf_win64_IBEAzS7o9J" src="https://github.com/user-attachments/assets/c0bd9810-b226-4371-9767-a6afb024043c">
+
+### zenith:
+<img width="960" alt="tf_win64_TCs3r7Zs6L" src="https://github.com/user-attachments/assets/429744fc-0ef3-4f55-aaec-1b83d5e85954">
+
 ## Additional Note
 Generally speaking, I would advise against using someone's `#users` customizations _and_ making your own changes unless you know what you're doing. 
 
