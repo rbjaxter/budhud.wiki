@@ -38,6 +38,9 @@ big number cause neuron activation :)
 ```
 (will probably muck up the quickswitch menu)
 
+## Aspect-dependent HUD Elements
+- Medic vaccinator icon
+
 ## VTF/VMT Information
 For VMTs, the following are (in my experience) the only parameters you need to have:
 
