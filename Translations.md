@@ -43,20 +43,3 @@ Here is a list of the languages available in budhud, showing those that have and
 - [x] Ukrainian - _Translated by [kadabusha](https://github.com/kadabusha)_
 
 _If you translated a file and are not properly credited here or want your link changed/added, let me know!_
-
-## In-game Chat Color Coding
-The below information can be ignored, and is for Whisker's reference.
-- `` = 0x01 (SOH) - Use normal color from this point forward
-- `` = 0x02 (STX) - Use team color up to the end of the player name.  This only works at the start of the string, and precludes using the other control characters.
-- `` = 0x03 (ETX) - Use team color from this point forward
-- `` = 0x04 (EOT) - Use location color from this point forward
-- `` = 0x05 (ENQ) - Use achievement color from this point forward
-- `` = 0x07 (SOH) - Use HEX color code
-
-### Multi-colored text (discovered by Nitreux)
-- `` (BEL), `` (ETX), ``(SOH)
-
-For example:
-Use team colored text (ETX) for name, followed by the HEX of red, blue, and green
-![image](https://github.com/user-attachments/assets/5fe67a32-19de-41f5-8f5f-d10a475dff93)
-![image](https://github.com/user-attachments/assets/7ca0a2f1-44f4-4c9c-99f5-2c9d9a181f52)
