@@ -53,7 +53,7 @@ The below information can be ignored, and is for Whisker's reference.
 - `` = 0x05 (ENQ) - Use achievement color from this point forward
 - `` = 0x07 (SOH) - Use HEX color code
 
-Multi-colored text
+### Multi-colored text (discovered by Nitreux)
 - `` (BEL), `` (ETX), ``(SOH)
 
 For example:
