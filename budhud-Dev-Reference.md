@@ -1,9 +1,9 @@
-Used as a reference by me because i forget EVERYTHING
+Used as a reference by me because i forget EVERYTHING. Not in any particular order
 
 ## HUDS.TF final stats
 Downloads: 393,280 | Views: 1,165,827
 
-BIG NUMBER MAKE DOPAMINE GO UP
+big number cause neuron activation :)
 
 ## Things I could do and why I haven't done them
 - [x] speedo - i was lazy, this is implemented now
@@ -24,7 +24,7 @@ BIG NUMBER MAKE DOPAMINE GO UP
 - cl_panelanimation
 - testhudanim <event_name> - test an animation in hudanimations
 
-## Random useful info
+## Random Useful Information
 - Scoreboard font: resource/clientscheme -> Default
 - Scoreboard name/ping/score/etc font -> "DefaultVerySmall" (set to "" to disable)
 - Killfeed font: /scripts/hudlayout.res -> "font" under "HudDeathNotice"
@@ -55,6 +55,23 @@ For VMTs, the following are (in my experience) the only parameters you need to h
 ### `"$vertexalpha"`
 - Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor AND the RGBA value used is not fully opaque (alpha value is a value between 0 and 254)
 - Example in budhud: cog.vtf is used in the main menu to change your rank from casual to competitive. Since the RGBA used for image_drawcolor has transparency (255 255 255 001), $vertexalpha must be set to 1
+
+## In-game Chat Color Coding with Control Characters
+This is mainly for my own reference, and is a bizarre bit of valve tech
+- `` = 0x01 (SOH) - Use normal color from this point forward
+- `` = 0x02 (STX) - Use team color up to the end of the player name.  This only works at the start of the string, and precludes using the other control characters.
+- `` = 0x03 (ETX) - Use team color from this point forward
+- `` = 0x04 (EOT) - Use location color from this point forward
+- `` = 0x05 (ENQ) - Use achievement color from this point forward
+- `` = 0x07 (SOH) - Use HEX color code
+
+### Multi-colored text (discovered by Nitreux)
+- `` (BEL), `` (ETX), ``(SOH)
+
+For example:
+Use team colored text `ETX` for user's name (`%s1`), followed by the HEX of red, blue, and green
+![image](https://github.com/user-attachments/assets/5fe67a32-19de-41f5-8f5f-d10a475dff93)
+![image](https://github.com/user-attachments/assets/7ca0a2f1-44f4-4c9c-99f5-2c9d9a181f52)
 
 ## Payload Icon Notes
 Used in PLR:
