@@ -384,4 +384,4 @@ Default font range:
 Range 0x0020 0x1EFF:
 ![image](https://github.com/user-attachments/assets/1eb0097f-9099-44d1-8f11-876b43fb86d1)
 
-We can't just use the default range because it shows many other glyphs with the default Verdana font, too (e.g. Cyrillic).
+We can't just use the default range because it shows many other glyphs with the default Verdana font, too (e.g. Cyrillic). It seems the only solution would be to merge the missing glyphs with Lato, but qkeitoe was done this and it results in a much larger font file.
