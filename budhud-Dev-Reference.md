@@ -377,3 +377,11 @@ However, it appears you can only set one "range", so we use `0x0020 0x1EFF`. Thi
 - 0x051A (uni051A): Қ
 - 0xA71C (uniA71C): ꜜ
 
+Interestingly, TF2 does seem to try and display these glyphs, but their positioning is not quite correct.
+
+Default font range:
+![image](https://github.com/user-attachments/assets/d53ae973-87da-4102-bc33-66b2bbc302dc)
+Range 0x0020 0x1EFF:
+![image](https://github.com/user-attachments/assets/1eb0097f-9099-44d1-8f11-876b43fb86d1)
+
+We can't just use the default range because it shows many other glyphs with the default Verdana font, too (e.g. Cyrillic).
