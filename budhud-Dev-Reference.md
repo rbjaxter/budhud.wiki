@@ -350,3 +350,30 @@ _Info courtesy of Hypnotize_
 2 - Round edge
 3 - Gradient edges
 ```
+
+## Font Ranges
+_With help from @qkeitoe_
+
+Ranges consist of a starting and ending unicode code point. A code point block is a number/letter/symbol (collectively referred to as a "glyph") represented as a hexadecimal.
+
+Some examples:
+`0x0020` - Represents a blank or whitespace character
+`0x0061` - Represents the letter "a"
+`0x0031` - Represents the number "1"
+... and so on. Ranges define what glyphs the font actually supports.
+
+Lato supports the following ranges:
+- 0x0020 0x007F (Basic Latin)
+- 0x0080 0x00FF (Latin-1 Supplement)
+- 0x0100 0x017F (Latin Extended-A)
+- 0x0370 0x03FF (Greek and Coptic)
+- 0x0400 0x04FF (Cyrillic)
+- 0x0590 0x05FF (Hebrew)
+- 0x0600 0x06FF (Arabic)
+- 0x0102 0x0111 (Vietnamese)
+
+However, it appears you can only set one "range", so we use `0x0020 0x1EFF`. This range encapsulates all of the ranges above, but unfortunately also includes some glyphs that are not supported by Lato. Some examples (from the Armenian character set):
+- 0x0487 (uni0487): ԇ
+- 0x051A (uni051A): Қ
+- 0xA71C (uniA71C): ꜜ
+
