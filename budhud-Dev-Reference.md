@@ -97,7 +97,7 @@ Used in PL:
 - bh_b_E                  - Border on EAST side of element
 - bh_b_S                  - Border on SOUTH side of element
 - bh_b_W                  - Border on WEST side of element
-- ReplayGrayDialogBorder  - PReviously used a lot for tooltips, now using bh_ToolTipBG
+- ReplayGrayDialogBorder  - Previously used a lot for tooltips, now using bh_ToolTipBG
 - bh_TooltipBG            - Replaces ReplayGrayDialogBorder
 
 ## "Close" Buttons
