@@ -52,12 +52,12 @@ For VMTs, the following are (in my experience) the only parameters you need to h
 - Can safely be left set to 1 for all VMTs with no issue
 
 ### `"$vertexcolor"`
-- Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor
+- Must be set to 1 for VTFs that can be changed with `image_drawcolor` / `image_armedcolor`
 - Can safely be left set to 1 for all VMTs with no issue
 
 ### `"$vertexalpha"`
-- Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor AND the RGBA value used is not fully opaque (alpha value is a value between 0 and 254)
-- Example in budhud: cog.vtf is used in the main menu to change your rank from casual to competitive. Since the RGBA used for image_drawcolor has transparency (255 255 255 001), $vertexalpha must be set to 1
+- Must be set to 1 for VTFs that can be changed with image_drawcolor / image_armedcolor AND the RGBA value used is not fully opaque (e.g., alpha value is a value between 0 and 254)
+- Example in budhud: `cog.vtf` is used in the main menu to change your rank from casual to competitive. Since the RGBA used for `image_drawcolor` has transparency (255 255 255 001), `$vertexalpha` must be set to 1
 
 ## In-game Chat Color Coding with Control Characters
 This is mainly for my own reference, and is a bizarre bit of valve tech
@@ -68,7 +68,7 @@ This is mainly for my own reference, and is a bizarre bit of valve tech
 - `` = 0x05 (ENQ) - Use achievement color from this point forward
 - `` = 0x07 (SOH) - Use HEX color code
 
-### Multi-colored text (discovered by Nitreux)
+### Multi-colored text (courtesy of Nitreux)
 - `` (BEL), `` (ETX), ``(SOH)
 
 For example:
