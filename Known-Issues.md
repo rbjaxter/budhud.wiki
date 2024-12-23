@@ -1,6 +1,6 @@
 ## ⚠️ Confirmed TF2 Issues
 These items are confirmed to be present within the default hud.
->* The Baby Face's Blaster meter does not completely fill.
+>* The Baby Face's Blaster meter does not completely fill. ([#568](https://github.com/rbjaxter/budhud/issues/568))
 
 >* Opening Engineer UI induces some FPS stuttering
 >
