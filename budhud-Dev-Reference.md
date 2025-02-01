@@ -24,6 +24,12 @@ big number cause neuron activation :)
 - cl_panelanimation
 - testhudanim <event_name> - test an animation in hudanimations
 
+## HUD Reloading
+- hud_reloadscheme
+- `toggle mat_aaquality`
+- `mat_reloadallmaterials`
+- match hud: reloadscheme/aaquality doesn't work here, you need to reload it. easiest way is to spam create bots and then kick them
+
 ## Random Useful Information
 - Scoreboard font: resource/clientscheme -> Default
 - Scoreboard name/ping/score/etc font -> "DefaultVerySmall" (set to "" to disable)
