@@ -6,7 +6,7 @@
 # Information
 `vgui_drawtree` is a very useful tool for hud developers to use to track down elements so you can modify them.
 
-> [!NOTE]
+> [!TIP]
 > You'll likely be able to find a majority of what you'd need by searching through these two links:
 > - [Revan - TF2 Resource File List (w/ Images)](https://github.com/cooolbros/tf2-res-file-list)
 > - [JarateKing - Master file list](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/2-LISTS/Filelist.md)
@@ -18,7 +18,7 @@
 ## Step 1
 Open drawtree by typing `vgui_drawtree 1` in console (requires `sv_cheats 1` to be set, unless using the alias above)
 
-> [!IMPORTANT]
+> [!NOTE]
 > _To see the full size of an image in this guide, right click on the image > Open image in new tab_
 
 <kbd>![01a - Console](https://user-images.githubusercontent.com/509599/112548623-be685580-8d79-11eb-882e-acba7caf4fd3.png)</kbd>
