@@ -5,7 +5,8 @@ These items are confirmed to be present within the default hud.
 2. Opening Engineer UI induces some FPS stuttering
 
 >[!TIP]
-> This can be (largely) fixed by setting this command in console: `vgui_cache_res_files 0`
+> This can be (largely) fixed by setting this command in console: `vgui_cache_res_files 1`
+> In the latest version of the HUD, this command is automatically set to `1`
 
 3. When first opening "Matchmaking Settings" (ping control), the menu does not load but the screen will dim.
 
