@@ -10,6 +10,11 @@ These items are confirmed to be present within the default hud.
 >    - When using any `text-alignment` value that isn't `north-west`, the text will not appear correctly for a moment
 
 >[!NOTE]
+> - My game crashes during a server map change while using your hud
+>    - It appears this happens when you use custom HUDs & graphics configs other than mastercoms
+>    - A suggested fix is to make these command changes: `mod_load_anims_async 0`, `mod_load_mesh_async 0`, `mod_load_vcollide_async 0`
+>    - If this does end up fixing it for you, please let me know in the Discord if you're in there & what config you were using!
+>    - Solution from: https://www.teamfortress.tv/post/1098747/hud-related-crash
 > - In the killcam, a rank medal will appear in the top left
 >     - This often occurs when opening the scoreboard during death
 > - New item alerts sometimes cannot be closed with the UI buttons
