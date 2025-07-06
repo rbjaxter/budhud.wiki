@@ -1,10 +1,5 @@
 Used as a reference by me because i forget EVERYTHING. Not in any particular order
 
-## HUDS.TF final stats
-Downloads: 393,280 | Views: 1,165,827
-
-big number cause neuron activation :)
-
 ## Things I could do and why I haven't done them
 - [x] speedo - i was lazy, this is implemented now
 - [ ] uber timer - don't want to, takes up voicemenu + kinda perf heavy
