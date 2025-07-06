@@ -13,6 +13,15 @@ One way of using `#base` is to have the default TF2 file act as a "directing" fi
 
 Wiethoofd used `#base` by having his hud's files reference the default tf2 hud files. This meant that, whenever there was an update, all he'd have to do is download the default hud files and overwrite his older copy of the default hud folder, and then #base would take care of the rest. This would save him the headache of having to go through and manually make those changes. I liked this idea a ton, and wanted to implement it on a bigger scale by building the entire hud off of the `#base` method.
 
+## HUDS.TF final stats
+Downloads: 393,280 | Views: 1,165,827
+
+big number cause neuron activation :)
+
+I use GitHub releases partially because it lets me actually track downloads. Since the first release in July 2023, budhud releases have been downloaded approximately 19,340 times. This doesn't include those who download the ZIP directly, but it gives a rough idea. Downloads a month range anywhere from ~100 to ~1500.
+
+Source: https://tooomm.github.io/github-release-stats/?username=rbjaxter&repository=budhud
+
 # Demonstration of #base
 
 <kbd>![explainingbase](https://user-images.githubusercontent.com/509599/134754165-8bdd9bad-8d23-42ea-a4bb-28244aeedaab.png)</kbd>
