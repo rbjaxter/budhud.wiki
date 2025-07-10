@@ -4,14 +4,14 @@
     - Then, just type `vt` in console and it'll open the drawtree
 
 # Information
-`vgui_drawtree` is a very useful tool for hud developers to use to track down elements so you can modify them.
+`vgui_drawtree` is a very useful tool when you need to find out what an element is (by determining its name in the hud files).
 
 > [!TIP]
-> You'll likely be able to find a majority of what you'd need by searching through these two links:
+> You'll likely be able to find a majority of files you could need to edit by searching through these two links:
 > - [Revan - TF2 Resource File List (w/ Images)](https://github.com/cooolbros/tf2-res-file-list)
 > - [JarateKing - Master file list](https://github.com/JarateKing/TF2-Hud-Reference/blob/master/2-LISTS/Filelist.md)
 > 
-> Knowing how to use drawtree is still very helpful, however.
+> Knowing how to use drawtree is still very helpful.
 
 # Guide
 
