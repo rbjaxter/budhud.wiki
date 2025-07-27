@@ -1,6 +1,6 @@
 # budhud wiki
 * ⭐ _Popular topics_
-* ⚡ _Quick (drag and drop) customizations_
+* ⚡ _Quick (drag & drop) customizations_
 
 ## HUD Information
 * [**Home**](Home)
