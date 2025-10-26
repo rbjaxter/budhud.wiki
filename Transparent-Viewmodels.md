@@ -10,7 +10,7 @@ _Picture Credit: Spacecoreflake_
 1. Navigate to [`\budhud\#customization`](https://github.com/rbjaxter/budhud/tree/master/%23customization) and drag [`bh_player_transparentviewmodels.res`](https://github.com/rbjaxter/budhud/blob/master/%23customization/bh_player_transparentviewmodels.res) into `_enabled`
 
 ### Troubleshooting
-If you experience issues with the viewmodels not working, try thesee steps:
+If you experience issues with the viewmodels not working, try these steps:
 1. Verify that you're on dx9 or greater
 2. Enter this into your console: `exec bh_TransparentViewmodels.cfg`.
 
