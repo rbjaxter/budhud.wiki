@@ -14,6 +14,8 @@ Here are some important notes:
 Note: Any changes to a chat_ file require a game restart to take effect
 
 ## Languages
+[![Translation Progress](https://img.shields.io/badge/Translations-61%25%20complete-orange)](https://github.com/rbjaxter/budhud/wiki)
+
 Here is a list of the languages available in budhud, showing those that have and have not been translated.
 - [x] Brazilian (Brazilian Portuguese) - _Translated by powah_
 - [ ] Bulgarian
