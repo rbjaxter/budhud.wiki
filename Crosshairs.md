@@ -8,7 +8,7 @@ There are currently **four** different crosshair fonts included in this hud:
 Please note that legacy crosshairs have an extra step in the instructions below. Having this extra step prevents the game load time from being too exorbitant. 
 
 # Unified Crosshairs
-![Unified Crosshair Image](https://user-images.githubusercontent.com/509599/88011804-1fde7300-cacd-11ea-8560-3a9f2ca73d41.png)
+<img width="1128" height="273" alt="image" src="https://github.com/user-attachments/assets/11d53557-96ea-489b-8b42-b1567fb782ea" />
 
 ## Enabling
 1. Find the crosshair you'd like to use in the image above and make note of the letter/number/symbol that appears **above** it
