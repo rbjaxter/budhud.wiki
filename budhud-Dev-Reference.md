@@ -39,7 +39,7 @@ Used as a reference by me because i forget EVERYTHING. Not in any particular ord
 ```
 (will probably muck up the quickswitch menu)
 
-## Aspect-dependent HUD Elements
+## Aspect Ratio dependent HUD Elements
 - Medic vaccinator icon
 
 ## VTF/VMT Information
