@@ -24,6 +24,8 @@ Other places you can download it:
 > **This is the most common mistake people make when installing a hud.**
 
 ## Installation
+> [!NOTE]
+> This guide refers to the zipped file/folder as being called `budhud-master`, but please just be aware it could be called `budhud` or something else depending on where you download it from.
 
 1. Ensure that you have a `custom` folder in your TF2 directory. The default Team Fortress 2 directory is located in `C:/Program Files (x86)/Steam/steamapps/common/Team Fortress 2/tf/`. If you do not have a `custom` folder in this directory, create one.
     - For linux, this path is located at: `~/.steam/steam/steamapps/common/Team Fortress 2/tf/custom/`
@@ -70,7 +72,7 @@ For budhud:
 Check out [HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting).
 
 ## Required Files
-Here is a breakdown of what files are required and which are not:
+99% of people do not need to worry about this, but here is a breakdown of what files are required and which are not if you _really_ want to remove unneeded files/folders:
 <kbd>![File Directory Breakdown](https://github.com/rbjaxter/budhud/assets/509599/d772229b-f3ba-4da1-9198-5a379699630a)</kbd>
 
 ***
