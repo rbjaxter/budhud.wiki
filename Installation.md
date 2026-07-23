@@ -12,14 +12,22 @@ Other places you can download it:
 - [comfig huds](https://comfig.app/huds/page/budhud/)
 - [TF2Huds](https://tf2huds.dev/hud/budhud)
 
-## Installation (TL;DR)
-* Download the hud and then extract `budhud-master` into your `../tf/custom` folder
-    * Create the `custom` folder if it does not exist
-    * Make sure the `budhud-master` folder isn't nested within _another_ `budhud-master` folder
-    * See the picture below on how to find your custom folder quickly
+### Installation (TL;DR)
+1. Find your TF2 install location
+    * The fastest way is to open Steam -> Select `Games` -> `View Games Library` -> right click `Team Fortress 2` -> `Properties...` -> Under `Installed Files`, click `Browse...`
+2. Navigate to `..steamapps/common/Team Fortress 2/tf/custom`
+    * If you don't have a `custom` folder, create it
+    * Ensure you don't have any other huds installed, as these may cause issues
+3. Download the [latest release](https://github.com/rbjaxter/budhud)
+    * You just need the first zipped file (typically called `budhud.zip`), not any of the "source" files
+4. Extract the zipped file into your `..steamapps/common/Team Fortress 2/tf/custom` folder
+    * You can use Windows' built in extraction (right click > `Extract All...`) or a program like 7-Zip
+    * Ensure you don't have two folders within each other (see below)
 
 > [!IMPORTANT]
 > The path to the HUD should be `../tf/custom/budhud-master`, NOT `../tf/custom/budhud-master/budhud-master`.
+> 
+> TF2 looks inside `../tf/custom/<your_hud_name>` for `resource` and `scripts`. If it does not find those there, it will fail.
 > 
 > **This is the most common mistake people make when installing a hud.**
 
