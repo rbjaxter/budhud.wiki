@@ -10,6 +10,10 @@ TargetIDs can be changed to show a health cross next to the health number.
 
 _If you're on an older version of budhud, they will be labeled as `bh_targetid_healthcross1.res`, `bh_targetid_healthcross2.res`, and `bh_targetid_healthcross3.res`._
 
+> [!IMPORTANT]
+> 
+> If you use this customization, you MUST delete/rename/remove the `bh_targetid_depleting.res` file
+
 ## Appearance (screenshots courtesy of sheybey)
 
 ### Floating Health Enabled
