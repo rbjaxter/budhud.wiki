@@ -12,7 +12,7 @@ _If you're on an older version of budhud, they will be labeled as `bh_targetid_h
 
 > [!IMPORTANT]
 > 
-> If you use this customization, you MUST delete/rename/remove the `bh_targetid_depleting.res` file
+> If you use this customization, you MUST delete/rename/remove the `bh_targetid_depleting.res` file in `_enabled`
 
 ## Appearance (screenshots courtesy of sheybey)
 
